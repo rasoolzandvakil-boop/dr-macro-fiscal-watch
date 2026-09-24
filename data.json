@@ -1,0 +1,856 @@
+{
+ "news": [
+  {
+   "date": "2026-09-24",
+   "isNew": true,
+   "sortKey": "2026-09-24-01",
+   "source": "BCRD",
+   "summary": "Reference rate RD$59.17 buy and RD$59.46 sell, carried over to Friday because of the Las Mercedes holiday. The peso remains stronger than the RD$60.15 average assumed in the August Panorama.",
+   "title": "Peso steady at RD$59.46 per dollar; markets closed for holiday",
+   "topic": "External",
+   "url": "https://acento.com.do/economia/precio-del-dolar-hoy-en-republica-dominicana-tasa-de-compra-y-venta-este-jueves-24-de-septiembre-de-2026-9758215.html",
+   "id": "2026-09-24-fx"
+  },
+  {
+   "date": "2026-09-23",
+   "isNew": true,
+   "lead": false,
+   "sortKey": "2026-09-23-01",
+   "source": "Ministerio de Hacienda y Economía",
+   "summary": "The bill as deposited in the Chamber of Deputies puts the central government deficit at RD$327,281.5 mn, 3.4 percent of GDP, with a primary surplus of RD$24,045.5 mn (0.3 percent). It assumes 4.75 percent real growth and 4.5 percent average inflation. Consolidated outlays are RD$2,084.1 bn. Central government capital spending of RD$257.8 bn is up 19.7 percent on the initial 2026 budget, against 12.3 percent for current spending. Congress must pass it before year end.",
+   "title": "2027 budget bill deposited in Congress: deficit 3.4 percent of GDP, primary surplus 0.3 percent",
+   "topic": "Fiscal",
+   "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/09/23/diputados-reciben-proyecto-de-presupuesto-general-del-estado-2027/3668223",
+   "id": "2026-09-23-pge2027-deposit"
+  },
+  {
+   "date": "2026-09-23",
+   "isNew": true,
+   "sortKey": "2026-09-23-00",
+   "source": "Listín Diario",
+   "summary": "Budget specialist Nelson Suárez argues the 2027 bill keeps the pattern of more spending, a larger deficit and more debt, with few structural changes. He puts the deficit at 3.41 percent of GDP.",
+   "title": "Analyst calls the 2027 budget \"on autopilot\"",
+   "topic": "Fiscal",
+   "url": "https://listindiario.com/economia/finanzas/20260923/experto-afirma-presupuesto-2027-piloto-automatico-pocos-cambios-estructurales_923275.html",
+   "id": "2026-09-23-listin-suarez"
+  },
+  {
+   "date": "2026-09-22",
+   "isNew": true,
+   "lead": true,
+   "sortKey": "2026-09-22-05",
+   "source": "MHE; PR Newswire (Republic)",
+   "summary": "The Republic bought back US$1,385.2 mn of its US$1.7 bn 5.95% bond due 25 January 2027 at 100.625 plus accrued interest (81.5% participation, no proration), funded by a new US$1.6 bn 6.85% global bond due March 2039. Books reached about US$6.5 bn (4.1x). MHE cites a spread of 181 bp over Treasuries against 349 bp when the 2027s were issued in 2017. Settlement is 28 September; US$314.8 mn of the 2027s remains for January. Citigroup and J.P. Morgan were dealer managers.",
+   "title": "Liability management: US$1.6 bn 2039 bond funds buyback of 81 percent of the January 2027 bond",
+   "topic": "Debt",
+   "url": "https://www.hacienda.gob.do/republica-dominicana-ejecuta-operacion-de-manejo-de-pasivos-para-reducir-riesgo-de-refinanciamiento/",
+   "id": "2026-09-22-lme-2039"
+  },
+  {
+   "date": "2026-09-22",
+   "isNew": true,
+   "sortKey": "2026-09-22-04",
+   "source": "Staff arithmetic from official terms",
+   "summary": "Face value of external debt rises by about US$215 mn (1,600 new less 1,385 retired), and the 0.625 point purchase premium costs about US$8.7 mn. Annual coupon on the swapped block rises from about US$82 mn to US$110 mn, though the 2027s would have been refinanced at market rates in January anyway. The main gain is removing roughly 80 percent of a January 2027 cliff while the market was open. The new coupon is about 70 bp above the 12.25-year tranche priced at 6.15 percent in February, reflecting higher Treasury yields since then.",
+   "title": "What the swap does: small net debt increase, much lower rollover risk in January",
+   "topic": "Debt",
+   "url": "https://www.prnewswire.com/news-releases/the-dominican-republic-announces-pricing-of-new-notes-offering-and-aggregate-principal-amount-of-tenders-accepted-for-purchase-302886784.html",
+   "id": "2026-09-22-lme-analysis"
+  },
+  {
+   "date": "2026-09-22",
+   "isNew": true,
+   "sortKey": "2026-09-22-02",
+   "source": "DIGEPRES",
+   "summary": "Central government spending reached RD$1,167.2 bn (69.9 percent of the vigente appropriation) and revenue RD$958.7 bn (69.3 percent), with 71.5 percent of the year elapsed. The primary surplus fell to RD$26.2 bn from RD$50.9 bn a week earlier as spending rose RD$54.3 bn in the week, RD$35.0 bn of it in consumption spending, which looks like a mid-month accrual batch. Capital spending is lagging at 59.4 percent of vigente. The weekly file again carries accrued revenue, so a weekly balance is available.",
+   "title": "Budget execution to 18 September: deficit RD$208.5 bn, 2.4 percent of GDP",
+   "topic": "Fiscal",
+   "url": "https://digepres.gob.do/wp-content/uploads/2026/09/Reporte-Semanal-18-09-2026.xlsx",
+   "id": "2026-09-22-digepres-weekly-18sep"
+  },
+  {
+   "date": "2026-09-22",
+   "isNew": true,
+   "sortKey": "2026-09-22-01",
+   "source": "DIGEPRES",
+   "summary": "Functional line 2.4.04 accrued RD$88.3 bn against a vigente of RD$95.2 bn, after an RD$9.0 bn batch in the week to 11 September. Fuel subsidies (line 2.1.5) reached RD$32.0 bn, 73.9 percent of their RD$43.3 bn vigente and 2.3 times the original allocation. On current pace the electricity line needs a further appropriation before year end.",
+   "title": "Electricity transfers at 92.8 percent of appropriation with a quarter of the year to go",
+   "topic": "Fiscal",
+   "url": "https://digepres.gob.do/wp-content/uploads/2026/09/Reporte-Semanal-18-09-2026.xlsx",
+   "id": "2026-09-22-digepres-subsidies-18sep"
+  },
+  {
+   "date": "2026-09-18",
+   "isNew": true,
+   "sortKey": "2026-09-18-02",
+   "source": "El Nacional",
+   "summary": "The 2027 budget implies a gross financing need of RD$526.3 bn: the RD$327.3 bn deficit plus about RD$199.0 bn of debt amortization (financial applications). Roughly 62 percent is deficit and 38 percent amortization. The bill's breakdown between global bonds, domestic auctions and multilaterals has not yet been published in detail.",
+   "title": "2027 gross financing need about RD$526 bn",
+   "topic": "Debt",
+   "url": "https://elnacional.com.do/economia/gobierno-tendra-buscar-rd-526-270-millones-completar-presupuesto-pago-deuda-2027_581221.html",
+   "id": "2026-09-18-gfn-2027"
+  },
+  {
+   "date": "2026-09-18",
+   "isNew": true,
+   "sortKey": "2026-09-18-01",
+   "source": "MICM",
+   "summary": "For the week of 19 to 25 September, premium gasoline rises to RD$350.10 and regular to RD$315.50 per gallon; LPG and natural gas stay frozen. The weekly subsidy is RD$1,985.7 mn, taking MICM's 2026 total above RD$33.8 bn against about RD$13.5 bn originally programmed. MICM cites WTI averaging about US$102 a barrel. Pass-through adds upside risk to September and October CPI.",
+   "title": "Fuel price freeze ends: gasoline and diesel up RD$5 to 9 per gallon",
+   "topic": "Prices & rates",
+   "url": "https://micm.gob.do/gobierno-reajusta-combustibles-y-subsidia-con-rd1985-7-millones/",
+   "id": "2026-09-18-micm-freeze-ends"
+  },
+  {
+   "date": "2026-09-17",
+   "isNew": false,
+   "sortKey": "2026-09-17-03",
+   "source": "Presidencia",
+   "summary": "Central government revenue RD$1,510.6 bn (15.7 percent of GDP) and a spending ceiling of RD$1,837.9 bn (19.2 percent), a deficit of 3.4 percent of GDP. That is wider than the 2.9 percent in the PPA 2027 Marco Financiero published in August, and close to the 2025 outturn of 3.43 percent reported by DIGEPRES.",
+   "title": "Council of Ministers approves the 2027 budget draft; deficit wider than the PPA path",
+   "topic": "Fiscal",
+   "url": "https://presidencia.gob.do/noticias/consejo-de-ministros-aprueba-proyecto-de-presupuesto-general-del-estado-2027-enfocado-en",
+   "id": "2026-09-17-pge2027-council"
+  },
+  {
+   "date": "2026-09-17",
+   "isNew": true,
+   "sortKey": "2026-09-17-02",
+   "source": "BCRD",
+   "summary": "Inflows of US$1,116.3 mn in August, 1.8 percent above July. January to August total US$8,432.7 mn, up 6.5 percent on 2025.",
+   "title": "Remittances up 6.7 percent y/y in August",
+   "topic": "External",
+   "url": "https://www.infobae.com/republica-dominicana/2026/09/17/remesas-en-republica-dominicana-el-dato-de-agosto-que-sorprendio-al-banco-central/",
+   "id": "2026-09-17-remittances-aug"
+  },
+  {
+   "date": "2026-09-16",
+   "isNew": false,
+   "sortKey": "2026-09-16-01",
+   "source": "DGII",
+   "summary": "The Informe Preliminar confirms August collections of RD$75,011.9 mn (+6.6 percent y/y; +11.2 percent excluding non-recurrent items), RD$1,036.6 mn below the monthly estimate. ITBIS rose 10.5 percent. All collecting agencies together raised RD$867.4 bn in January to August, up 7.1 percent and 98.9 percent of the reformulated budget estimate.",
+   "title": "DGII August collections RD$75.0 bn, 98.6 percent of target",
+   "topic": "Fiscal",
+   "url": "https://dgii.gov.do/estadisticas/informeRecaudacionMensual/Paginas/default.aspx",
+   "id": "2026-09-16-dgii-informe-aug"
+  },
+  {
+   "date": "2026-09-15",
+   "isNew": true,
+   "sortKey": "2026-09-15-01",
+   "source": "PR Newswire (Republic)",
+   "summary": "The offer targeted all US$1.7 bn of the 5.95% bonds due 2027 at a fixed 100.625, capped at a maximum purchase amount to be set by the Republic. It was conditional on a concurrent new US-dollar, New York law bond. Tendering holders could get priority allocation in the new bond. The offer expired 21 September.",
+   "title": "Republic launches cash tender for the 5.95% bonds due 2027",
+   "topic": "Debt",
+   "url": "http://www.prnewswire.com/news-releases/the-dominican-republic-announces-offer-to-purchase-existing-bonds-302879119.html",
+   "id": "2026-09-15-tender-launch"
+  },
+  {
+   "date": "2026-09-14",
+   "isNew": false,
+   "sortKey": "2026-09-14-01",
+   "source": "MITUR",
+   "summary": "August arrivals 856,858 (+6.2 percent y/y): 725,560 by air (+2.6 percent) and 131,298 cruise passengers (+31.9 percent). Air arrivals are slowing relative to cruise.",
+   "title": "Visitor arrivals reach 8.56 mn in January to August, up 6.9 percent",
+   "topic": "External",
+   "url": "https://presidencia.gob.do/noticias/republica-dominicana-recibe-mas-de-85-millones-de-visitantes-en-los-primeros-ocho-meses-de",
+   "id": "2026-09-14-tourism-aug"
+  },
+  {
+   "date": "2026-09-09",
+   "isNew": false,
+   "sortKey": "2026-09-09-01",
+   "source": "DGCP",
+   "summary": "RD$40.0 bn placed across two rounds (8 and 9 Sep) at 116.122, bid-to-cover 3.7x. The RD$100 bn programme on this bond is fully issued; 2026 domestic gross issuance reaches RD$200.0 bn against a RD$118.2 bn plan.",
+   "title": "MH2-2041 reopening placed at 9.90 percent, 161 bp below May",
+   "topic": "Debt",
+   "url": "",
+   "id": "2026-09-09-dgcp-mh2041"
+  },
+  {
+   "date": "2026-09-08",
+   "isNew": false,
+   "sortKey": "2026-09-08-02",
+   "source": "DGII",
+   "summary": "August collections RD$75.0 bn (+11.2 percent excluding non-recurrent items). January to August RD$671.9 bn. Press note ahead of the Informe Preliminar, which usually follows around the 20th.",
+   "title": "DGII collections up 6.6 percent in August, 8.5 percent year to date",
+   "topic": "Fiscal",
+   "url": "https://dgii.gov.do/noticias/Paginas/DGII-acumula-recaudacion-de-RD$671-mil-millones-ocho-meses.aspx",
+   "id": "2026-09-08-dgii-aug"
+  },
+  {
+   "date": "2026-09-07",
+   "isNew": false,
+   "sortKey": "2026-09-07-01",
+   "source": "BCRD",
+   "summary": "CPI rose 0.38 percent m/m, driven by the school-year season and fuel price adjustments. Year-on-year inflation fell for a second month, from 5.67 percent in June and 5.47 percent in July, against a 4 ± 1 percent target.",
+   "title": "Inflation eases to 5.13 percent in August, still just above the band",
+   "topic": "Prices & rates",
+   "url": "https://www.infobae.com/republica-dominicana/2026/09/07/la-inflacion-interanual-de-republica-dominicana-baja-a-513-en-agosto-segun-el-banco-central/",
+   "id": "2026-09-07-cpi-aug"
+  },
+  {
+   "date": "2026-08-31",
+   "isNew": false,
+   "sortKey": "2026-08-31-01",
+   "source": "BCRD",
+   "summary": "Activity grew 4.5 percent in January to July, led by construction, mining, financial services and hotels. Core inflation 4.96 percent in July. The BCRD flagged Middle East oil risk, with WTI near US$85 at end August.",
+   "title": "Policy rate held at 5.25 percent; IMAE up 4.6 percent in July",
+   "topic": "Prices & rates",
+   "url": "https://www.prensa-latina.cu/2026/08/31/banco-central-dominicano-conserva-tasa-de-politica-monetaria/",
+   "id": "2026-08-31-tpm-imae"
+  },
+  {
+   "date": "2026-08-25",
+   "isNew": false,
+   "sortKey": "2026-08-25-01",
+   "source": "Ministerio de Hacienda y Economía",
+   "summary": "Up from 3.75 percent in the June revision, with the average exchange rate revised to RD$60.15 per US$ from 61.65. The PPA 2027 macro annex still carries the June numbers.",
+   "title": "August Panorama Macroeconómico lifts 2026 growth to 4.50 percent",
+   "topic": "Growth",
+   "url": "",
+   "id": "2026-08-25-panorama"
+  },
+  {
+   "date": "2026-08-24",
+   "isNew": false,
+   "sortKey": "2026-08-24-01",
+   "source": "Ministerio de Hacienda y Economía",
+   "summary": "2027 deficit narrows to 2.9 percent of GDP from 3.0 in the April MFMP, while 2026 widens to 3.2 from 3.1. Debt path 46.3 percent of GDP in 2026 easing to 44.5 percent in 2030.",
+   "title": "PPA 2027 posts updated Marco Financiero Plurianual 2026-2030",
+   "topic": "Fiscal",
+   "url": "",
+   "id": "2026-08-24-ppa2027"
+  },
+  {
+   "date": "2026-08-21",
+   "isNew": false,
+   "sortKey": "2026-08-21-01",
+   "source": "DIGEPRES",
+   "summary": "Line 2.1.5 accruals are 60 percent of the RD$43.3 bn vigente appropriation. Electricity transfers are running ahead of their vigente on a linear full-year basis, pointing to a further top-up later in the year.",
+   "title": "Fuel subsidy accruals reach RD$26.0 bn by 21 August (superseded by the 18 September file)",
+   "topic": "Fiscal",
+   "url": "https://digepres.gob.do/estadisticas/",
+   "id": "2026-08-21-digepres-subsidy"
+  },
+  {
+   "date": "2026-02-11",
+   "isNew": false,
+   "sortKey": "2026-02-11-01",
+   "source": "MHE",
+   "summary": "US$1,250 mn 8-year at 5.75% and US$1,500 mn 12.25-year at 6.15%, with demand above US$7.2 bn. The multiyear plan reported at the time foresaw global bonds of US$3.5 bn in 2026 and US$2.5 bn in each of 2027 and 2028.",
+   "title": "Earlier this year: US$2.75 bn global bond in two tranches",
+   "topic": "Debt",
+   "url": "https://www.hacienda.gob.do/rd-completa-exitosa-emision-externa-por-us2750-millones/",
+   "id": "2026-02-11-globals"
+  }
+ ],
+ "series": [
+  {
+   "datasets": [
+    {
+     "data": [
+      -112.8,
+      -115.2,
+      -137.7,
+      -151.4,
+      -138.4,
+      -165.2,
+      -179.6,
+      -183,
+      -208.5
+     ],
+     "label": "Overall balance",
+     "newPoints": [
+      8
+     ],
+     "style": "primary"
+    },
+    {
+     "data": [
+      null,
+      null,
+      null,
+      45.8,
+      58.8,
+      57.8,
+      43.7,
+      50.9,
+      26.2
+     ],
+     "label": "Primary balance",
+     "newPoints": [
+      8
+     ],
+     "style": "secondary"
+    }
+   ],
+   "labels": [
+    "24 Jul",
+    "31 Jul",
+    "7 Aug",
+    "14 Aug",
+    "21 Aug",
+    "28 Aug",
+    "4 Sep",
+    "11 Sep",
+    "18 Sep"
+   ],
+   "note": "Source: DIGEPRES weekly reports. Primary balance shown from 14 Aug, when the interest column became reliable. 18 Sep deficit is 2.4 percent of GDP (Aug Panorama GDP).",
+   "order": 4,
+   "subtitle": "RD$ billion, weekly",
+   "title": "Central government balance, cumulative 2026",
+   "type": "line",
+   "unit": " bn",
+   "id": "balance"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1342.3,
+      1383.2,
+      1510.6
+     ],
+     "label": "Revenue",
+     "newPoints": [
+      2
+     ],
+     "style": "secondary"
+    },
+    {
+     "data": [
+      1622.8,
+      1663.8,
+      1837.9
+     ],
+     "label": "Spending",
+     "newPoints": [
+      2
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "2026 initial (Ley 99-25)",
+    "2026 reformulated (Ley 43-26)",
+    "2027 draft"
+   ],
+   "note": "Sources: Ley 99-25; Ley 43-26; Presidencia (17 Sep 2026). Green = new 2027 draft.",
+   "order": 5,
+   "subtitle": "RD$ billion",
+   "title": "Central government budget envelopes",
+   "type": "bar",
+   "unit": " bn",
+   "id": "budget"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      3.43,
+      3.23,
+      2.9,
+      3.4
+     ],
+     "label": "Deficit",
+     "newPoints": [
+      3
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "2025 outturn",
+    "2026 reformulated",
+    "2027 per PPA (Aug)",
+    "2027 bill (Sep)"
+   ],
+   "note": "Sources: DIGEPRES; Ley 43-26; PPA 2027; PGE 2027 bill as deposited 23 Sep. The bill targets a primary surplus of 0.3 percent of GDP.",
+   "order": 6,
+   "subtitle": "Percent of GDP",
+   "title": "Central government deficit",
+   "type": "bar",
+   "unit": "%",
+   "yMax": 4,
+   "yMin": 0,
+   "id": "deficit"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      69.3,
+      69.9,
+      75.4,
+      59.4,
+      73.9,
+      92.8
+     ],
+     "label": "Executed",
+     "newPoints": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "style": "primary"
+    },
+    {
+     "dashed": true,
+     "data": [
+      71.5,
+      71.5,
+      71.5,
+      71.5,
+      71.5,
+      71.5
+     ],
+     "label": "Year elapsed (71.5)",
+     "style": "alert",
+     "type": "line"
+    }
+   ],
+   "labels": [
+    "Revenue",
+    "Total spending",
+    "Interest",
+    "Capital",
+    "Fuel subsidy",
+    "Electricity"
+   ],
+   "note": "Source: DIGEPRES weekly report, imputation to 18 Sep 2026, registration to 21 Sep. Fuel is economic line 2.1.5; electricity is functional line 2.4.04.",
+   "order": 3,
+   "subtitle": "Percent of vigente appropriation; dashed line is share of year elapsed",
+   "title": "Budget execution to 18 September",
+   "type": "bar",
+   "unit": "%",
+   "yMax": 100,
+   "yMin": 0,
+   "id": "execution"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      68.8,
+      68.8,
+      68.8,
+      78.8,
+      78.8,
+      79.3,
+      79.3,
+      88.3,
+      88.3
+     ],
+     "label": "Electricity (2.4.04)",
+     "newPoints": [
+      8
+     ],
+     "style": "primary"
+    },
+    {
+     "dashed": true,
+     "data": [
+      95.2,
+      95.2,
+      95.2,
+      95.2,
+      95.2,
+      95.2,
+      95.2,
+      95.2,
+      95.2
+     ],
+     "label": "Electricity vigente",
+     "style": "primary"
+    },
+    {
+     "data": [
+      23.4,
+      24.3,
+      24.6,
+      24.7,
+      26,
+      28.4,
+      29.6,
+      29.9,
+      32
+     ],
+     "label": "Fuel (2.1.5)",
+     "newPoints": [
+      8
+     ],
+     "style": "secondary"
+    },
+    {
+     "dashed": true,
+     "data": [
+      43.3,
+      43.3,
+      43.3,
+      43.3,
+      43.3,
+      43.3,
+      43.3,
+      43.3,
+      43.3
+     ],
+     "label": "Fuel vigente",
+     "style": "secondary"
+    }
+   ],
+   "labels": [
+    "24 Jul",
+    "31 Jul",
+    "7 Aug",
+    "14 Aug",
+    "21 Aug",
+    "28 Aug",
+    "4 Sep",
+    "11 Sep",
+    "18 Sep"
+   ],
+   "note": "Source: DIGEPRES weekly reports. Vigente lines show the current appropriation; fuel vigente was RD$52.9 bn at 14 Aug before RD$9.6 bn moved to electricity. MICM reports fuel subsidies above RD$33.8 bn including the week of 19 to 25 Sep.",
+   "order": 7,
+   "subtitle": "Cumulative 2026, RD$ billion, weekly",
+   "title": "Subsidy accruals against appropriation",
+   "type": "line",
+   "unit": " bn",
+   "yMax": 100,
+   "yMin": 0,
+   "id": "fuel"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1250,
+      1500,
+      1600
+     ],
+     "label": "Amount",
+     "newPoints": [
+      2
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "Feb: 8-yr, 5.75%",
+    "Feb: 12.25-yr, 6.15%",
+    "Sep: 2039, 6.85%"
+   ],
+   "note": "Sources: MHE; PR Newswire. The September bond financed the buyback of the 2027s; net new face value from it is about US$215 mn. 2026 global issuance totals US$4.35 bn gross.",
+   "order": 9,
+   "subtitle": "US$ million, by tranche",
+   "title": "Sovereign global bonds priced in 2026",
+   "type": "bar",
+   "unit": " mn",
+   "id": "globals2026"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      -7.9,
+      14,
+      5.2,
+      2.2,
+      5,
+      2.1,
+      4.5
+     ],
+     "label": "Real growth",
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026 YTD"
+   ],
+   "note": "Sources: BCRD; IMF. Official 2026 projections: BCRD about 4.5, MHE Panorama (Aug) 4.50.",
+   "order": 1,
+   "subtitle": "Percent; 2026 is IMAE January to July",
+   "title": "Real GDP growth",
+   "type": "bar",
+   "unit": "%",
+   "unitTick": "",
+   "id": "growth"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      5.6,
+      8.5,
+      7.8,
+      3.57,
+      3.35,
+      4.95,
+      5.67,
+      5.47,
+      5.13
+     ],
+     "label": "CPI y/y",
+     "style": "primary"
+    },
+    {
+     "dashed": true,
+     "data": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "label": "Target band 4 ± 1",
+     "style": "muted"
+    },
+    {
+     "dashed": true,
+     "data": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "label": "",
+     "style": "muted"
+    }
+   ],
+   "labels": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26"
+   ],
+   "note": "Source: BCRD. Core inflation 4.96 percent in July.",
+   "order": 2,
+   "subtitle": "Percent, year on year; annual points are December",
+   "title": "Consumer price inflation",
+   "type": "line",
+   "unit": "%",
+   "yMax": 9,
+   "yMin": 2,
+   "id": "inflation"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1700,
+      1385.2,
+      314.8
+     ],
+     "label": "US$ mn",
+     "newPoints": [
+      1,
+      2
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "Outstanding before offer",
+    "Bought back (settles 28 Sep)",
+    "Due 25 Jan 2027"
+   ],
+   "note": "Source: Republic tender results, 22 Sep 2026. Purchase price 100.625 plus accrued interest; total principal cost US$1,393.8 mn.",
+   "order": 10,
+   "subtitle": "5.95% bond due 25 Jan 2027, US$ million",
+   "title": "January 2027 maturity after the buyback",
+   "type": "bar",
+   "unit": " mn",
+   "id": "jan2027"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1049.3,
+      1096.6,
+      1116.3
+     ],
+     "label": "Remittances",
+     "newPoints": [
+      2
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "Jun-26",
+    "Jul-26",
+    "Aug-26"
+   ],
+   "note": "Source: BCRD. July derived from the August release (+1.8 percent m/m). January to August US$8,432.7 mn, +6.5 percent.",
+   "order": 8,
+   "subtitle": "US$ million",
+   "title": "Monthly remittance inflows",
+   "type": "bar",
+   "unit": " mn",
+   "id": "remittances"
+  }
+ ],
+ "meta": {
+  "footnote": "Green marks items released in the seven days to the last update. Updated daily at 10:00 ET from official sources (BCRD, MHE, DIGEPRES, DGII, DGCP, MICM, MITUR, Presidencia, Congress) and the main press (Diario Libre, Listín Diario, elDinero, Acento, elCaribe, Hoy, Noticias SIN, EFE). Budget execution uses the newest DIGEPRES weekly (18 Sep). Ratios are against the vigente appropriation.",
+  "kpis": [
+   {
+    "detail": "2039s at 6.85%; 4.1x covered",
+    "isNew": true,
+    "label": "New global bond, 22 Sep",
+    "unit": " US$ bn",
+    "value": "1.6"
+   },
+   {
+    "detail": "from US$1.7 bn after buyback",
+    "isNew": true,
+    "label": "Left due Jan 2027",
+    "unit": " US$ mn",
+    "value": "315"
+   },
+   {
+    "detail": "RD$208.5 bn; primary +26.2 bn",
+    "isNew": true,
+    "label": "CG balance to 18 Sep",
+    "unit": "% GDP",
+    "value": "-2.4"
+   },
+   {
+    "detail": "of vigente; 71.5% of year gone",
+    "isNew": true,
+    "label": "Spending executed",
+    "unit": "%",
+    "value": "69.9"
+   },
+   {
+    "detail": "of vigente; RD$88.3 bn",
+    "isNew": true,
+    "label": "Electricity transfers",
+    "unit": "%",
+    "value": "92.8"
+   },
+   {
+    "detail": "MICM >33.8 incl. week to 25 Sep",
+    "isNew": true,
+    "label": "Fuel subsidy, DIGEPRES",
+    "unit": " RD$ bn",
+    "value": "32.0"
+   },
+   {
+    "detail": "Primary surplus 0.3%",
+    "isNew": true,
+    "label": "2027 budget bill deficit",
+    "unit": "% GDP",
+    "value": "3.4"
+   },
+   {
+    "detail": "July +4.6% y/y; Aug due",
+    "isNew": false,
+    "label": "Activity, IMAE Jan to Jul",
+    "unit": "%",
+    "value": "4.5"
+   },
+   {
+    "detail": "Band 4 ± 1; fuel prices up 19 Sep",
+    "isNew": false,
+    "label": "Inflation, August",
+    "unit": "%",
+    "value": "5.13"
+   },
+   {
+    "detail": "Held 31 Aug",
+    "isNew": false,
+    "label": "Policy rate",
+    "unit": "%",
+    "value": "5.25"
+   },
+   {
+    "detail": "BCRD sell rate, 24 Sep",
+    "isNew": true,
+    "label": "Exchange rate",
+    "unit": " RD$/US$",
+    "value": "59.46"
+   },
+   {
+    "detail": "Q2 BoP not yet located",
+    "isNew": false,
+    "label": "Current account",
+    "unit": "",
+    "value": "Pending"
+   }
+  ],
+  "lastUpdated": "2026-09-24",
+  "lastUpdatedLabel": "24 Sep 2026",
+  "updatedBy": "Daily run; budget execution to 18 Sep",
+  "watchlist": [
+   {
+    "expected": "28 Sep",
+    "item": "Settlement of 2027 buyback and 2039 bond",
+    "source": "MHE, DGCP"
+   },
+   {
+    "expected": "Late September",
+    "item": "Rating agency comments on the 2039 bond",
+    "source": "S&P, Moody's, Fitch"
+   },
+   {
+    "expected": "Around 29 Sep",
+    "item": "DIGEPRES weekly report, week to 25 Sep",
+    "source": "DIGEPRES"
+   },
+   {
+    "expected": "Late September",
+    "item": "IMAE, August",
+    "source": "BCRD"
+   },
+   {
+    "expected": "End September",
+    "item": "Policy rate decision, September",
+    "source": "BCRD"
+   },
+   {
+    "expected": "With the bill text",
+    "item": "PGE 2027 financing table (global bonds vs domestic)",
+    "source": "DIGEPRES, Congreso"
+   },
+   {
+    "expected": "October",
+    "item": "DGCP September debt statistics (first to show the swap)",
+    "source": "DGCP"
+   },
+   {
+    "expected": "Overdue in this sweep; check BCRD directly",
+    "item": "Balance of payments, Q2 and H1 current account",
+    "source": "BCRD"
+   },
+   {
+    "expected": "25 Jan 2027",
+    "item": "Remaining US$314.8 mn of 5.95% 2027s matures",
+    "source": "DGCP"
+   }
+  ]
+ }
+}

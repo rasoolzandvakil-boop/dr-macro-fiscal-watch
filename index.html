@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dominican Republic macro-fiscal watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#F5F7FA; --surface:#FFFFFF; --ink:#1D2733; --muted:#5B6776; --rule:#D9DEE5;
+  --navy:#1F3A5F; --navy-2:#88A2C0; --new:#1E7145; --new-bg:#E6F2EA; --alert:#B23A3A; --band:rgba(31,58,95,.08);
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --bg:#10161F; --surface:#18212D; --ink:#E4E9F0; --muted:#9AA6B5; --rule:#2A3544;
+  --navy:#8FB0D8; --navy-2:#4D6685; --new:#5CC389; --new-bg:#163326; --alert:#E07A7A; --band:rgba(143,176,216,.10);
+}}
+:root[data-theme="dark"]{
+  --bg:#10161F; --surface:#18212D; --ink:#E4E9F0; --muted:#9AA6B5; --rule:#2A3544;
+  --navy:#8FB0D8; --navy-2:#4D6685; --new:#5CC389; --new-bg:#163326; --alert:#E07A7A; --band:rgba(143,176,216,.10);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding:20px 24px 48px}
+
+/* masthead */
+.mast{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:3px solid var(--navy)}
+.mast h1{margin:0;font:600 22px/1.2 var(--sans);letter-spacing:-.01em}
+.mast .sub{color:var(--muted);font-size:13px}
+.stamp{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stamp .when{font-size:13px;color:var(--muted);text-align:right}
+.stamp .when strong{color:var(--ink);font-weight:600}
+.btn{border:1px solid var(--navy);background:var(--navy);color:var(--surface);padding:7px 14px;border-radius:4px;cursor:pointer;font-weight:600;font-size:13px}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn[disabled]{opacity:.5;cursor:default}
+.legend-new{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--new);display:inline-block;flex:none}
+
+/* lead story */
+.lead{display:grid;grid-template-columns:1fr;gap:4px;padding:22px 0 20px;border-bottom:1px solid var(--rule)}
+.lead .meta{font-size:13px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lead h2{margin:4px 0 6px;font:600 clamp(24px,3.2vw,34px)/1.15 var(--serif);max-width:28em}
+.lead p{margin:0;max-width:72ch;font-size:16px}
+.lead a.src{font-size:13px;color:var(--navy);margin-top:6px;display:inline-block}
+
+/* brief */
+.brief{margin:16px 0 0;padding:14px 16px;background:var(--surface);border-left:3px solid var(--navy);display:none}
+.brief.on{display:block}
+.brief p{margin:0;max-width:78ch;white-space:pre-wrap}
+.brief .hd{font-size:12px;color:var(--muted);margin-bottom:6px}
+
+/* kpi strip */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));background:var(--surface);border:1px solid var(--rule);margin:20px 0}
+.kpi{padding:12px 14px;border-right:1px solid var(--rule);min-width:0}
+.kpi:last-child{border-right:0}
+.kpi .l{font-size:12px;color:var(--muted);line-height:1.3}
+.kpi .v{font:600 24px/1.2 var(--sans);font-variant-numeric:tabular-nums;margin:4px 0 2px}
+.kpi .v small{font-size:13px;font-weight:500;color:var(--muted);margin-left:2px}
+.kpi .d{font-size:12px;color:var(--muted)}
+.kpi.new .v{color:var(--new)}
+
+/* main grid */
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+@media (max-width:900px){.main{grid-template-columns:1fr}}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 10px}
+.sec-h h3{margin:0;font:600 16px/1.3 var(--sans)}
+.sec-h span{font-size:12px;color:var(--muted)}
+
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.chip{border:1px solid var(--rule);background:var(--surface);color:var(--ink);padding:4px 10px;border-radius:14px;font-size:12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--surface)}
+
+.feed{list-style:none;margin:0;padding:0}
+.item{padding:12px 0;border-bottom:1px solid var(--rule)}
+.item .m{font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item .tag{border:1px solid var(--rule);padding:0 6px;border-radius:3px}
+.item h4{margin:3px 0 4px;font:600 16px/1.3 var(--serif)}
+.item h4 a{text-decoration:none}
+.item h4 a:hover{text-decoration:underline}
+.item p{margin:0;font-size:14px;color:var(--ink)}
+.item.new h4{color:var(--new)}
+.empty{padding:18px;background:var(--surface);border:1px dashed var(--rule);color:var(--muted);font-size:14px}
+
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:640px){.charts{grid-template-columns:1fr}}
+.fig{background:var(--surface);border:1px solid var(--rule);padding:14px 14px 10px;min-width:0}
+.fig h5{margin:0;font:600 14px/1.3 var(--sans)}
+.fig .s{font-size:12px;color:var(--muted);margin:2px 0 8px}
+.fig .cv{position:relative;height:210px}
+.fig .n{font-size:11.5px;color:var(--muted);margin-top:8px;font-style:italic;line-height:1.4}
+
+.watch{margin-top:28px}
+.watch table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--rule);font-size:14px}
+.watch th,.watch td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+.watch th{font-weight:600;font-size:12px;color:var(--muted)}
+.tbl{overflow-x:auto}
+.foot{margin-top:24px;font-size:12px;color:var(--muted);max-width:90ch}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <h1>Dominican Republic macro-fiscal watch</h1>
+      <div class="sub">Fiscal announcements, activity, prices, external accounts and debt, from official releases and the press</div>
+    </div>
+    <div class="stamp">
+      <span class="legend-new"><span class="dot"></span>New since last update</span>
+      <div class="when" id="when">Loading…</div>
+      
+    </div>
+  </header>
+
+  <section class="lead" id="lead" aria-live="polite"></section>
+  <section class="brief" id="brief"><div class="hd">Generated brief from the items below</div><p id="briefText"></p></section>
+
+  <section class="kpis" id="kpis" aria-label="Latest indicators"></section>
+
+  <div class="main">
+    <section>
+      <div class="sec-h"><h3>News and releases</h3><span id="count"></span></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter by topic"></div>
+      <ul class="feed" id="feed"></ul>
+    </section>
+    <section>
+      <div class="sec-h"><h3>Charts</h3><span>Green marks the latest release</span></div>
+      <div class="charts" id="charts"></div>
+    </section>
+  </div>
+
+  <section class="watch">
+    <div class="sec-h"><h3>Coming up</h3><span>Expected releases the daily update will look for</span></div>
+    <div class="tbl"><table><thead><tr><th>Release</th><th>Source</th><th>Expected</th></tr></thead><tbody id="watch"></tbody></table></div>
+  </section>
+
+  <p class="foot" id="foot"></p>
+</div>
+
+<script>
+const TOPICS = ["All","Fiscal","Growth","Prices & rates","External","Debt"];
+let state = { news:[], series:[], meta:null, topic:"All" };
+const charts = {};
+
+function css(v){ return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+function fmtDate(s){ if(!s) return ""; const d=new Date(s+"T12:00:00"); return d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}); }
+function el(tag, attrs={}, text){ const e=document.createElement(tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(text!=null) e.textContent=text; return e; }
+
+function renderMeta(){
+  const m = state.meta;
+  const when = document.getElementById("when");
+  when.textContent = "";
+  if(!m){ when.textContent = "No update recorded yet"; return; }
+  when.append("Updated ");
+  when.append(el("strong",{}, m.lastUpdatedLabel || m.lastUpdated || ""));
+  if(m.updatedBy){ when.append(el("br")); when.append(m.updatedBy); }
+
+  const k = document.getElementById("kpis"); k.textContent="";
+  (m.kpis||[]).forEach(x=>{
+    const d = el("div",{class:"kpi"+(x.isNew?" new":"")});
+    d.append(el("div",{class:"l"},x.label));
+    const v = el("div",{class:"v"},x.value); if(x.unit) v.append(el("small",{},x.unit)); d.append(v);
+    d.append(el("div",{class:"d"},x.detail||""));
+    k.append(d);
+  });
+
+  const w = document.getElementById("watch"); w.textContent="";
+  (m.watchlist||[]).forEach(r=>{
+    const tr=el("tr"); tr.append(el("td",{},r.item)); tr.append(el("td",{},r.source||"")); tr.append(el("td",{},r.expected||"")); w.append(tr);
+  });
+  document.getElementById("foot").textContent = m.footnote || "";
+}
+
+function renderLead(){
+  const lead = document.getElementById("lead"); lead.textContent="";
+  const top = state.news.find(n=>n.lead) || state.news[0];
+  if(!top){ lead.append(el("div",{class:"empty"},"No news items yet. The daily update writes items here; ask Claude to run it to fill the page.")); return; }
+  const meta = el("div",{class:"meta"});
+  if(top.isNew) meta.append(el("span",{class:"dot"}));
+  meta.append(fmtDate(top.date)+"  |  "+(top.source||"")+"  |  "+(top.topic||""));
+  lead.append(meta);
+  lead.append(el("h2",{},top.title));
+  lead.append(el("p",{},top.summary||""));
+  if(top.url){ const a=el("a",{class:"src",href:top.url,target:"_blank",rel:"noopener"},"Read the source"); lead.append(a); }
+}
+
+function renderFilters(){
+  const f=document.getElementById("filters"); f.textContent="";
+  TOPICS.forEach(t=>{
+    const b=el("button",{class:"chip","aria-pressed":String(state.topic===t)},t);
+    b.onclick=()=>{ state.topic=t; renderFilters(); renderFeed(); };
+    f.append(b);
+  });
+}
+
+function renderFeed(){
+  const ul=document.getElementById("feed"); ul.textContent="";
+  const top = state.news.find(n=>n.lead) || state.news[0];
+  const items = state.news.filter(n=>n!==top && (state.topic==="All"||n.topic===state.topic));
+  document.getElementById("count").textContent = state.news.length ? state.news.length+" items" : "";
+  if(!items.length){ ul.append(el("li",{class:"empty"}, state.news.length? "Nothing under this topic yet. Pick another filter.":"The feed is empty until the first update runs.")); return; }
+  items.forEach(n=>{
+    const li=el("li",{class:"item"+(n.isNew?" new":"")});
+    const m=el("div",{class:"m"});
+    if(n.isNew) m.append(el("span",{class:"dot","aria-label":"new"}));
+    m.append(fmtDate(n.date)); m.append(el("span",{class:"tag"},n.topic||"")); m.append(n.source||"");
+    li.append(m);
+    const h=el("h4"); if(n.url){ h.append(el("a",{href:n.url,target:"_blank",rel:"noopener"},n.title)); } else h.textContent=n.title;
+    li.append(h);
+    li.append(el("p",{},n.summary||""));
+    ul.append(li);
+  });
+}
+
+function colorFor(style){
+  return ({primary:css("--navy"),secondary:css("--navy-2"),new:css("--new"),alert:css("--alert"),muted:css("--muted")})[style]||css("--navy");
+}
+
+function renderCharts(){
+  const box=document.getElementById("charts");
+  Object.values(charts).forEach(c=>c.destroy());
+  for(const k in charts) delete charts[k];
+  box.textContent="";
+  if(!state.series.length){ box.append(el("div",{class:"empty"},"Charts appear once series data is written.")); return; }
+  if(typeof Chart==="undefined"){ box.append(el("div",{class:"empty"},"The chart library did not load. Reload the page to try again.")); return; }
+  const ink=css("--ink"), muted=css("--muted"), rule=css("--rule");
+  Chart.defaults.font.family = css("--sans") ? "Public Sans, system-ui, sans-serif" : undefined;
+  Chart.defaults.color = muted;
+  [...state.series].sort((a,b)=>(a.order||0)-(b.order||0)).forEach(s=>{
+    const fig=el("figure",{class:"fig"}); fig.style.margin="0";
+    fig.append(el("h5",{},s.title)); fig.append(el("div",{class:"s"},s.subtitle||""));
+    const cv=el("div",{class:"cv"}); const canvas=el("canvas",{role:"img","aria-label":s.title}); cv.append(canvas); fig.append(cv);
+    if(s.note) fig.append(el("div",{class:"n"},s.note));
+    box.append(fig);
+
+    const datasets=(s.datasets||[]).map(d=>{
+      const base=colorFor(d.style);
+      const pointColors = d.newPoints ? d.data.map((_,i)=>d.newPoints.includes(i)?css("--new"):base) : base;
+      const o={label:d.label,data:d.data,type:d.type||s.type||"line",borderColor:pointColors,backgroundColor:pointColors,
+        pointBackgroundColor:pointColors,pointBorderColor:pointColors,borderWidth:d.dashed?1.5:2,pointRadius:(d.type||s.type)==="line"?3:0,
+        tension:0,spanGaps:true,borderDash:d.dashed?[5,4]:[],order:d.order||0};
+      if((d.type||s.type)==="line"){ o.borderColor=base; o.segment={borderColor:ctx=>base}; }
+      if(d.fillBand){ o.backgroundColor=css("--band"); o.borderColor="transparent"; o.pointRadius=0; o.fill=d.fillBand; }
+      return o;
+    });
+    charts[s.id]=new Chart(canvas,{
+      type:s.type||"line",
+      data:{labels:s.labels,datasets},
+      options:{responsive:true,maintainAspectRatio:false,animation:false,
+        interaction:{mode:"index",intersect:false},
+        plugins:{legend:{display:datasets.filter(d=>d.label).length>1,position:"bottom",labels:{boxWidth:10,boxHeight:10,font:{size:11},filter:i=>!!i.text}},
+          tooltip:{callbacks:{label:c=>c.dataset.label?`${c.dataset.label}: ${c.formattedValue}${s.unit||""}`:`${c.formattedValue}${s.unit||""}`}}},
+        scales:{x:{grid:{display:false},ticks:{font:{size:11},maxRotation:0,autoSkip:true}},
+          y:{grid:{color:rule},border:{display:false},ticks:{font:{size:11},callback:v=>v+(s.unitTick||"")},
+             suggestedMin:s.yMin,suggestedMax:s.yMax}}}
+    });
+  });
+}
+
+function renderAll(){ renderMeta(); renderLead(); renderFilters(); renderFeed(); renderCharts(); }
+renderAll();
+
+(async()=>{
+  try{
+    const r = await fetch("data.json",{cache:"no-store"});
+    const d = await r.json();
+    state.meta=d.meta; state.news=d.news; state.series=d.series; renderAll();
+  }catch(e){ document.getElementById("when").textContent="Could not load data.json"; }
+})();
+
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>renderCharts());
+</script>
+</body>
+</html>
