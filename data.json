@@ -4075,7 +4075,7 @@
    "topic": "Fiscal",
    "type": "line",
    "unit": " bn",
-   "wide": true,
+   "wide": false,
    "id": "fi_rolling"
   },
   {
@@ -5053,6 +5053,21 @@
       7.6
      ],
      "label": "Professional services",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      4.4,
+      2.8,
+      0.6,
+      2.2,
+      6.1,
+      2.5,
+      3.9,
+      6.3
+     ],
+     "label": "Other market services",
      "strong": false,
      "style": "primary"
     },
@@ -6256,6 +6271,1369 @@
    "type": "line",
    "unit": "%",
    "id": "pr_rate"
+  },
+  {
+   "datasets": [],
+   "detail": true,
+   "labels": [],
+   "order": 30,
+   "subtitle": "",
+   "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. Peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
+   "title": "Below the line: what falls due",
+   "topic": "Debt",
+   "type": "note",
+   "wide": true,
+   "id": "de_btl_note"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      413.5,
+      20,
+      69.9,
+      -135,
+      -35.1,
+      -39.9,
+      -112.5,
+      -34.3
+     ],
+     "label": "2025",
+     "style": "secondary"
+    },
+    {
+     "data": [
+      263.3,
+      207,
+      19.3,
+      -113.7,
+      -16.5,
+      -25.6,
+      -110.9,
+      -17.2
+     ],
+     "label": "2026",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Global bonds sold",
+    "Domestic bonds sold",
+    "Foreign loans drawn",
+    "Global bonds repaid",
+    "Domestic bonds repaid",
+    "Foreign loans repaid",
+    "Deposits, assets",
+    "Other, net"
+   ],
+   "note": "The bars add to the deficit: RD$205.8 billion in 2026 and RD$146.5 billion a year earlier. Budgetary central government. Minus on deposits and assets means a build-up. Global bonds repaid include the September buyback. Other covers unpaid bills, issue premiums, bank loans and the statistical discrepancy. Source: Hacienda, statement of operations; staff grouping.",
+   "order": 24,
+   "subtitle": "RD$ billion, January to October",
+   "tall": true,
+   "title": "How the 2026 deficit was financed",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "id": "de_btl_real"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      0.51,
+      1.3,
+      2.27,
+      2,
+      1.2,
+      3.07,
+      1.78,
+      1.25,
+      1.6,
+      0.75,
+      2,
+      1.5,
+      1.6,
+      0.9
+     ],
+     "label": "Dollar bonds",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.65,
+      0.89,
+      0.92,
+      0.91,
+      0.97,
+      0.64,
+      0.81,
+      0.76,
+      0.82,
+      0.86,
+      0.84,
+      0.84,
+      0.63,
+      0.48
+     ],
+     "label": "Foreign loans (about 92% dollars, 8% euros)",
+     "style": "c2"
+    },
+    {
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.99,
+      0,
+      1.13,
+      1.68,
+      2,
+      0,
+      0,
+      0
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      0.16,
+      1.32,
+      1.24,
+      0.64,
+      2.26,
+      0.81,
+      0,
+      3.07,
+      1.56,
+      0,
+      0,
+      0.32,
+      0,
+      0.57
+     ],
+     "label": "Peso bonds sold at home",
+     "style": "c4"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037",
+    "2038",
+    "2039",
+    "2040"
+   ],
+   "note": "Peso bonds sold abroad are fixed in pesos and paid in dollars. Dollar bonds include US$1.5 billion issued at home. Loan repayments are Crédito Público's external projection of August 2025 less the bonds in it, and include loans signed but not yet disbursed. Excludes RD$132 billion of central bank recapitalization bonds. The 2027 budget has RD$110.2 billion of principal, against RD$82.8 billion here: domestic is the same, external is US$0.4 billion higher, and the published documents do not explain why. Source: staff calculations from Crédito Público (debt service projections, bond lists to April and August 2026) and Hacienda and Crédito Público notices for later issues and the buyback.",
+   "order": 31,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Principal falling due, by currency",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "wide": true,
+   "id": "de_due_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      0.31,
+      0.16,
+      0.1,
+      0.56,
+      1.3,
+      0.59,
+      1.78,
+      0.49,
+      0.48,
+      0.48
+     ],
+     "label": "US$ bn",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Jan 2027, dollar 5.95%",
+    "Feb 2027, peso 11.25%",
+    "Apr 2027, dollar 8.625%",
+    "Jun 2028, peso 8%",
+    "Jul 2028, dollar 6%",
+    "Aug 2028, peso 10.75%",
+    "Feb 2029, dollar 5.5%",
+    "Jun 2029, dollar 6.95% (local)",
+    "Jul 2029, peso 11.375%",
+    "Sep 2029, peso 12.75%"
+   ],
+   "note": "January 2027 is what remains after the September buyback of US$1.39 billion. Smaller maturities are left out: US$0.10 billion in March 2027, US$0.16 billion in early 2028 and US$0.28 billion in November 2029, as are the central bank recapitalization bonds. Source: Crédito Público bond lists.",
+   "order": 35,
+   "subtitle": "US$ billion",
+   "tall": true,
+   "title": "Main bonds maturing in 2027-29",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "id": "de_due_next"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      2.58,
+      2.58,
+      2.44,
+      2.29,
+      2.15,
+      2.07,
+      1.83,
+      1.7,
+      1.62
+     ],
+     "label": "Dollars and euros",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.59,
+      0.52,
+      0.52
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      1.93,
+      1.88,
+      1.78,
+      1.6,
+      1.47,
+      1.31,
+      1.26,
+      1.06,
+      0.78
+     ],
+     "label": "Peso debt at home",
+     "style": "c4"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "note": "The interest part of the chart above. Loan interest uses Crédito Público's own floating-rate assumptions of August 2025.",
+   "order": 34,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Interest falling due, by currency",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "id": "de_int_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      42.82,
+      18.41,
+      6.11,
+      0.81
+     ],
+     "label": "US$ bn",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Dollars",
+    "Pesos, at home",
+    "Pesos, sold abroad",
+    "Euros"
+   ],
+   "note": "Non-financial public sector, total US$68.2 billion: 64% in foreign currency and 36% in pesos. Other currencies are US$0.03 billion. Converted at the end-September exchange rate. Source: Crédito Público, debt by currency.",
+   "order": 23,
+   "subtitle": "US$ billion, end-September 2026",
+   "title": "Debt outstanding by currency",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "id": "de_stock_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      3.75,
+      4.77,
+      5.64,
+      5.2,
+      4.33,
+      5.77,
+      4.42,
+      3.71,
+      4.05,
+      3.07,
+      4.16,
+      3.5,
+      3.25,
+      2.3
+     ],
+     "label": "Dollars and euros",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      1.58,
+      0.52,
+      1.65,
+      1.98,
+      2.1,
+      0,
+      0,
+      0
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      2.09,
+      3.2,
+      3.02,
+      2.23,
+      3.72,
+      2.12,
+      1.26,
+      4.13,
+      2.34,
+      0.7,
+      0.7,
+      1.02,
+      0.67,
+      1.21
+     ],
+     "label": "Peso debt at home",
+     "style": "c4"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037",
+    "2038",
+    "2039",
+    "2040"
+   ],
+   "note": "Peso debt at home includes interest on the central bank recapitalization bonds, but not their principal or the yearly transfers to the central bank. Excludes fees and all borrowing still to come. Source: staff calculations from Crédito Público (debt service projections, bond lists to April and August 2026) and Hacienda and Crédito Público notices for later issues and the buyback.",
+   "order": 32,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Principal and interest falling due, by currency",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "wide": true,
+   "id": "de_svc_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1.32,
+      3.51,
+      4.43,
+      3.55,
+      4.43,
+      4.51,
+      3.59,
+      5.08,
+      5.12
+     ],
+     "label": "Principal",
+     "style": "c1"
+    },
+    {
+     "data": [
+      5.17,
+      5.12,
+      4.88,
+      4.54,
+      4.27,
+      4.03,
+      3.68,
+      3.28,
+      2.92
+     ],
+     "label": "Interest",
+     "style": "c2"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "note": "Same perimeter and exchange rate as the charts by currency. Interest falls only because new borrowing is left out. The 2027 budget has RD$351.3 billion of interest, which includes new debt; this chart has RD$323.4 billion.",
+   "order": 33,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Principal and interest falling due",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": " bn",
+   "id": "de_svc_pi"
+  },
+  {
+   "detail": true,
+   "order": 29,
+   "text": "Consolidated public debt was 56.6 percent of GDP at the end of 2026Q3: 47.0 percent for the non-financial public sector and 11.1 percent for the central bank, before netting out the recapitalization bonds. Central government debt was US$48.2 billion external and US$19.9 billion domestic. The same charts are under Debt.",
+   "title": "Public debt",
+   "topic": "Fiscal",
+   "type": "note",
+   "id": "fd_note"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      0.45,
+      0.27,
+      0.04,
+      0.14,
+      -0.03,
+      -0.04,
+      0.12,
+      0.18,
+      0.2,
+      0.33
+     ],
+     "label": "Professional services",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.29,
+      0.36,
+      0.32,
+      0.09,
+      0.27,
+      0.23,
+      0.27,
+      0.25,
+      0.25,
+      0.27
+     ],
+     "label": "Real estate",
+     "style": "c2"
+    },
+    {
+     "data": [
+      0.26,
+      0.46,
+      0.22,
+      -0.2,
+      0.13,
+      -0.07,
+      0.35,
+      0.49,
+      0.23,
+      0.24
+     ],
+     "label": "Education",
+     "style": "c3"
+    },
+    {
+     "data": [
+      0.19,
+      0.16,
+      0.13,
+      0.08,
+      0.02,
+      0.07,
+      0.18,
+      0.08,
+      0.11,
+      0.19
+     ],
+     "label": "Other market services",
+     "style": "c4"
+    },
+    {
+     "data": [
+      0,
+      0.17,
+      0.12,
+      0,
+      0.02,
+      0.07,
+      0.1,
+      0.22,
+      0.12,
+      0.12
+     ],
+     "label": "Public administration",
+     "style": "c5"
+    },
+    {
+     "data": [
+      0.16,
+      0.18,
+      0.18,
+      0.1,
+      0.16,
+      0.05,
+      0.02,
+      0,
+      0.07,
+      0.08
+     ],
+     "label": "Health",
+     "style": "c6"
+    },
+    {
+     "data": [
+      0.17,
+      0.16,
+      0.13,
+      0.07,
+      0,
+      0.02,
+      0.02,
+      0.01,
+      0.05,
+      0.07
+     ],
+     "label": "Energy, water, communications",
+     "style": "c7"
+    },
+    {
+     "data": [
+      1.52,
+      1.75,
+      1.13,
+      0.27,
+      0.57,
+      0.33,
+      1.05,
+      1.22,
+      1.03,
+      1.31
+     ],
+     "label": "Total other services",
+     "order": -1,
+     "style": "ink",
+     "type": "line"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2"
+   ],
+   "note": "Splits the other services group in the chart above; the parts add up to that group. Other market services is BCRD's own category (otras actividades de servicios de mercado). Education and health include public and private providers. Through 2026Q2. Source: BCRD, GDP by sector of origin.",
+   "order": -5.5,
+   "stacked": true,
+   "subtitle": "Percentage points of annual GDP growth, by quarter",
+   "title": "Inside other services",
+   "topic": "Growth",
+   "type": "bar",
+   "unit": " pp",
+   "wide": true,
+   "id": "gd_services"
+  },
+  {
+   "datasets": [],
+   "detail": true,
+   "labels": [],
+   "order": 42,
+   "subtitle": "",
+   "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. Peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
+   "title": "Below the line: what falls due",
+   "topic": "Fiscal",
+   "type": "note",
+   "wide": true,
+   "id": "fd_btl_note"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      413.5,
+      20,
+      69.9,
+      -135,
+      -35.1,
+      -39.9,
+      -112.5,
+      -34.3
+     ],
+     "label": "2025",
+     "style": "secondary"
+    },
+    {
+     "data": [
+      263.3,
+      207,
+      19.3,
+      -113.7,
+      -16.5,
+      -25.6,
+      -110.9,
+      -17.2
+     ],
+     "label": "2026",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Global bonds sold",
+    "Domestic bonds sold",
+    "Foreign loans drawn",
+    "Global bonds repaid",
+    "Domestic bonds repaid",
+    "Foreign loans repaid",
+    "Deposits, assets",
+    "Other, net"
+   ],
+   "note": "The bars add to the deficit: RD$205.8 billion in 2026 and RD$146.5 billion a year earlier. Budgetary central government. Minus on deposits and assets means a build-up. Global bonds repaid include the September buyback. Other covers unpaid bills, issue premiums, bank loans and the statistical discrepancy. Source: Hacienda, statement of operations; staff grouping.",
+   "order": 36,
+   "subtitle": "RD$ billion, January to October",
+   "tall": true,
+   "title": "How the 2026 deficit was financed",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_btl_real"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      0.51,
+      1.3,
+      2.27,
+      2,
+      1.2,
+      3.07,
+      1.78,
+      1.25,
+      1.6,
+      0.75,
+      2,
+      1.5,
+      1.6,
+      0.9
+     ],
+     "label": "Dollar bonds",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.65,
+      0.89,
+      0.92,
+      0.91,
+      0.97,
+      0.64,
+      0.81,
+      0.76,
+      0.82,
+      0.86,
+      0.84,
+      0.84,
+      0.63,
+      0.48
+     ],
+     "label": "Foreign loans (about 92% dollars, 8% euros)",
+     "style": "c2"
+    },
+    {
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.99,
+      0,
+      1.13,
+      1.68,
+      2,
+      0,
+      0,
+      0
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      0.16,
+      1.32,
+      1.24,
+      0.64,
+      2.26,
+      0.81,
+      0,
+      3.07,
+      1.56,
+      0,
+      0,
+      0.32,
+      0,
+      0.57
+     ],
+     "label": "Peso bonds sold at home",
+     "style": "c4"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037",
+    "2038",
+    "2039",
+    "2040"
+   ],
+   "note": "Peso bonds sold abroad are fixed in pesos and paid in dollars. Dollar bonds include US$1.5 billion issued at home. Loan repayments are Crédito Público's external projection of August 2025 less the bonds in it, and include loans signed but not yet disbursed. Excludes RD$132 billion of central bank recapitalization bonds. The 2027 budget has RD$110.2 billion of principal, against RD$82.8 billion here: domestic is the same, external is US$0.4 billion higher, and the published documents do not explain why. Source: staff calculations from Crédito Público (debt service projections, bond lists to April and August 2026) and Hacienda and Crédito Público notices for later issues and the buyback.",
+   "order": 43,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Principal falling due, by currency",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "wide": true,
+   "id": "fd_due_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      0.31,
+      0.16,
+      0.1,
+      0.56,
+      1.3,
+      0.59,
+      1.78,
+      0.49,
+      0.48,
+      0.48
+     ],
+     "label": "US$ bn",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Jan 2027, dollar 5.95%",
+    "Feb 2027, peso 11.25%",
+    "Apr 2027, dollar 8.625%",
+    "Jun 2028, peso 8%",
+    "Jul 2028, dollar 6%",
+    "Aug 2028, peso 10.75%",
+    "Feb 2029, dollar 5.5%",
+    "Jun 2029, dollar 6.95% (local)",
+    "Jul 2029, peso 11.375%",
+    "Sep 2029, peso 12.75%"
+   ],
+   "note": "January 2027 is what remains after the September buyback of US$1.39 billion. Smaller maturities are left out: US$0.10 billion in March 2027, US$0.16 billion in early 2028 and US$0.28 billion in November 2029, as are the central bank recapitalization bonds. Source: Crédito Público bond lists.",
+   "order": 47,
+   "subtitle": "US$ billion",
+   "tall": true,
+   "title": "Main bonds maturing in 2027-29",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_due_next"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1250,
+      1500,
+      1600
+     ],
+     "label": "Amount",
+     "newPoints": [
+      2
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "Feb: 8-yr, 5.75%",
+    "Feb: 12.25-yr, 6.15%",
+    "Sep: 2039, 6.85%"
+   ],
+   "note": "Sources: MHE; PR Newswire. The September bond financed the buyback of the 2027s; net new face value from it is about US$215 mn. 2026 global issuance totals US$4.35 bn gross.",
+   "order": 33,
+   "subtitle": "US$ million, by tranche",
+   "title": "Sovereign global bonds priced in 2026",
+   "type": "bar",
+   "unit": " mn",
+   "id": "fd_globals2026",
+   "topic": "Fiscal",
+   "detail": true
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      2.58,
+      2.58,
+      2.44,
+      2.29,
+      2.15,
+      2.07,
+      1.83,
+      1.7,
+      1.62
+     ],
+     "label": "Dollars and euros",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.59,
+      0.52,
+      0.52
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      1.93,
+      1.88,
+      1.78,
+      1.6,
+      1.47,
+      1.31,
+      1.26,
+      1.06,
+      0.78
+     ],
+     "label": "Peso debt at home",
+     "style": "c4"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "note": "The interest part of the chart above. Loan interest uses Crédito Público's own floating-rate assumptions of August 2025.",
+   "order": 46,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Interest falling due, by currency",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_int_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1700,
+      1385.2,
+      314.8
+     ],
+     "label": "US$ mn",
+     "newPoints": [
+      1,
+      2
+     ],
+     "style": "primary"
+    }
+   ],
+   "labels": [
+    "Outstanding before offer",
+    "Bought back (settles 28 Sep)",
+    "Due 25 Jan 2027"
+   ],
+   "note": "Source: Republic tender results, 22 Sep 2026. Purchase price 100.625 plus accrued interest; total principal cost US$1,393.8 mn.",
+   "order": 34,
+   "subtitle": "5.95% bond due 25 Jan 2027, US$ million",
+   "title": "January 2027 maturity after the buyback",
+   "type": "bar",
+   "unit": " mn",
+   "id": "fd_jan2027",
+   "topic": "Fiscal",
+   "detail": true
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      38.5,
+      38.4,
+      38.7,
+      38.8,
+      39,
+      38.8,
+      40.7,
+      40.7,
+      43.8,
+      44.3,
+      44.1,
+      45.5,
+      48.2,
+      48,
+      48.2
+     ],
+     "label": "External",
+     "style": "c1"
+    },
+    {
+     "data": [
+      16.2,
+      16.2,
+      16.1,
+      15.8,
+      16.1,
+      16.8,
+      16.5,
+      16.7,
+      15.7,
+      16.6,
+      16.2,
+      16,
+      18.1,
+      19.3,
+      19.9
+     ],
+     "label": "Domestic",
+     "style": "c2"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
+   "note": "Domestic debt includes the bonds held by the central bank for its recapitalization. Source: MHE and BCRD.",
+   "order": 31,
+   "stacked": true,
+   "subtitle": "US$ billion, end of quarter",
+   "title": "Central government debt by origin",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_origin"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      59.6,
+      59.7,
+      60.6,
+      58.8,
+      58.4,
+      58.3,
+      59.2,
+      57.4,
+      57.2,
+      58.6,
+      57.8,
+      57.9,
+      55.4,
+      56,
+      56.6
+     ],
+     "label": "Consolidated public sector",
+     "newPoints": [
+      14
+     ],
+     "noPoints": true,
+     "style": "primary"
+    },
+    {
+     "data": [
+      45.5,
+      45.4,
+      45.6,
+      45.4,
+      44.4,
+      44.7,
+      46,
+      46.2,
+      46.6,
+      47.7,
+      47.2,
+      48.1,
+      45.8,
+      46.5,
+      47
+     ],
+     "label": "Non-financial public sector",
+     "noPoints": true,
+     "style": "c2"
+    },
+    {
+     "data": [
+      16.1,
+      16.3,
+      16.9,
+      15.2,
+      15.8,
+      15.4,
+      14.9,
+      12.9,
+      12.2,
+      12.6,
+      12.3,
+      11.4,
+      11.2,
+      11.1,
+      11.1
+     ],
+     "label": "Central bank",
+     "noPoints": true,
+     "style": "c3"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
+   "note": "Each quarter is divided by that year's full-year GDP, so ratios step down every first quarter. The consolidated total nets out the bonds the government issued to recapitalize the central bank. Source: MHE and BCRD, consolidated debt by sector.",
+   "order": 30,
+   "subtitle": "Percent of GDP, end of quarter",
+   "title": "Public debt by sector",
+   "topic": "Fiscal",
+   "type": "line",
+   "unit": "%",
+   "wide": true,
+   "yMin": 0,
+   "id": "fd_sector"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      42.82,
+      18.41,
+      6.11,
+      0.81
+     ],
+     "label": "US$ bn",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Dollars",
+    "Pesos, at home",
+    "Pesos, sold abroad",
+    "Euros"
+   ],
+   "note": "Non-financial public sector, total US$68.2 billion: 64% in foreign currency and 36% in pesos. Other currencies are US$0.03 billion. Converted at the end-September exchange rate. Source: Crédito Público, debt by currency.",
+   "order": 35,
+   "subtitle": "US$ billion, end-September 2026",
+   "title": "Debt outstanding by currency",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_stock_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      3.75,
+      4.77,
+      5.64,
+      5.2,
+      4.33,
+      5.77,
+      4.42,
+      3.71,
+      4.05,
+      3.07,
+      4.16,
+      3.5,
+      3.25,
+      2.3
+     ],
+     "label": "Dollars and euros",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      1.58,
+      0.52,
+      1.65,
+      1.98,
+      2.1,
+      0,
+      0,
+      0
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      2.09,
+      3.2,
+      3.02,
+      2.23,
+      3.72,
+      2.12,
+      1.26,
+      4.13,
+      2.34,
+      0.7,
+      0.7,
+      1.02,
+      0.67,
+      1.21
+     ],
+     "label": "Peso debt at home",
+     "style": "c4"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037",
+    "2038",
+    "2039",
+    "2040"
+   ],
+   "note": "Peso debt at home includes interest on the central bank recapitalization bonds, but not their principal or the yearly transfers to the central bank. Excludes fees and all borrowing still to come. Source: staff calculations from Crédito Público (debt service projections, bond lists to April and August 2026) and Hacienda and Crédito Público notices for later issues and the buyback.",
+   "order": 44,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Principal and interest falling due, by currency",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "wide": true,
+   "id": "fd_svc_ccy"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      1.32,
+      3.51,
+      4.43,
+      3.55,
+      4.43,
+      4.51,
+      3.59,
+      5.08,
+      5.12
+     ],
+     "label": "Principal",
+     "style": "c1"
+    },
+    {
+     "data": [
+      5.17,
+      5.12,
+      4.88,
+      4.54,
+      4.27,
+      4.03,
+      3.68,
+      3.28,
+      2.92
+     ],
+     "label": "Interest",
+     "style": "c2"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "note": "Same perimeter and exchange rate as the charts by currency. Interest falls only because new borrowing is left out. The 2027 budget has RD$351.3 billion of interest, which includes new debt; this chart has RD$323.4 billion.",
+   "order": 45,
+   "stacked": true,
+   "subtitle": "US$ billion, debt contracted to date",
+   "title": "Principal and interest falling due",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_svc_pi"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      327.3,
+      110.2,
+      21.5,
+      5.1
+     ],
+     "label": "RD$ bn",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Deficit",
+    "Maturing debt",
+    "Unpaid bills",
+    "Financial assets"
+   ],
+   "note": "Total RD$464.1 billion: RD$147.6 billion domestic and RD$316.5 billion external. Source: Ley 103-26.",
+   "order": 32,
+   "subtitle": "RD$ billion, 2027 budget",
+   "title": "What the 2027 borrowing pays for",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": " bn",
+   "id": "fd_uses"
   }
  ],
  "meta": {
