@@ -12840,11 +12840,11 @@
    "id": "mf_cr_share"
   },
   {
-   "detail": true,
    "topic": "Prices & rates",
-   "order": -50.5,
+   "detail": true,
+   "order": -50.8,
    "title": "Letras and notes: rates at central bank auctions",
-   "subtitle": "Percent a year, average award rate",
+   "subtitle": "Percent a year, average award rate by maturity",
    "type": "line",
    "labels": [
     "Jan-22",
@@ -12910,7 +12910,73 @@
    ],
    "datasets": [
     {
-     "label": "Letras, up to 90 days",
+     "label": "Letras, up to 30 days",
+     "data": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      8.22,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      11.49,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      null,
+      8.2,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      7.31,
+      null,
+      null,
+      null,
+      null,
+      7.16,
+      7.1,
+      null,
+      7,
+      null,
+      null,
+      null,
+      6.15,
+      null,
+      null,
+      null
+     ],
+     "style": "c5"
+    },
+    {
+     "label": "Letras, 31-90 days",
      "data": [
       5.14,
       6.89,
@@ -12932,12 +12998,12 @@
       8.73,
       8.68,
       8.57,
-      8.12,
+      8.38,
       8.45,
       null,
       null,
       8.2,
-      8.28,
+      8.36,
       8.37,
       null,
       null,
@@ -12956,19 +13022,19 @@
       null,
       null,
       8.98,
-      8.3,
+      8.35,
       6.25,
       null,
       7.03,
       7.15,
-      7.18,
+      7.2,
       7.19,
       7,
-      7.01,
+      7.03,
       7.2,
       null,
       null,
-      6.15,
+      null,
       null,
       null,
       null
@@ -13241,7 +13307,7 @@
      "noPoints": true
     }
    ],
-   "note": "Dots mark months with a sale; lines join them across months without one, such as July 2024 to January 2025. Dec-26 is the auction of 22 December. Amounts can be small: the latest was RD$5.2 billion of Letras and RD$12.4 billion of longer notes. One-day Letras, sold at the policy rate, are not included. Source: BCRD, table V.1 and auction results.",
+   "note": "Dots mark months with a sale; lines join them across months without one, such as July 2024 to January 2025. Dec-26 is the auction of 22 December. Letras run up to one year; longer paper is sold as notes. One-day Letras, sold at the policy rate, are not included. Source: BCRD, table V.1 and auction results.",
    "unit": "%",
    "wide": true,
    "yMin": 0,
@@ -14538,6 +14604,194 @@
    "wide": true,
    "yMin": 0,
    "id": "fd_y_iss"
+  },
+  {
+   "topic": "Prices & rates",
+   "detail": true,
+   "order": -50.7,
+   "title": "Auction rates by maturity",
+   "subtitle": "Percent a year, last 12 months with a sale",
+   "type": "heat",
+   "labels": [
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
+   "datasets": [
+    {
+     "label": "Letras, up to 30 days",
+     "data": [
+      null,
+      null,
+      7.2,
+      7.1,
+      null,
+      7,
+      null,
+      null,
+      6.1,
+      null,
+      null,
+      null
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Letras, 31-90 days",
+     "data": [
+      7,
+      7.1,
+      7.2,
+      7.2,
+      7,
+      7,
+      7.2,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Letras, 91-180 days",
+     "data": [
+      7.1,
+      7.1,
+      7.1,
+      7,
+      8.2,
+      7.7,
+      8.1,
+      null,
+      null,
+      8.3,
+      null,
+      8.3
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Letras, 181-360 days",
+     "data": [
+      8.2,
+      8.4,
+      8.4,
+      8.3,
+      8.7,
+      8.7,
+      null,
+      null,
+      8.3,
+      8.3,
+      null,
+      10
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Notes, 1-2 years",
+     "data": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Notes, over 2 years",
+     "data": [
+      9.9,
+      9.9,
+      9.6,
+      10,
+      null,
+      null,
+      null,
+      9.8,
+      null,
+      10.8,
+      10.9,
+      11.5
+     ],
+     "style": "primary",
+     "strong": false
+    }
+   ],
+   "note": "Blank means nothing was sold at that maturity. Amounts are sometimes small: under RD$0.1 billion in some months. Source: BCRD, table V.1 and auction results.",
+   "unit": "%",
+   "wide": true,
+   "scale": 15,
+   "id": "mf_letras_tab"
+  },
+  {
+   "topic": "Prices & rates",
+   "detail": true,
+   "order": -50.6,
+   "title": "Latest auction, 22 December 2026",
+   "subtitle": "Percent a year, average award rate by time to maturity",
+   "type": "bar",
+   "labels": [
+    "107 days",
+    "345 days",
+    "1.3 years",
+    "1.9 years",
+    "5.0 years"
+   ],
+   "datasets": [
+    {
+     "label": "Letras",
+     "data": [
+      8.31,
+      10,
+      null,
+      null,
+      null
+     ],
+     "style": "c4"
+    },
+    {
+     "label": "Notes",
+     "data": [
+      null,
+      null,
+      10,
+      9.99,
+      11.47
+     ],
+     "style": "c2"
+    }
+   ],
+   "note": "Amounts sold, RD$ million: 107 days, 30; 345 days, 5,215; 1.3 years, 25; 1.9 years, 32; 5.0 years, 12,380. Offers at other maturities were not accepted or not made. Source: BCRD auction results.",
+   "unit": "%",
+   "wide": true,
+   "yMin": 0,
+   "stacked": true,
+   "id": "mf_letras_last"
   }
  ],
  "meta": {
