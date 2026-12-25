@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dominican Republic macro-fiscal watch</title>
-<meta name="claude:search" content="Dashboard of Dominican Republic macro and fiscal news, indicators and charts. Topic tabs switch between fiscal, growth, prices, external and debt views, each with detailed charts; growth adds sector tables and an experimental GDP nowcast. Also called a country monitor or macro tracker.">
+<meta name="claude:search" content="Dashboard of Dominican Republic macro and fiscal news, indicators and charts. Topic tabs switch between fiscal, real sector, monetary and financial, external and debt views, each with detailed charts; the real sector tab adds sector tables and an experimental GDP nowcast, and the monetary and financial tab adds interest rates, credit by sector and bank soundness. Also called a country monitor or macro tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
@@ -175,12 +175,14 @@ button{font:inherit}
 
 <script>
 const TOPICS = ["All","Fiscal","Growth","Prices & rates","External","Debt"];
+const LABEL = {"Growth":"Real sector","Prices & rates":"Monetary & financial"}; // stored topic -> name shown
+const lab = t => LABEL[t]||t;
 let state = { news:[], series:[], meta:null, topic:"All" };
 const charts = {};
 const slug = t => t.toLowerCase().replace(/[^a-z]+/g,"-");
-const topicFromHash = () => TOPICS.find(t=>slug(t)===location.hash.slice(1)) || "All";
+const topicFromHash = () => { const h=location.hash.slice(1); return TOPICS.find(t=>slug(lab(t))===h||slug(t)===h) || "All"; };
 state.topic = topicFromHash();
-function showTopic(){ document.getElementById("main").classList.toggle("topic",state.topic!=="All"); document.getElementById("chartsH").textContent = state.topic==="All" ? "Charts" : state.topic+": detailed charts"; renderFilters(); renderFeed(); renderCharts(); }
+function showTopic(){ document.getElementById("main").classList.toggle("topic",state.topic!=="All"); document.getElementById("chartsH").textContent = state.topic==="All" ? "Charts" : lab(state.topic)+": detailed charts"; renderFilters(); renderFeed(); renderCharts(); }
 addEventListener("hashchange",()=>{ const t=topicFromHash(); if(t!==state.topic){ state.topic=t; showTopic(); } });
 
 function css(v){ return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
@@ -222,7 +224,7 @@ function renderLead(){
   if(!top){ lead.append(el("div",{class:"empty"},"No news items yet. The daily update writes items here; ask Claude to run it to fill the page.")); return; }
   const meta = el("div",{class:"meta"});
   if(top.isNew) meta.append(el("span",{class:"dot"}));
-  meta.append(fmtDate(top.date)+"  |  "+(top.source||"")+"  |  "+(top.topic||""));
+  meta.append(fmtDate(top.date)+"  |  "+(top.source||"")+"  |  "+lab(top.topic||""));
   lead.append(meta);
   lead.append(el("h2",{},top.title));
   lead.append(el("p",{},top.summary||""));
@@ -232,8 +234,8 @@ function renderLead(){
 function renderFilters(){
   const f=document.getElementById("filters"); f.textContent="";
   TOPICS.forEach(t=>{
-    const b=el("button",{class:"chip","aria-pressed":String(state.topic===t)},t);
-    b.onclick=()=>{ state.topic=t; if(location.hash.slice(1)!==slug(t)) location.hash=slug(t); showTopic(); };
+    const b=el("button",{class:"chip","aria-pressed":String(state.topic===t)},lab(t));
+    b.onclick=()=>{ state.topic=t; if(location.hash.slice(1)!==slug(lab(t))) location.hash=slug(lab(t)); showTopic(); };
     f.append(b);
   });
 }
@@ -242,13 +244,13 @@ function renderFeed(){
   const ul=document.getElementById("feed"); ul.textContent="";
   const top = state.news.find(n=>n.lead) || state.news[0];
   const items = state.news.filter(n=>n!==top && (state.topic==="All"||n.topic===state.topic));
-  document.getElementById("count").textContent = state.news.length ? items.length+(state.topic==="All"?"":" "+state.topic.toLowerCase())+" items" : "";
+  document.getElementById("count").textContent = state.news.length ? items.length+(state.topic==="All"?"":" "+lab(state.topic).toLowerCase())+" items" : "";
   if(!items.length){ ul.append(el("li",{class:"empty"}, state.news.length? "Nothing under this topic yet. Pick another filter.":"The feed is empty until the first update runs.")); return; }
   items.forEach(n=>{
     const li=el("li",{class:"item"+(n.isNew?" new":"")});
     const m=el("div",{class:"m"});
     if(n.isNew) m.append(el("span",{class:"dot","aria-label":"new"}));
-    m.append(fmtDate(n.date)); m.append(el("span",{class:"tag"},n.topic||"")); m.append(n.source||"");
+    m.append(fmtDate(n.date)); m.append(el("span",{class:"tag"},lab(n.topic||""))); m.append(n.source||"");
     li.append(m);
     const h=el("h4"); if(n.url){ h.append(el("a",{href:n.url,target:"_blank",rel:"noopener"},n.title)); } else h.textContent=n.title;
     li.append(h);
@@ -321,7 +323,7 @@ function renderCharts(){
   });
 }
 
-function renderAll(){ document.getElementById("main").classList.toggle("topic",state.topic!=="All"); document.getElementById("chartsH").textContent = state.topic==="All" ? "Charts" : state.topic+": detailed charts"; renderMeta(); renderLead(); renderFilters(); renderFeed(); renderCharts(); }
+function renderAll(){ document.getElementById("main").classList.toggle("topic",state.topic!=="All"); document.getElementById("chartsH").textContent = state.topic==="All" ? "Charts" : lab(state.topic)+": detailed charts"; renderMeta(); renderLead(); renderFilters(); renderFeed(); renderCharts(); }
 renderAll();
 
 (async()=>{
