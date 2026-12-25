@@ -6273,16 +6273,16 @@
    "id": "pr_rate"
   },
   {
-   "datasets": [],
-   "detail": true,
-   "labels": [],
-   "order": 30,
-   "subtitle": "",
-   "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. Peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
-   "title": "Below the line: what falls due",
    "topic": "Debt",
+   "order": 30,
+   "detail": true,
    "type": "note",
+   "title": "Below the line: what falls due",
+   "subtitle": "",
+   "labels": [],
+   "datasets": [],
    "wide": true,
+   "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. In percent of GDP, principal is 0.9 in 2027, 2.1 in 2028, 2.6 in 2029 and 1.9 in 2035. In the dollar charts, peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
    "id": "de_btl_note"
   },
   {
@@ -6905,16 +6905,16 @@
    "id": "gd_services"
   },
   {
-   "datasets": [],
-   "detail": true,
-   "labels": [],
-   "order": 42,
-   "subtitle": "",
-   "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. Peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
-   "title": "Below the line: what falls due",
    "topic": "Fiscal",
+   "order": 42,
+   "detail": true,
    "type": "note",
+   "title": "Below the line: what falls due",
+   "subtitle": "",
+   "labels": [],
+   "datasets": [],
    "wide": true,
+   "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. In percent of GDP, principal is 0.9 in 2027, 2.1 in 2028, 2.6 in 2029 and 1.9 in 2035. In the dollar charts, peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
    "id": "fd_btl_note"
   },
   {
@@ -7634,6 +7634,926 @@
    "type": "bar",
    "unit": " bn",
    "id": "fd_uses"
+  },
+  {
+   "topic": "Debt",
+   "order": 31.5,
+   "detail": true,
+   "title": "Principal falling due, percent of GDP",
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "type": "bar",
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "datasets": [
+    {
+     "label": "Dollar bonds",
+     "data": [
+      0.33,
+      0.81,
+      1.34,
+      1.13,
+      0.64,
+      1.57,
+      0.87,
+      0.58,
+      0.71
+     ],
+     "style": "c1"
+    },
+    {
+     "label": "Foreign loans (about 92% dollars, 8% euros)",
+     "data": [
+      0.43,
+      0.55,
+      0.55,
+      0.51,
+      0.52,
+      0.33,
+      0.4,
+      0.35,
+      0.36
+     ],
+     "style": "c2"
+    },
+    {
+     "label": "Peso bonds sold abroad",
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.38,
+      0,
+      0.37
+     ],
+     "style": "c3"
+    },
+    {
+     "label": "Peso bonds sold at home",
+     "data": [
+      0.1,
+      0.79,
+      0.68,
+      0.32,
+      1.04,
+      0.34,
+      0,
+      1.08,
+      0.5
+     ],
+     "style": "c4"
+    }
+   ],
+   "note": "GDP and the exchange rate follow the official projections to 2030 (August 2026) and are extended to 2035 at their 2030 growth rates, 9.2% and 4.0% a year. Dollar payments are converted at each year's projected rate, not at RD$62.60. The 2027 budget has principal of 1.1% of GDP; this chart has 0.9%, for the reason given above. Source: as above, and the budget's medium-term fiscal framework.",
+   "unit": "%",
+   "stacked": true,
+   "wide": true,
+   "id": "de_due_pct"
+  },
+  {
+   "topic": "Debt",
+   "order": 32.5,
+   "detail": true,
+   "title": "Principal and interest falling due, percent of GDP",
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "type": "bar",
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "datasets": [
+    {
+     "label": "Dollars and euros",
+     "data": [
+      2.44,
+      2.96,
+      3.34,
+      2.93,
+      2.32,
+      2.95,
+      2.15,
+      1.72,
+      1.79
+     ],
+     "style": "c1"
+    },
+    {
+     "label": "Peso bonds sold abroad",
+     "data": [
+      0.43,
+      0.39,
+      0.36,
+      0.33,
+      0.3,
+      0.27,
+      0.61,
+      0.18,
+      0.53
+     ],
+     "style": "c3"
+    },
+    {
+     "label": "Peso debt at home",
+     "data": [
+      1.36,
+      1.91,
+      1.65,
+      1.12,
+      1.71,
+      0.89,
+      0.49,
+      1.46,
+      0.75
+     ],
+     "style": "c4"
+    }
+   ],
+   "note": "Same GDP and exchange rate as the principal chart in percent of GDP. New borrowing is left out, so the ratios fall faster than actual debt service will.",
+   "unit": "%",
+   "stacked": true,
+   "wide": true,
+   "id": "de_svc_pct"
+  },
+  {
+   "topic": "Debt",
+   "order": 36,
+   "detail": true,
+   "title": "Debt service in percent of GDP",
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "type": "heat",
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "datasets": [
+    {
+     "label": "Principal: dollars and euros",
+     "data": [
+      0.76,
+      1.36,
+      1.89,
+      1.64,
+      1.16,
+      1.89,
+      1.26,
+      0.93,
+      1.07
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Principal: peso bonds sold abroad",
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.38,
+      0,
+      0.37
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Principal: pesos at home",
+     "data": [
+      0.1,
+      0.79,
+      0.68,
+      0.32,
+      1.04,
+      0.34,
+      0,
+      1.08,
+      0.5
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Principal, total",
+     "data": [
+      0.86,
+      2.15,
+      2.57,
+      1.96,
+      2.2,
+      2.23,
+      1.65,
+      2.01,
+      1.94
+     ],
+     "style": "primary",
+     "strong": true
+    },
+    {
+     "label": "Interest: dollars and euros",
+     "data": [
+      1.69,
+      1.6,
+      1.45,
+      1.29,
+      1.16,
+      1.06,
+      0.89,
+      0.79,
+      0.72
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Interest: peso bonds sold abroad",
+     "data": [
+      0.43,
+      0.39,
+      0.36,
+      0.33,
+      0.3,
+      0.27,
+      0.23,
+      0.18,
+      0.17
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Interest: pesos at home",
+     "data": [
+      1.26,
+      1.12,
+      0.97,
+      0.8,
+      0.67,
+      0.55,
+      0.49,
+      0.37,
+      0.25
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Interest, total",
+     "data": [
+      3.37,
+      3.12,
+      2.78,
+      2.42,
+      2.13,
+      1.88,
+      1.6,
+      1.34,
+      1.13
+     ],
+     "style": "primary",
+     "strong": true
+    },
+    {
+     "label": "Principal and interest",
+     "data": [
+      4.23,
+      5.27,
+      5.34,
+      4.38,
+      4.33,
+      4.12,
+      3.25,
+      3.36,
+      3.07
+     ],
+     "style": "primary",
+     "strong": true
+    }
+   ],
+   "note": "The figures behind the two percent of GDP charts. Totals may differ from the sum of the parts by rounding. The 2027 budget has interest of 3.7% of GDP, including new debt.",
+   "unit": "%",
+   "wide": true,
+   "scale": 6,
+   "id": "de_tab_pct"
+  },
+  {
+   "topic": "Debt",
+   "order": 21.5,
+   "detail": true,
+   "title": "Central government debt, percent of GDP",
+   "subtitle": "Percent of GDP, end of quarter",
+   "type": "bar",
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
+   "datasets": [
+    {
+     "label": "External",
+     "data": [
+      31.9,
+      31.8,
+      32,
+      32.2,
+      31.3,
+      31.1,
+      32.7,
+      32.7,
+      34.3,
+      34.6,
+      34.5,
+      35.6,
+      33.3,
+      33.1,
+      33.2
+     ],
+     "style": "c1"
+    },
+    {
+     "label": "Domestic",
+     "data": [
+      13.4,
+      13.4,
+      13.3,
+      13,
+      12.9,
+      13.5,
+      13.3,
+      13.4,
+      12.2,
+      13,
+      12.7,
+      12.5,
+      12.5,
+      13.3,
+      13.7
+     ],
+     "style": "c2"
+    }
+   ],
+   "note": "Each quarter is divided by that year's full-year GDP, so ratios step down every first quarter. Domestic debt includes the bonds held by the central bank. Source: MHE and BCRD.",
+   "unit": "%",
+   "stacked": true,
+   "id": "de_origin_pct"
+  },
+  {
+   "topic": "Debt",
+   "order": 23.5,
+   "detail": true,
+   "title": "Debt by currency, percent of GDP",
+   "subtitle": "Percent of GDP, end-September 2026",
+   "type": "bar",
+   "labels": [
+    "Dollars",
+    "Pesos, at home",
+    "Pesos, sold abroad",
+    "Euros"
+   ],
+   "datasets": [
+    {
+     "label": "% of GDP",
+     "data": [
+      29.52,
+      12.69,
+      4.21,
+      0.56
+     ],
+     "style": "primary"
+    }
+   ],
+   "note": "Non-financial public sector, total 47.0% of GDP: 30.1% in foreign currency and 16.9% in pesos. Uses Crédito Público's 2026 GDP of US$145.0 billion. Source: Crédito Público, debt by currency.",
+   "unit": "%",
+   "horizontal": true,
+   "id": "de_stock_pct"
+  },
+  {
+   "topic": "Debt",
+   "order": 22.5,
+   "detail": true,
+   "title": "What the 2027 borrowing pays for, percent of GDP",
+   "subtitle": "Percent of GDP, 2027 budget",
+   "type": "bar",
+   "labels": [
+    "Deficit",
+    "Maturing debt",
+    "Unpaid bills",
+    "Financial assets"
+   ],
+   "datasets": [
+    {
+     "label": "% of GDP",
+     "data": [
+      3.41,
+      1.15,
+      0.22,
+      0.05
+     ],
+     "style": "primary"
+    }
+   ],
+   "note": "Total 4.8% of GDP: 1.5% domestic and 3.3% external. Uses the official GDP projection of RD$9,594.6 billion for 2027. Source: Ley 103-26; budget's medium-term fiscal framework.",
+   "unit": "%",
+   "horizontal": true,
+   "id": "de_uses_pct"
+  },
+  {
+   "topic": "Fiscal",
+   "order": 43.5,
+   "detail": true,
+   "title": "Principal falling due, percent of GDP",
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "type": "bar",
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "datasets": [
+    {
+     "label": "Dollar bonds",
+     "data": [
+      0.33,
+      0.81,
+      1.34,
+      1.13,
+      0.64,
+      1.57,
+      0.87,
+      0.58,
+      0.71
+     ],
+     "style": "c1"
+    },
+    {
+     "label": "Foreign loans (about 92% dollars, 8% euros)",
+     "data": [
+      0.43,
+      0.55,
+      0.55,
+      0.51,
+      0.52,
+      0.33,
+      0.4,
+      0.35,
+      0.36
+     ],
+     "style": "c2"
+    },
+    {
+     "label": "Peso bonds sold abroad",
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.38,
+      0,
+      0.37
+     ],
+     "style": "c3"
+    },
+    {
+     "label": "Peso bonds sold at home",
+     "data": [
+      0.1,
+      0.79,
+      0.68,
+      0.32,
+      1.04,
+      0.34,
+      0,
+      1.08,
+      0.5
+     ],
+     "style": "c4"
+    }
+   ],
+   "note": "GDP and the exchange rate follow the official projections to 2030 (August 2026) and are extended to 2035 at their 2030 growth rates, 9.2% and 4.0% a year. Dollar payments are converted at each year's projected rate, not at RD$62.60. The 2027 budget has principal of 1.1% of GDP; this chart has 0.9%, for the reason given above. Source: as above, and the budget's medium-term fiscal framework.",
+   "unit": "%",
+   "stacked": true,
+   "wide": true,
+   "id": "fd_due_pct"
+  },
+  {
+   "topic": "Fiscal",
+   "order": 44.5,
+   "detail": true,
+   "title": "Principal and interest falling due, percent of GDP",
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "type": "bar",
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "datasets": [
+    {
+     "label": "Dollars and euros",
+     "data": [
+      2.44,
+      2.96,
+      3.34,
+      2.93,
+      2.32,
+      2.95,
+      2.15,
+      1.72,
+      1.79
+     ],
+     "style": "c1"
+    },
+    {
+     "label": "Peso bonds sold abroad",
+     "data": [
+      0.43,
+      0.39,
+      0.36,
+      0.33,
+      0.3,
+      0.27,
+      0.61,
+      0.18,
+      0.53
+     ],
+     "style": "c3"
+    },
+    {
+     "label": "Peso debt at home",
+     "data": [
+      1.36,
+      1.91,
+      1.65,
+      1.12,
+      1.71,
+      0.89,
+      0.49,
+      1.46,
+      0.75
+     ],
+     "style": "c4"
+    }
+   ],
+   "note": "Same GDP and exchange rate as the principal chart in percent of GDP. New borrowing is left out, so the ratios fall faster than actual debt service will.",
+   "unit": "%",
+   "stacked": true,
+   "wide": true,
+   "id": "fd_svc_pct"
+  },
+  {
+   "topic": "Fiscal",
+   "order": 48,
+   "detail": true,
+   "title": "Debt service in percent of GDP",
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "type": "heat",
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
+   "datasets": [
+    {
+     "label": "Principal: dollars and euros",
+     "data": [
+      0.76,
+      1.36,
+      1.89,
+      1.64,
+      1.16,
+      1.89,
+      1.26,
+      0.93,
+      1.07
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Principal: peso bonds sold abroad",
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.38,
+      0,
+      0.37
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Principal: pesos at home",
+     "data": [
+      0.1,
+      0.79,
+      0.68,
+      0.32,
+      1.04,
+      0.34,
+      0,
+      1.08,
+      0.5
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Principal, total",
+     "data": [
+      0.86,
+      2.15,
+      2.57,
+      1.96,
+      2.2,
+      2.23,
+      1.65,
+      2.01,
+      1.94
+     ],
+     "style": "primary",
+     "strong": true
+    },
+    {
+     "label": "Interest: dollars and euros",
+     "data": [
+      1.69,
+      1.6,
+      1.45,
+      1.29,
+      1.16,
+      1.06,
+      0.89,
+      0.79,
+      0.72
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Interest: peso bonds sold abroad",
+     "data": [
+      0.43,
+      0.39,
+      0.36,
+      0.33,
+      0.3,
+      0.27,
+      0.23,
+      0.18,
+      0.17
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Interest: pesos at home",
+     "data": [
+      1.26,
+      1.12,
+      0.97,
+      0.8,
+      0.67,
+      0.55,
+      0.49,
+      0.37,
+      0.25
+     ],
+     "style": "primary",
+     "strong": false
+    },
+    {
+     "label": "Interest, total",
+     "data": [
+      3.37,
+      3.12,
+      2.78,
+      2.42,
+      2.13,
+      1.88,
+      1.6,
+      1.34,
+      1.13
+     ],
+     "style": "primary",
+     "strong": true
+    },
+    {
+     "label": "Principal and interest",
+     "data": [
+      4.23,
+      5.27,
+      5.34,
+      4.38,
+      4.33,
+      4.12,
+      3.25,
+      3.36,
+      3.07
+     ],
+     "style": "primary",
+     "strong": true
+    }
+   ],
+   "note": "The figures behind the two percent of GDP charts. Totals may differ from the sum of the parts by rounding. The 2027 budget has interest of 3.7% of GDP, including new debt.",
+   "unit": "%",
+   "wide": true,
+   "scale": 6,
+   "id": "fd_tab_pct"
+  },
+  {
+   "topic": "Fiscal",
+   "order": 31.5,
+   "detail": true,
+   "title": "Central government debt, percent of GDP",
+   "subtitle": "Percent of GDP, end of quarter",
+   "type": "bar",
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
+   "datasets": [
+    {
+     "label": "External",
+     "data": [
+      31.9,
+      31.8,
+      32,
+      32.2,
+      31.3,
+      31.1,
+      32.7,
+      32.7,
+      34.3,
+      34.6,
+      34.5,
+      35.6,
+      33.3,
+      33.1,
+      33.2
+     ],
+     "style": "c1"
+    },
+    {
+     "label": "Domestic",
+     "data": [
+      13.4,
+      13.4,
+      13.3,
+      13,
+      12.9,
+      13.5,
+      13.3,
+      13.4,
+      12.2,
+      13,
+      12.7,
+      12.5,
+      12.5,
+      13.3,
+      13.7
+     ],
+     "style": "c2"
+    }
+   ],
+   "note": "Each quarter is divided by that year's full-year GDP, so ratios step down every first quarter. Domestic debt includes the bonds held by the central bank. Source: MHE and BCRD.",
+   "unit": "%",
+   "stacked": true,
+   "id": "fd_origin_pct"
+  },
+  {
+   "topic": "Fiscal",
+   "order": 35.5,
+   "detail": true,
+   "title": "Debt by currency, percent of GDP",
+   "subtitle": "Percent of GDP, end-September 2026",
+   "type": "bar",
+   "labels": [
+    "Dollars",
+    "Pesos, at home",
+    "Pesos, sold abroad",
+    "Euros"
+   ],
+   "datasets": [
+    {
+     "label": "% of GDP",
+     "data": [
+      29.52,
+      12.69,
+      4.21,
+      0.56
+     ],
+     "style": "primary"
+    }
+   ],
+   "note": "Non-financial public sector, total 47.0% of GDP: 30.1% in foreign currency and 16.9% in pesos. Uses Crédito Público's 2026 GDP of US$145.0 billion. Source: Crédito Público, debt by currency.",
+   "unit": "%",
+   "horizontal": true,
+   "id": "fd_stock_pct"
+  },
+  {
+   "topic": "Fiscal",
+   "order": 32.5,
+   "detail": true,
+   "title": "What the 2027 borrowing pays for, percent of GDP",
+   "subtitle": "Percent of GDP, 2027 budget",
+   "type": "bar",
+   "labels": [
+    "Deficit",
+    "Maturing debt",
+    "Unpaid bills",
+    "Financial assets"
+   ],
+   "datasets": [
+    {
+     "label": "% of GDP",
+     "data": [
+      3.41,
+      1.15,
+      0.22,
+      0.05
+     ],
+     "style": "primary"
+    }
+   ],
+   "note": "Total 4.8% of GDP: 1.5% domestic and 3.3% external. Uses the official GDP projection of RD$9,594.6 billion for 2027. Source: Ley 103-26; budget's medium-term fiscal framework.",
+   "unit": "%",
+   "horizontal": true,
+   "id": "fd_uses_pct"
   }
  ],
  "meta": {
