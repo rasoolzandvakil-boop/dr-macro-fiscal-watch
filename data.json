@@ -4,6 +4,42 @@
    "date": "2026-12-24",
    "isNew": true,
    "lead": false,
+   "sortKey": "2026-12-24-04",
+   "source": "MICM notice via El Día, elDinero and Diario Libre, 24 Dec",
+   "summary": "MICM (24 Dec) keeps the main fuels unchanged for 26 December to 1 January: premium RD$362.10, regular 317.50, gasoil óptimo 322.10, gasoil regular 270.80, GLP 135.20 per gallon, natural gas 43.97 per m3. The weekly subsidy is RD$291.0 mn, up 25.6% from RD$231.7 mn (staff calc), of which GLP receives RD$48.30 per gallon. Three derivatives rise per gallon: avtur RD$0.48, kerosene 0.80, fuel oil 1%S 4.30. MICM puts the year-to-date total at 'more than RD$47 bn', a looser figure than the 'more than RD$47,800 mn' of 18 December; adding this week to that figure gives about RD$48.1 bn (staff calc). The eight weeks since 7 November sum to RD$4,314.9 mn (staff calc). The freeze expires on 7 January 2027 and applies while the weekly need stays at or below RD$1,500 mn. El Nuevo Diario's caption still shows last week's RD$231.7 mn.",
+   "title": "Fuel prices frozen 26 Dec to 1 Jan; weekly subsidy rises to RD$291.0 mn",
+   "topic": "Fiscal",
+   "url": "https://eldia.com.do/borrador-automatico-9gobierno-congela-precios-de-principales-combustibles/",
+   "id": "2026-12-24-micm-fuel-26dec-1jan"
+  },
+  {
+   "date": "2026-12-24",
+   "isNew": true,
+   "lead": false,
+   "sortKey": "2026-12-24-03",
+   "source": "elDinero, 24 Dec, citing DGCP; staff check",
+   "summary": "elDinero (24 Dec), from DGCP data: SPNF debt went from US$616.6 mn (15.6% of GDP) in December 1976 to US$67,629.3 mn (46.6%) in October 2026. It took about 20 years to double between 1982 and 2002, six years to 2008, five to 2013 and about eight to 2021. Since 2021 (US$47,672.1 mn, 50.1% of GDP) it has grown about 42%, while the ratio to GDP has fallen 3.5 points. The stock is the one already reported for end-October; no new debt data. The RD$311 bn of 2026 interest the article cites predates the second modification (RD$307.4 bn in Ley 99-26).",
+   "title": "Public debt since 1976: elDinero counts how long each doubling took",
+   "topic": "Debt",
+   "url": "https://eldinero.com.do/392788/deuda-publica-dominicana-cada-que-tiempo-se-duplica/",
+   "id": "2026-12-24-debt-doubling-eldinero"
+  },
+  {
+   "date": "2026-12-24",
+   "isNew": true,
+   "lead": false,
+   "sortKey": "2026-12-24-02",
+   "source": "Diario Libre, 24 Dec, citing ONE",
+   "summary": "ONE housing construction cost index (ICDV), via Diario Libre (24 Dec): 251.34 points in November from 251.40 in October, -0.03% m/m, +6.41% in January to November and +6.60% y/y. By group in the month: tools +0.38%, machinery -0.25%, materials -0.07%, subcontracts -0.01%, labour unchanged. The largest rises were electrical wire (2.07%) and PVC pipes (1.00%). The index covers direct costs in the Distrito Nacional and Greater Santo Domingo. A year earlier annual growth was 3.74%. ONE's own bulletin was not read directly.",
+   "title": "Housing construction costs up 6.60% y/y in November, flat on the month",
+   "topic": "Prices & rates",
+   "url": "https://www.diariolibre.com/economia/vivienda/2026/12/24/costos-directos-de-construir-viviendas-sube-660--a-noviembre/3758106",
+   "id": "2026-12-24-icdv-nov"
+  },
+  {
+   "date": "2026-12-24",
+   "isNew": true,
+   "lead": false,
    "sortKey": "2026-12-24-01",
    "source": "Diario Libre, 24 Dec, citing BCRD",
    "summary": "Diario Libre (24 Dec), from BCRD data: FDI from the United States was US$1,218.9 mn in January to June 2026, +96.2% y/y (+US$597.7 mn), 37.2% of the total. Spain followed with US$470.6 mn, down 23.5%. Flows from Italy fell by US$148 mn, Mexico by 123.9 mn and Panama by 68 mn. Total first-half FDI was US$3,275.1 mn, US$232 mn more than a year earlier (+7.6%, staff calc). The breakdown by country is new here; the more recent total is US$4,525.1 mn for January to September (BCRD, 13 Nov).",
@@ -16,6 +52,30 @@
    "date": "2026-12-23",
    "isNew": true,
    "lead": true,
+   "sortKey": "2026-12-23-10",
+   "source": "DIGEPRES, Informe Explicativo Ley 103-26, section 4 and Tabla 19; staff calculations where marked",
+   "summary": "DIGEPRES, Informe Explicativo of Ley 103-26 (posted 23 Dec), Tabla 19, compares the three 2026 budgets. Ley 99-26: revenue RD$1,351,943.5 mn, spending 1,717,911.7 (19.7% of GDP), of which current 1,478,484.1, capital 239,427.6 (2.7%) and interest 307,357.1; deficit 365,968.3 (4.2%). Against the initial Ley 99-25: revenue +9,685.3, spending +95,078.3 (+5.9%), capital +24,142.9 (+11.2%), interest -16,900.0. The whole rise in the deficit, from 3.2% to 4.2% of GDP, comes from the second modification: spending +54,100.0, of which 44,000.0 for state subsidies, while revenue was cut by 31,293.0. DIGEPRES calls the current/capital split preliminary. Staff comparison: capital in the DIGEPRES vigente to 18 December is RD$228.3 bn, about RD$11.1 bn below this split, while total vigente is about RD$7.3 bn above the law. The report repeats that MHE must present a correction plan in the medium-term fiscal framework, but does not include one.",
+   "title": "First official breakdown of the second 2026 budget modification: capital RD$239.4 bn, interest cut to RD$307.4 bn",
+   "topic": "Fiscal",
+   "url": "https://digepres.gob.do/wp-content/uploads/2026/12/2.1-Informe-Explicativo-Ley-103-26-PGE-2027-VF-1.pdf",
+   "id": "2026-12-23-informe-explicativo-ley-103-26"
+  },
+  {
+   "date": "2026-12-23",
+   "isNew": true,
+   "lead": false,
+   "sortKey": "2026-12-23-09",
+   "source": "DIGEPRES, MPMP 2027-2030 (Ley 103-26), Tablas 4 and 6; staff calculations",
+   "summary": "DIGEPRES posted the medium-term budget framework (MPMP 2027-2030) that accompanies Ley 103-26. The path matches the one submitted with the bill in September. Deficit, percent of GDP: 3.41 in 2027, 3.24 in 2028, 3.03 in 2029 and 2.67 in 2030 (RD$327.3, 339.5, 346.7 and 333.7 bn). Revenue goes from 15.74 to 15.95 and spending from 19.16 to 18.62; the primary surplus rises from 0.25 to 1.22; interest from 3.66 to 3.89, or 23.3% to 24.4% of revenue; capital from 2.69 to 2.99. Ratios are staff calculations on the document's nominal GDP. Subsidies to enterprises (2.1.5) fall from RD$33.2 bn to 18.5 bn. The macro assumptions are still those of 25 August 2026 (growth 4.5% in 2026, 4.75% in 2027), and the 2026 spending column is the vigente at 17 September, so neither reflects the second 2026 modification. The text keeps the 40% of GDP debt objective for 2035.",
+   "title": "Medium-term budget framework for the approved law keeps the path: deficit from 3.4% of GDP in 2027 to 2.7% in 2030",
+   "topic": "Fiscal",
+   "url": "https://digepres.gob.do/wp-content/uploads/2026/12/2.2-MGMP-Ley-PGE-2027.pdf",
+   "id": "2026-12-23-mpmp-ley-103-26"
+  },
+  {
+   "date": "2026-12-23",
+   "isNew": true,
+   "lead": false,
    "sortKey": "2026-12-23-08",
    "source": "BCRD press release, 23 Dec (sector detail also via 7dias)",
    "summary": "BCRD (23 Dec), preliminary: IMAE grew 5.1% y/y in November, from 5.4% in October, taking the January to November average to 4.8% (4.7% to October), above the 4.5% in the MHE and BCRD macro framework for 2026. November by sector: mining 19.0% (silver and gold; -13.6% in October), commerce 7.9, free zones 7.1, financial services 6.9, energy and water 6.7, transport and storage 6.7, health 6.2, education 5.4, hotels, bars and restaurants 4.6, local manufacturing 2.7, agriculture 1.2; services as a whole 5.3. Construction slowed to 1.8% from 15.6% in October (8.1% in January to November), although construction credit rose 15.4% y/y, more than RD$25 bn. Non-resident air arrivals were 743,507 in November (+3.9%) and 8,503,771 in January to November (+7.9%). Total loans grew 8.6% (RD$221,867 mn).",
@@ -278,7 +338,7 @@
   },
   {
    "date": "2026-12-17",
-   "isNew": true,
+   "isNew": false,
    "lead": false,
    "sortKey": "2026-12-17-02",
    "source": "BCRD",
@@ -290,7 +350,7 @@
   },
   {
    "date": "2026-12-17",
-   "isNew": true,
+   "isNew": false,
    "lead": false,
    "sortKey": "2026-12-17-01",
    "source": "MHE sala de prensa, 17 Dec",
@@ -2493,10 +2553,10 @@
    "order": 4,
    "subtitle": "RD$ billion, weekly",
    "title": "Central government balance, cumulative 2026",
+   "topic": "Fiscal",
    "type": "line",
    "unit": " bn",
-   "id": "balance",
-   "topic": "Fiscal"
+   "id": "balance"
   },
   {
    "datasets": [
@@ -2537,10 +2597,10 @@
    "order": 5,
    "subtitle": "RD$ billion",
    "title": "Central government budget envelopes",
+   "topic": "Fiscal",
    "type": "bar",
    "unit": " bn",
-   "id": "budget",
-   "topic": "Fiscal"
+   "id": "budget"
   },
   {
    "datasets": [
@@ -2570,12 +2630,12 @@
    "order": 6,
    "subtitle": "Percent of GDP",
    "title": "Central government deficit",
+   "topic": "Fiscal",
    "type": "bar",
    "unit": "%",
    "yMax": 5,
    "yMin": 0,
-   "id": "deficit",
-   "topic": "Fiscal"
+   "id": "deficit"
   },
   {
    "datasets": [
@@ -2626,12 +2686,12 @@
    "order": 3,
    "subtitle": "Percent of vigente appropriation; dashed line is share of year elapsed",
    "title": "Budget execution to 18 December",
+   "topic": "Fiscal",
    "type": "bar",
    "unit": "%",
    "yMax": 100,
    "yMin": 0,
-   "id": "execution",
-   "topic": "Fiscal"
+   "id": "execution"
   },
   {
    "datasets": [
@@ -2780,16 +2840,16 @@
     "11 Dec",
     "18 Dec"
    ],
-   "note": "Source: DIGEPRES weekly reports (accruals, which lag cash payments). Vigente lines show the current appropriation; fuel vigente was RD$52.9 bn at 14 Aug before RD$9.6 bn moved to electricity. Line 2.1.5 covers all subsidies to enterprises, so it can exceed MICM's fuel-subsidy total (more than RD$47.8 bn including 19 to 25 Dec, MICM notice of 18 Dec). The second budget modification, loaded in the 27 Nov report, raised the fuel vigente from RD$43.9 bn to 60.6 and electricity from 103.5 to 121.5. DIGEPRES to 18 Dec: line 2.1.5 RD$50.0 bn of RD$59.9 bn vigente, 83.5 percent; electricity RD$118.1 bn of RD$121.5 bn, 97.2 percent, leaving RD$3.4 bn (staff calc).",
+   "note": "Source: DIGEPRES weekly reports (accruals, which lag cash payments). Vigente lines show the current appropriation; fuel vigente was RD$52.9 bn at 14 Aug before RD$9.6 bn moved to electricity. Line 2.1.5 covers all subsidies to enterprises, so it can exceed MICM's fuel-subsidy total (more than RD$47.8 bn including 19 to 25 Dec, MICM notice of 18 Dec; RD$291.0 mn more for 26 Dec to 1 Jan). The second budget modification, loaded in the 27 Nov report, raised the fuel vigente from RD$43.9 bn to 60.6 and electricity from 103.5 to 121.5. DIGEPRES to 18 Dec: line 2.1.5 RD$50.0 bn of RD$59.9 bn vigente, 83.5 percent; electricity RD$118.1 bn of RD$121.5 bn, 97.2 percent, leaving RD$3.4 bn (staff calc).",
    "order": 7,
    "subtitle": "Cumulative 2026, RD$ billion, weekly",
    "title": "Subsidy accruals against appropriation",
+   "topic": "Fiscal",
    "type": "line",
    "unit": " bn",
    "yMax": 130,
    "yMin": 0,
-   "id": "fuel",
-   "topic": "Fiscal"
+   "id": "fuel"
   },
   {
    "datasets": [
@@ -2815,10 +2875,10 @@
    "order": 9,
    "subtitle": "US$ million, by tranche",
    "title": "Sovereign global bonds priced in 2026",
+   "topic": "Debt",
    "type": "bar",
    "unit": " mn",
-   "id": "globals2026",
-   "topic": "Debt"
+   "id": "globals2026"
   },
   {
    "datasets": [
@@ -2852,11 +2912,11 @@
    "order": 1,
    "subtitle": "Percent; 2026 is IMAE January to November, 4.8 (GDP Jan to Sep 4.6: Q1 4.1, Q2 5.0, Q3 4.7; IMAE November +5.1, October +5.4)",
    "title": "Real GDP growth",
+   "topic": "Growth",
    "type": "bar",
    "unit": "%",
    "unitTick": "",
-   "id": "growth",
-   "topic": "Growth"
+   "id": "growth"
   },
   {
    "datasets": [
@@ -2936,15 +2996,15 @@
    ],
    "note": "Source: BCRD IPC reports. November 2026: 4.91 percent y/y, back inside the 4 ± 1 band (5.14 in October); m/m 0.49. Core 4.42 percent y/y in November, a fourth straight fall (4.54 October, 4.61 September, 4.96 June and July).",
    "order": 2,
+   "overviewOnly": true,
    "subtitle": "Percent, year on year; annual points are December",
    "title": "Consumer price inflation",
+   "topic": "Prices & rates",
    "type": "line",
    "unit": "%",
    "yMax": 9,
    "yMin": 2,
-   "id": "inflation",
-   "topic": "Prices & rates",
-   "overviewOnly": true
+   "id": "inflation"
   },
   {
    "datasets": [
@@ -3017,11 +3077,11 @@
    "order": 2.2,
    "subtitle": "Percentage points of monthly CPI change, October and November 2026",
    "title": "Monthly inflation: contribution by CPI group",
+   "topic": "Prices & rates",
    "type": "bar",
    "unit": " pp",
    "unitTick": "",
-   "id": "inflation_mm",
-   "topic": "Prices & rates"
+   "id": "inflation_mm"
   },
   {
    "datasets": [
@@ -3076,11 +3136,11 @@
    "order": 2.1,
    "subtitle": "Percentage points of 4.91 percent y/y inflation, November 2026, by CPI group",
    "title": "What is driving inflation: contribution by CPI group",
+   "topic": "Prices & rates",
    "type": "bar",
    "unit": " pp",
    "unitTick": "",
-   "id": "inflation_yy",
-   "topic": "Prices & rates"
+   "id": "inflation_yy"
   },
   {
    "datasets": [
@@ -3107,10 +3167,10 @@
    "order": 10,
    "subtitle": "5.95% bond due 25 Jan 2027, US$ million",
    "title": "January 2027 maturity after the buyback",
+   "topic": "Debt",
    "type": "bar",
    "unit": " mn",
-   "id": "jan2027",
-   "topic": "Debt"
+   "id": "jan2027"
   },
   {
    "datasets": [
@@ -3140,13 +3200,13 @@
    ],
    "note": "Source: BCRD. July derived from the August release (+1.8 percent m/m). November US$1,014.9 mn, +14.1 percent y/y and 8.5 percent below October (staff calc); January to November US$11,613.3 mn, +7.9 percent (BCRD, 13 Dec). October +14.8 percent y/y; September +6.6 percent. BCRD 2026 projection above US$12.6 bn.",
    "order": 8,
+   "overviewOnly": true,
    "subtitle": "US$ million",
    "title": "Monthly remittance inflows",
+   "topic": "External",
    "type": "bar",
    "unit": " mn",
-   "id": "remittances",
-   "topic": "External",
-   "overviewOnly": true
+   "id": "remittances"
   },
   {
    "datasets": [
@@ -3180,13 +3240,13 @@
    ],
    "note": "Source: BCRD, Cuadro 46 (reservas_internacionales.xlsx), 'reservas brutas' column. Net reserves end-Nov US$14,562.0 mn; gross external assets 15,183.4. November 2025 gross reserves 14,274.0 (+2.1% y/y, staff calc); February 2026 peak 16,180.7; January 2026 low 13,959.6.",
    "order": 11,
+   "overviewOnly": true,
    "subtitle": "US$ million, end of month",
    "title": "BCRD international reserves, gross",
+   "topic": "External",
    "type": "bar",
    "unit": " mn",
-   "id": "reserves",
-   "topic": "External",
-   "overviewOnly": true
+   "id": "reserves"
   },
   {
    "datasets": [
@@ -6273,16 +6333,16 @@
    "id": "pr_rate"
   },
   {
-   "topic": "Debt",
-   "order": 30,
-   "detail": true,
-   "type": "note",
-   "title": "Below the line: what falls due",
-   "subtitle": "",
-   "labels": [],
    "datasets": [],
-   "wide": true,
+   "detail": true,
+   "labels": [],
+   "order": 30,
+   "subtitle": "",
    "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. In percent of GDP, principal is 0.9 in 2027, 2.1 in 2028, 2.6 in 2029 and 1.9 in 2035. In the dollar charts, peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
+   "title": "Below the line: what falls due",
+   "topic": "Debt",
+   "type": "note",
+   "wide": true,
    "id": "de_btl_note"
   },
   {
@@ -6905,16 +6965,16 @@
    "id": "gd_services"
   },
   {
-   "topic": "Fiscal",
-   "order": 42,
-   "detail": true,
-   "type": "note",
-   "title": "Below the line: what falls due",
-   "subtitle": "",
-   "labels": [],
    "datasets": [],
-   "wide": true,
+   "detail": true,
+   "labels": [],
+   "order": 42,
+   "subtitle": "",
    "text": "Payments on debt already contracted, so they rise as the government borrows more. Principal due is US$1.3 billion in 2027, then US$3.5 billion in 2028 and US$4.4 billion in 2029. Interest on the same debt is US$5.2 billion in 2027. In percent of GDP, principal is 0.9 in 2027, 2.1 in 2028, 2.6 in 2029 and 1.9 in 2035. In the dollar charts, peso amounts are converted at RD$62.60 per dollar, the 2027 budget rate, in every year.",
+   "title": "Below the line: what falls due",
+   "topic": "Fiscal",
+   "type": "note",
+   "wide": true,
    "id": "fd_btl_note"
   },
   {
@@ -7139,6 +7199,7 @@
      "style": "primary"
     }
    ],
+   "detail": true,
    "labels": [
     "Feb: 8-yr, 5.75%",
     "Feb: 12.25-yr, 6.15%",
@@ -7148,11 +7209,10 @@
    "order": 33,
    "subtitle": "US$ million, by tranche",
    "title": "Sovereign global bonds priced in 2026",
+   "topic": "Fiscal",
    "type": "bar",
    "unit": " mn",
-   "id": "fd_globals2026",
-   "topic": "Fiscal",
-   "detail": true
+   "id": "fd_globals2026"
   },
   {
    "datasets": [
@@ -7240,6 +7300,7 @@
      "style": "primary"
     }
    ],
+   "detail": true,
    "labels": [
     "Outstanding before offer",
     "Bought back (settles 28 Sep)",
@@ -7249,11 +7310,10 @@
    "order": 34,
    "subtitle": "5.95% bond due 25 Jan 2027, US$ million",
    "title": "January 2027 maturity after the buyback",
+   "topic": "Fiscal",
    "type": "bar",
    "unit": " mn",
-   "id": "fd_jan2027",
-   "topic": "Fiscal",
-   "detail": true
+   "id": "fd_jan2027"
   },
   {
    "datasets": [
@@ -7636,26 +7696,8 @@
    "id": "fd_uses"
   },
   {
-   "topic": "Debt",
-   "order": 31.5,
-   "detail": true,
-   "title": "Principal falling due, percent of GDP",
-   "subtitle": "Percent of GDP, debt contracted to date",
-   "type": "bar",
-   "labels": [
-    "2027",
-    "2028",
-    "2029",
-    "2030",
-    "2031",
-    "2032",
-    "2033",
-    "2034",
-    "2035"
-   ],
    "datasets": [
     {
-     "label": "Dollar bonds",
      "data": [
       0.33,
       0.81,
@@ -7667,10 +7709,10 @@
       0.58,
       0.71
      ],
+     "label": "Dollar bonds",
      "style": "c1"
     },
     {
-     "label": "Foreign loans (about 92% dollars, 8% euros)",
      "data": [
       0.43,
       0.55,
@@ -7682,10 +7724,10 @@
       0.35,
       0.36
      ],
+     "label": "Foreign loans (about 92% dollars, 8% euros)",
      "style": "c2"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       0,
       0,
@@ -7697,10 +7739,10 @@
       0,
       0.37
      ],
+     "label": "Peso bonds sold abroad",
      "style": "c3"
     },
     {
-     "label": "Peso bonds sold at home",
      "data": [
       0.1,
       0.79,
@@ -7712,36 +7754,36 @@
       1.08,
       0.5
      ],
+     "label": "Peso bonds sold at home",
      "style": "c4"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
    "note": "GDP and the exchange rate follow the official projections to 2030 (August 2026) and are extended to 2035 at their 2030 growth rates, 9.2% and 4.0% a year. Dollar payments are converted at each year's projected rate, not at RD$62.60. The 2027 budget has principal of 1.1% of GDP; this chart has 0.9%, for the reason given above. Source: as above, and the budget's medium-term fiscal framework.",
-   "unit": "%",
+   "order": 31.5,
    "stacked": true,
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "title": "Principal falling due, percent of GDP",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
    "wide": true,
    "id": "de_due_pct"
   },
   {
-   "topic": "Debt",
-   "order": 32.5,
-   "detail": true,
-   "title": "Principal and interest falling due, percent of GDP",
-   "subtitle": "Percent of GDP, debt contracted to date",
-   "type": "bar",
-   "labels": [
-    "2027",
-    "2028",
-    "2029",
-    "2030",
-    "2031",
-    "2032",
-    "2033",
-    "2034",
-    "2035"
-   ],
    "datasets": [
     {
-     "label": "Dollars and euros",
      "data": [
       2.44,
       2.96,
@@ -7753,10 +7795,10 @@
       1.72,
       1.79
      ],
+     "label": "Dollars and euros",
      "style": "c1"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       0.43,
       0.39,
@@ -7768,10 +7810,10 @@
       0.18,
       0.53
      ],
+     "label": "Peso bonds sold abroad",
      "style": "c3"
     },
     {
-     "label": "Peso debt at home",
      "data": [
       1.36,
       1.91,
@@ -7783,22 +7825,11 @@
       1.46,
       0.75
      ],
+     "label": "Peso debt at home",
      "style": "c4"
     }
    ],
-   "note": "Same GDP and exchange rate as the principal chart in percent of GDP. New borrowing is left out, so the ratios fall faster than actual debt service will.",
-   "unit": "%",
-   "stacked": true,
-   "wide": true,
-   "id": "de_svc_pct"
-  },
-  {
-   "topic": "Debt",
-   "order": 36,
    "detail": true,
-   "title": "Debt service in percent of GDP",
-   "subtitle": "Percent of GDP, debt contracted to date",
-   "type": "heat",
    "labels": [
     "2027",
     "2028",
@@ -7810,9 +7841,20 @@
     "2034",
     "2035"
    ],
+   "note": "Same GDP and exchange rate as the principal chart in percent of GDP. New borrowing is left out, so the ratios fall faster than actual debt service will.",
+   "order": 32.5,
+   "stacked": true,
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "title": "Principal and interest falling due, percent of GDP",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
+   "wide": true,
+   "id": "de_svc_pct"
+  },
+  {
    "datasets": [
     {
-     "label": "Principal: dollars and euros",
      "data": [
       0.76,
       1.36,
@@ -7824,11 +7866,11 @@
       0.93,
       1.07
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Principal: dollars and euros",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Principal: peso bonds sold abroad",
      "data": [
       0,
       0,
@@ -7840,11 +7882,11 @@
       0,
       0.37
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Principal: peso bonds sold abroad",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Principal: pesos at home",
      "data": [
       0.1,
       0.79,
@@ -7856,11 +7898,11 @@
       1.08,
       0.5
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Principal: pesos at home",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Principal, total",
      "data": [
       0.86,
       2.15,
@@ -7872,11 +7914,11 @@
       2.01,
       1.94
      ],
-     "style": "primary",
-     "strong": true
+     "label": "Principal, total",
+     "strong": true,
+     "style": "primary"
     },
     {
-     "label": "Interest: dollars and euros",
      "data": [
       1.69,
       1.6,
@@ -7888,11 +7930,11 @@
       0.79,
       0.72
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Interest: dollars and euros",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Interest: peso bonds sold abroad",
      "data": [
       0.43,
       0.39,
@@ -7904,11 +7946,11 @@
       0.18,
       0.17
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Interest: peso bonds sold abroad",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Interest: pesos at home",
      "data": [
       1.26,
       1.12,
@@ -7920,11 +7962,11 @@
       0.37,
       0.25
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Interest: pesos at home",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Interest, total",
      "data": [
       3.37,
       3.12,
@@ -7936,11 +7978,11 @@
       1.34,
       1.13
      ],
-     "style": "primary",
-     "strong": true
+     "label": "Interest, total",
+     "strong": true,
+     "style": "primary"
     },
     {
-     "label": "Principal and interest",
      "data": [
       4.23,
       5.27,
@@ -7952,43 +7994,37 @@
       3.36,
       3.07
      ],
-     "style": "primary",
-     "strong": true
+     "label": "Principal and interest",
+     "strong": true,
+     "style": "primary"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
    "note": "The figures behind the two percent of GDP charts. Totals may differ from the sum of the parts by rounding. The 2027 budget has interest of 3.7% of GDP, including new debt.",
+   "order": 36,
+   "scale": 6,
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "title": "Debt service in percent of GDP",
+   "topic": "Debt",
+   "type": "heat",
    "unit": "%",
    "wide": true,
-   "scale": 6,
    "id": "de_tab_pct"
   },
   {
-   "topic": "Debt",
-   "order": 21.5,
-   "detail": true,
-   "title": "Central government debt, percent of GDP",
-   "subtitle": "Percent of GDP, end of quarter",
-   "type": "bar",
-   "labels": [
-    "2023Q1",
-    "2023Q2",
-    "2023Q3",
-    "2023Q4",
-    "2024Q1",
-    "2024Q2",
-    "2024Q3",
-    "2024Q4",
-    "2025Q1",
-    "2025Q2",
-    "2025Q3",
-    "2025Q4",
-    "2026Q1",
-    "2026Q2",
-    "2026Q3"
-   ],
    "datasets": [
     {
-     "label": "External",
      "data": [
       31.9,
       31.8,
@@ -8006,10 +8042,10 @@
       33.1,
       33.2
      ],
+     "label": "External",
      "style": "c1"
     },
     {
-     "label": "Domestic",
      "data": [
       13.4,
       13.4,
@@ -8027,95 +8063,101 @@
       13.3,
       13.7
      ],
+     "label": "Domestic",
      "style": "c2"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
    "note": "Each quarter is divided by that year's full-year GDP, so ratios step down every first quarter. Domestic debt includes the bonds held by the central bank. Source: MHE and BCRD.",
-   "unit": "%",
+   "order": 21.5,
    "stacked": true,
+   "subtitle": "Percent of GDP, end of quarter",
+   "title": "Central government debt, percent of GDP",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
    "id": "de_origin_pct"
   },
   {
-   "topic": "Debt",
-   "order": 23.5,
-   "detail": true,
-   "title": "Debt by currency, percent of GDP",
-   "subtitle": "Percent of GDP, end-September 2026",
-   "type": "bar",
-   "labels": [
-    "Dollars",
-    "Pesos, at home",
-    "Pesos, sold abroad",
-    "Euros"
-   ],
    "datasets": [
     {
-     "label": "% of GDP",
      "data": [
       29.52,
       12.69,
       4.21,
       0.56
      ],
+     "label": "% of GDP",
      "style": "primary"
     }
    ],
-   "note": "Non-financial public sector, total 47.0% of GDP: 30.1% in foreign currency and 16.9% in pesos. Uses Crédito Público's 2026 GDP of US$145.0 billion. Source: Crédito Público, debt by currency.",
-   "unit": "%",
+   "detail": true,
    "horizontal": true,
+   "labels": [
+    "Dollars",
+    "Pesos, at home",
+    "Pesos, sold abroad",
+    "Euros"
+   ],
+   "note": "Non-financial public sector, total 47.0% of GDP: 30.1% in foreign currency and 16.9% in pesos. Uses Crédito Público's 2026 GDP of US$145.0 billion. Source: Crédito Público, debt by currency.",
+   "order": 23.5,
+   "subtitle": "Percent of GDP, end-September 2026",
+   "title": "Debt by currency, percent of GDP",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
    "id": "de_stock_pct"
   },
   {
-   "topic": "Debt",
-   "order": 22.5,
-   "detail": true,
-   "title": "What the 2027 borrowing pays for, percent of GDP",
-   "subtitle": "Percent of GDP, 2027 budget",
-   "type": "bar",
-   "labels": [
-    "Deficit",
-    "Maturing debt",
-    "Unpaid bills",
-    "Financial assets"
-   ],
    "datasets": [
     {
-     "label": "% of GDP",
      "data": [
       3.41,
       1.15,
       0.22,
       0.05
      ],
+     "label": "% of GDP",
      "style": "primary"
     }
    ],
-   "note": "Total 4.8% of GDP: 1.5% domestic and 3.3% external. Uses the official GDP projection of RD$9,594.6 billion for 2027. Source: Ley 103-26; budget's medium-term fiscal framework.",
-   "unit": "%",
+   "detail": true,
    "horizontal": true,
+   "labels": [
+    "Deficit",
+    "Maturing debt",
+    "Unpaid bills",
+    "Financial assets"
+   ],
+   "note": "Total 4.8% of GDP: 1.5% domestic and 3.3% external. Uses the official GDP projection of RD$9,594.6 billion for 2027. Source: Ley 103-26; budget's medium-term fiscal framework.",
+   "order": 22.5,
+   "subtitle": "Percent of GDP, 2027 budget",
+   "title": "What the 2027 borrowing pays for, percent of GDP",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
    "id": "de_uses_pct"
   },
   {
-   "topic": "Fiscal",
-   "order": 43.5,
-   "detail": true,
-   "title": "Principal falling due, percent of GDP",
-   "subtitle": "Percent of GDP, debt contracted to date",
-   "type": "bar",
-   "labels": [
-    "2027",
-    "2028",
-    "2029",
-    "2030",
-    "2031",
-    "2032",
-    "2033",
-    "2034",
-    "2035"
-   ],
    "datasets": [
     {
-     "label": "Dollar bonds",
      "data": [
       0.33,
       0.81,
@@ -8127,10 +8169,10 @@
       0.58,
       0.71
      ],
+     "label": "Dollar bonds",
      "style": "c1"
     },
     {
-     "label": "Foreign loans (about 92% dollars, 8% euros)",
      "data": [
       0.43,
       0.55,
@@ -8142,10 +8184,10 @@
       0.35,
       0.36
      ],
+     "label": "Foreign loans (about 92% dollars, 8% euros)",
      "style": "c2"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       0,
       0,
@@ -8157,10 +8199,10 @@
       0,
       0.37
      ],
+     "label": "Peso bonds sold abroad",
      "style": "c3"
     },
     {
-     "label": "Peso bonds sold at home",
      "data": [
       0.1,
       0.79,
@@ -8172,22 +8214,11 @@
       1.08,
       0.5
      ],
+     "label": "Peso bonds sold at home",
      "style": "c4"
     }
    ],
-   "note": "GDP and the exchange rate follow the official projections to 2030 (August 2026) and are extended to 2035 at their 2030 growth rates, 9.2% and 4.0% a year. Dollar payments are converted at each year's projected rate, not at RD$62.60. The 2027 budget has principal of 1.1% of GDP; this chart has 0.9%, for the reason given above. Source: as above, and the budget's medium-term fiscal framework.",
-   "unit": "%",
-   "stacked": true,
-   "wide": true,
-   "id": "fd_due_pct"
-  },
-  {
-   "topic": "Fiscal",
-   "order": 44.5,
    "detail": true,
-   "title": "Principal and interest falling due, percent of GDP",
-   "subtitle": "Percent of GDP, debt contracted to date",
-   "type": "bar",
    "labels": [
     "2027",
     "2028",
@@ -8199,9 +8230,20 @@
     "2034",
     "2035"
    ],
+   "note": "GDP and the exchange rate follow the official projections to 2030 (August 2026) and are extended to 2035 at their 2030 growth rates, 9.2% and 4.0% a year. Dollar payments are converted at each year's projected rate, not at RD$62.60. The 2027 budget has principal of 1.1% of GDP; this chart has 0.9%, for the reason given above. Source: as above, and the budget's medium-term fiscal framework.",
+   "order": 43.5,
+   "stacked": true,
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "title": "Principal falling due, percent of GDP",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": "%",
+   "wide": true,
+   "id": "fd_due_pct"
+  },
+  {
    "datasets": [
     {
-     "label": "Dollars and euros",
      "data": [
       2.44,
       2.96,
@@ -8213,10 +8255,10 @@
       1.72,
       1.79
      ],
+     "label": "Dollars and euros",
      "style": "c1"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       0.43,
       0.39,
@@ -8228,10 +8270,10 @@
       0.18,
       0.53
      ],
+     "label": "Peso bonds sold abroad",
      "style": "c3"
     },
     {
-     "label": "Peso debt at home",
      "data": [
       1.36,
       1.91,
@@ -8243,22 +8285,11 @@
       1.46,
       0.75
      ],
+     "label": "Peso debt at home",
      "style": "c4"
     }
    ],
-   "note": "Same GDP and exchange rate as the principal chart in percent of GDP. New borrowing is left out, so the ratios fall faster than actual debt service will.",
-   "unit": "%",
-   "stacked": true,
-   "wide": true,
-   "id": "fd_svc_pct"
-  },
-  {
-   "topic": "Fiscal",
-   "order": 48,
    "detail": true,
-   "title": "Debt service in percent of GDP",
-   "subtitle": "Percent of GDP, debt contracted to date",
-   "type": "heat",
    "labels": [
     "2027",
     "2028",
@@ -8270,9 +8301,20 @@
     "2034",
     "2035"
    ],
+   "note": "Same GDP and exchange rate as the principal chart in percent of GDP. New borrowing is left out, so the ratios fall faster than actual debt service will.",
+   "order": 44.5,
+   "stacked": true,
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "title": "Principal and interest falling due, percent of GDP",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": "%",
+   "wide": true,
+   "id": "fd_svc_pct"
+  },
+  {
    "datasets": [
     {
-     "label": "Principal: dollars and euros",
      "data": [
       0.76,
       1.36,
@@ -8284,11 +8326,11 @@
       0.93,
       1.07
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Principal: dollars and euros",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Principal: peso bonds sold abroad",
      "data": [
       0,
       0,
@@ -8300,11 +8342,11 @@
       0,
       0.37
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Principal: peso bonds sold abroad",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Principal: pesos at home",
      "data": [
       0.1,
       0.79,
@@ -8316,11 +8358,11 @@
       1.08,
       0.5
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Principal: pesos at home",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Principal, total",
      "data": [
       0.86,
       2.15,
@@ -8332,11 +8374,11 @@
       2.01,
       1.94
      ],
-     "style": "primary",
-     "strong": true
+     "label": "Principal, total",
+     "strong": true,
+     "style": "primary"
     },
     {
-     "label": "Interest: dollars and euros",
      "data": [
       1.69,
       1.6,
@@ -8348,11 +8390,11 @@
       0.79,
       0.72
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Interest: dollars and euros",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Interest: peso bonds sold abroad",
      "data": [
       0.43,
       0.39,
@@ -8364,11 +8406,11 @@
       0.18,
       0.17
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Interest: peso bonds sold abroad",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Interest: pesos at home",
      "data": [
       1.26,
       1.12,
@@ -8380,11 +8422,11 @@
       0.37,
       0.25
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Interest: pesos at home",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Interest, total",
      "data": [
       3.37,
       3.12,
@@ -8396,11 +8438,11 @@
       1.34,
       1.13
      ],
-     "style": "primary",
-     "strong": true
+     "label": "Interest, total",
+     "strong": true,
+     "style": "primary"
     },
     {
-     "label": "Principal and interest",
      "data": [
       4.23,
       5.27,
@@ -8412,43 +8454,37 @@
       3.36,
       3.07
      ],
-     "style": "primary",
-     "strong": true
+     "label": "Principal and interest",
+     "strong": true,
+     "style": "primary"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035"
+   ],
    "note": "The figures behind the two percent of GDP charts. Totals may differ from the sum of the parts by rounding. The 2027 budget has interest of 3.7% of GDP, including new debt.",
+   "order": 48,
+   "scale": 6,
+   "subtitle": "Percent of GDP, debt contracted to date",
+   "title": "Debt service in percent of GDP",
+   "topic": "Fiscal",
+   "type": "heat",
    "unit": "%",
    "wide": true,
-   "scale": 6,
    "id": "fd_tab_pct"
   },
   {
-   "topic": "Fiscal",
-   "order": 31.5,
-   "detail": true,
-   "title": "Central government debt, percent of GDP",
-   "subtitle": "Percent of GDP, end of quarter",
-   "type": "bar",
-   "labels": [
-    "2023Q1",
-    "2023Q2",
-    "2023Q3",
-    "2023Q4",
-    "2024Q1",
-    "2024Q2",
-    "2024Q3",
-    "2024Q4",
-    "2025Q1",
-    "2025Q2",
-    "2025Q3",
-    "2025Q4",
-    "2026Q1",
-    "2026Q2",
-    "2026Q3"
-   ],
    "datasets": [
     {
-     "label": "External",
      "data": [
       31.9,
       31.8,
@@ -8466,10 +8502,10 @@
       33.1,
       33.2
      ],
+     "label": "External",
      "style": "c1"
     },
     {
-     "label": "Domestic",
      "data": [
       13.4,
       13.4,
@@ -8487,102 +8523,101 @@
       13.3,
       13.7
      ],
+     "label": "Domestic",
      "style": "c2"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
    "note": "Each quarter is divided by that year's full-year GDP, so ratios step down every first quarter. Domestic debt includes the bonds held by the central bank. Source: MHE and BCRD.",
-   "unit": "%",
+   "order": 31.5,
    "stacked": true,
+   "subtitle": "Percent of GDP, end of quarter",
+   "title": "Central government debt, percent of GDP",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": "%",
    "id": "fd_origin_pct"
   },
   {
-   "topic": "Fiscal",
-   "order": 35.5,
-   "detail": true,
-   "title": "Debt by currency, percent of GDP",
-   "subtitle": "Percent of GDP, end-September 2026",
-   "type": "bar",
-   "labels": [
-    "Dollars",
-    "Pesos, at home",
-    "Pesos, sold abroad",
-    "Euros"
-   ],
    "datasets": [
     {
-     "label": "% of GDP",
      "data": [
       29.52,
       12.69,
       4.21,
       0.56
      ],
+     "label": "% of GDP",
      "style": "primary"
     }
    ],
-   "note": "Non-financial public sector, total 47.0% of GDP: 30.1% in foreign currency and 16.9% in pesos. Uses Crédito Público's 2026 GDP of US$145.0 billion. Source: Crédito Público, debt by currency.",
-   "unit": "%",
+   "detail": true,
    "horizontal": true,
+   "labels": [
+    "Dollars",
+    "Pesos, at home",
+    "Pesos, sold abroad",
+    "Euros"
+   ],
+   "note": "Non-financial public sector, total 47.0% of GDP: 30.1% in foreign currency and 16.9% in pesos. Uses Crédito Público's 2026 GDP of US$145.0 billion. Source: Crédito Público, debt by currency.",
+   "order": 35.5,
+   "subtitle": "Percent of GDP, end-September 2026",
+   "title": "Debt by currency, percent of GDP",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": "%",
    "id": "fd_stock_pct"
   },
   {
-   "topic": "Fiscal",
-   "order": 32.5,
-   "detail": true,
-   "title": "What the 2027 borrowing pays for, percent of GDP",
-   "subtitle": "Percent of GDP, 2027 budget",
-   "type": "bar",
-   "labels": [
-    "Deficit",
-    "Maturing debt",
-    "Unpaid bills",
-    "Financial assets"
-   ],
    "datasets": [
     {
-     "label": "% of GDP",
      "data": [
       3.41,
       1.15,
       0.22,
       0.05
      ],
+     "label": "% of GDP",
      "style": "primary"
     }
    ],
-   "note": "Total 4.8% of GDP: 1.5% domestic and 3.3% external. Uses the official GDP projection of RD$9,594.6 billion for 2027. Source: Ley 103-26; budget's medium-term fiscal framework.",
-   "unit": "%",
+   "detail": true,
    "horizontal": true,
+   "labels": [
+    "Deficit",
+    "Maturing debt",
+    "Unpaid bills",
+    "Financial assets"
+   ],
+   "note": "Total 4.8% of GDP: 1.5% domestic and 3.3% external. Uses the official GDP projection of RD$9,594.6 billion for 2027. Source: Ley 103-26; budget's medium-term fiscal framework.",
+   "order": 32.5,
+   "subtitle": "Percent of GDP, 2027 budget",
+   "title": "What the 2027 borrowing pays for, percent of GDP",
+   "topic": "Fiscal",
+   "type": "bar",
+   "unit": "%",
    "id": "fd_uses_pct"
   },
   {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -48,
-   "title": "What is driving credit growth",
-   "subtitle": "Percentage points of growth on a year earlier",
-   "type": "bar",
-   "labels": [
-    "Mar-23",
-    "Jun-23",
-    "Sep-23",
-    "Dec-23",
-    "Mar-24",
-    "Jun-24",
-    "Sep-24",
-    "Dec-24",
-    "Mar-25",
-    "Jun-25",
-    "Sep-25",
-    "Dec-25",
-    "Mar-26",
-    "Jun-26",
-    "Sep-26",
-    "Nov-26"
-   ],
    "datasets": [
     {
-     "label": "Consumer",
      "data": [
       5.9,
       6.1,
@@ -8601,10 +8636,10 @@
       1.2,
       1.6
      ],
+     "label": "Consumer",
      "style": "c1"
     },
     {
-     "label": "Housing",
      "data": [
       3,
       2.9,
@@ -8623,10 +8658,10 @@
       2.2,
       2.1
      ],
+     "label": "Housing",
      "style": "c2"
     },
     {
-     "label": "Commerce",
      "data": [
       2.8,
       3.9,
@@ -8645,10 +8680,10 @@
       0.9,
       0.5
      ],
+     "label": "Commerce",
      "style": "c3"
     },
     {
-     "label": "Construction and real estate",
      "data": [
       0.9,
       1.8,
@@ -8667,10 +8702,10 @@
       1.9,
       1.6
      ],
+     "label": "Construction and real estate",
      "style": "c4"
     },
     {
-     "label": "Manufacturing",
      "data": [
       0.3,
       0.6,
@@ -8689,10 +8724,10 @@
       0.5,
       0.7
      ],
+     "label": "Manufacturing",
      "style": "c5"
     },
     {
-     "label": "Energy and water",
      "data": [
       0.5,
       0.4,
@@ -8711,10 +8746,10 @@
       1.3,
       1.3
      ],
+     "label": "Energy and water",
      "style": "c6"
     },
     {
-     "label": "Hotels and restaurants",
      "data": [
       0.1,
       0,
@@ -8733,10 +8768,10 @@
       0.2,
       0.6
      ],
+     "label": "Hotels and restaurants",
      "style": "c7"
     },
     {
-     "label": "Other",
      "data": [
       2.8,
       2.9,
@@ -8755,10 +8790,10 @@
       0.2,
       0.5
      ],
+     "label": "Other",
      "style": "muted"
     },
     {
-     "label": "Total credit growth",
      "data": [
       16.4,
       18.6,
@@ -8777,37 +8812,45 @@
       8.4,
       8.9
      ],
+     "label": "Total credit growth",
+     "order": -1,
      "style": "ink",
-     "type": "line",
-     "order": -1
+     "type": "line"
     }
    ],
+   "detail": true,
+   "labels": [
+    "Mar-23",
+    "Jun-23",
+    "Sep-23",
+    "Dec-23",
+    "Mar-24",
+    "Jun-24",
+    "Sep-24",
+    "Dec-24",
+    "Mar-25",
+    "Jun-25",
+    "Sep-25",
+    "Dec-25",
+    "Mar-26",
+    "Jun-26",
+    "Sep-26",
+    "Nov-26"
+   ],
    "note": "End of quarter, and the latest month. All lenders. Source: BCRD, loans by destination; staff calculations.",
-   "unit": " pp",
+   "order": -48,
    "stacked": true,
+   "subtitle": "Percentage points of growth on a year earlier",
+   "title": "What is driving credit growth",
+   "topic": "Prices & rates",
+   "type": "bar",
+   "unit": " pp",
    "wide": true,
    "id": "mf_cr_contrib"
   },
   {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -51,
-   "title": "New loan rates by borrower",
-   "subtitle": "Percent a year",
-   "type": "bar",
-   "labels": [
-    "Consumer",
-    "Real estate",
-    "Construction",
-    "Other sectors",
-    "Housing",
-    "Commerce",
-    "Manufacturing",
-    "Hotels, restaurants"
-   ],
    "datasets": [
     {
-     "label": "Oct-25",
      "data": [
       18.86,
       8.88,
@@ -8818,10 +8861,10 @@
       8.82,
       10.37
      ],
+     "label": "Oct-25",
      "style": "secondary"
     },
     {
-     "label": "Oct-26",
      "data": [
       18.01,
       12.77,
@@ -8832,99 +8875,47 @@
       9.22,
       8.13
      ],
+     "label": "Oct-26",
      "style": "primary"
     }
    ],
-   "note": "All lenders, pesos and dollars together, so sectors that borrow in dollars, such as hotels, look cheaper. Credit cards excluded. Source: Superintendencia de Bancos.",
-   "unit": "%",
+   "detail": true,
    "horizontal": true,
+   "labels": [
+    "Consumer",
+    "Real estate",
+    "Construction",
+    "Other sectors",
+    "Housing",
+    "Commerce",
+    "Manufacturing",
+    "Hotels, restaurants"
+   ],
+   "note": "All lenders, pesos and dollars together, so sectors that borrow in dollars, such as hotels, look cheaper. Credit cards excluded. Source: Superintendencia de Bancos.",
+   "order": -51,
+   "subtitle": "Percent a year",
+   "title": "New loan rates by borrower",
+   "topic": "Prices & rates",
+   "type": "bar",
+   "unit": "%",
    "id": "mf_lend_sector"
   },
   {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -60,
-   "type": "note",
-   "title": "Interest rates",
-   "subtitle": "",
-   "labels": [],
    "datasets": [],
-   "wide": true,
+   "detail": true,
+   "labels": [],
+   "order": -60,
+   "subtitle": "",
    "text": "In November 2026 banks lent at 13.7 percent and paid 7.2 percent on deposits, against 13.7 and 6.0 a year earlier. The policy rate was 5.50 percent and the interbank rate 8.4. Central bank Letras of up to a year last sold at 9.9 percent, in December 2026, against 8.3 in October 2026.",
+   "title": "Interest rates",
+   "topic": "Prices & rates",
+   "type": "note",
+   "wide": true,
    "id": "mf_h_rates"
   },
   {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -58,
-   "title": "Interest rates in pesos",
-   "subtitle": "Percent a year, monthly average",
-   "type": "line",
-   "labels": [
-    "Jan-22",
-    "Feb-22",
-    "Mar-22",
-    "Apr-22",
-    "May-22",
-    "Jun-22",
-    "Jul-22",
-    "Aug-22",
-    "Sep-22",
-    "Oct-22",
-    "Nov-22",
-    "Dec-22",
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Aug-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26",
-    "Dec-26"
-   ],
    "datasets": [
     {
-     "label": "Bank lending",
      "data": [
       9.61,
       9.95,
@@ -8987,11 +8978,11 @@
       13.65,
       13.84
      ],
-     "style": "c2",
-     "noPoints": true
+     "label": "Bank lending",
+     "noPoints": true,
+     "style": "c2"
     },
     {
-     "label": "Bank deposits (certificates)",
      "data": [
       2.61,
       4.17,
@@ -9054,11 +9045,11 @@
       7.22,
       7.29
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Bank deposits (certificates)",
+     "noPoints": true,
+     "style": "c1"
     },
     {
-     "label": "Interbank",
      "data": [
       4.96,
       6.07,
@@ -9121,11 +9112,11 @@
       8.36,
       7.93
      ],
-     "style": "c4",
-     "noPoints": true
+     "label": "Interbank",
+     "noPoints": true,
+     "style": "c4"
     },
     {
-     "label": "Letras, average up to 1 year",
      "data": [
       7.05,
       7.34,
@@ -9188,10 +9179,10 @@
       null,
       9.91
      ],
+     "label": "Letras, average up to 1 year",
      "style": "c3"
     },
     {
-     "label": "Letras, 181-360 days",
      "data": [
       7.33,
       7.85,
@@ -9254,11 +9245,11 @@
       null,
       10
      ],
-     "style": "c5",
-     "noPoints": true
+     "label": "Letras, 181-360 days",
+     "noPoints": true,
+     "style": "c5"
     },
     {
-     "label": "Policy rate",
      "data": [
       4.5,
       5,
@@ -9321,241 +9312,12 @@
       5.5,
       5.5
      ],
-     "style": "ink",
-     "noPoints": true
+     "label": "Policy rate",
+     "noPoints": true,
+     "style": "ink"
     }
    ],
-   "note": "Bank rates are for new operations, weighted by amount. Letras are rates at auction. The average covers all maturities up to one year, with dots in months with a sale, and moves with the mix of maturities sold; the 181-360 day line is closer to a one-year rate and is joined across months without a sale. The last point covers December 2026 to date. Source: BCRD.",
-   "unit": "%",
-   "wide": true,
-   "yMin": 0,
-   "id": "mf_rates"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -38,
-   "title": "Financial soundness indicators",
-   "subtitle": "Percent, whole financial system",
-   "type": "heat",
-   "labels": [
-    "Dec-19",
-    "Dec-20",
-    "Dec-21",
-    "Dec-22",
-    "Dec-23",
-    "Dec-24",
-    "Oct-25",
-    "Dec-25",
-    "Oct-26"
-   ],
-   "datasets": [
-    {
-     "label": "Capital adequacy (minimum 10%)",
-     "data": [
-      16.6,
-      21,
-      19.1,
-      16.7,
-      16.1,
-      17.4,
-      16.9,
-      17.4,
-      18.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Tier 1 capital to risk-weighted assets",
-     "data": [
-      13.6,
-      17.2,
-      16.1,
-      13.8,
-      13.3,
-      14.5,
-      14.3,
-      14.5,
-      15.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Overdue loans (over 30 days)",
-     "data": [
-      1.7,
-      2.2,
-      1.4,
-      1.1,
-      1.1,
-      1.6,
-      2,
-      1.9,
-      1.6
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Overdue more than 90 days",
-     "data": [
-      1.6,
-      2,
-      1.3,
-      0.9,
-      1,
-      1.4,
-      1.9,
-      1.7,
-      1.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Broad problem loans",
-     "data": [
-      5,
-      7.1,
-      10.6,
-      7.8,
-      6.7,
-      7.1,
-      7.9,
-      7.9,
-      7.3
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Provisions to overdue loans",
-     "data": [
-      158.3,
-      205.7,
-      322.9,
-      349.6,
-      263.6,
-      194.2,
-      159.8,
-      174.2,
-      185.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Return on assets, after tax",
-     "data": [
-      1.9,
-      1.6,
-      2,
-      2.2,
-      2.5,
-      2.3,
-      2.2,
-      2.2,
-      2.3
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Return on equity, after tax",
-     "data": [
-      15.9,
-      13.6,
-      17.9,
-      19.6,
-      21.1,
-      19.4,
-      18.5,
-      18.6,
-      18.3
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Net interest margin",
-     "data": [
-      8.7,
-      8.9,
-      9,
-      7.3,
-      8.1,
-      8.3,
-      8.2,
-      8.2,
-      8.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Operating costs to income",
-     "data": [
-      68.1,
-      62.9,
-      61.3,
-      65,
-      62.5,
-      61,
-      59.9,
-      60.4,
-      57.6
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Cash and reserves to deposits",
-     "data": [
-      18.4,
-      23.6,
-      18.7,
-      24.7,
-      24.8,
-      21.3,
-      19.8,
-      20.6,
-      19.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Loans to deposits",
-     "data": [
-      78.5,
-      68.8,
-      65.7,
-      70.2,
-      74.9,
-      75.6,
-      73.8,
-      74.8,
-      71.5
-     ],
-     "style": "primary",
-     "strong": false
-    }
-   ],
-   "note": "Banks, savings and loan associations, savings and credit banks and other deposit takers. Broad problem loans add restructured, written-off, repossessed and in-collection loans, and card balances 31-60 days late, to overdue loans. These are the regulator's definitions, which can differ from the IMF's. Source: Superintendencia de Bancos.",
-   "unit": "%",
-   "wide": true,
-   "scale": 1000000000,
-   "id": "mf_fsi_tab"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -53,
-   "title": "Interest rates in dollars",
-   "subtitle": "Percent a year, new operations",
-   "type": "line",
    "labels": [
     "Jan-22",
     "Feb-22",
@@ -9615,11 +9377,241 @@
     "Aug-26",
     "Sep-26",
     "Oct-26",
-    "Nov-26"
+    "Nov-26",
+    "Dec-26"
    ],
+   "note": "Bank rates are for new operations, weighted by amount. Letras are rates at auction. The average covers all maturities up to one year, with dots in months with a sale, and moves with the mix of maturities sold; the 181-360 day line is closer to a one-year rate and is joined across months without a sale. The last point covers December 2026 to date. Source: BCRD.",
+   "order": -58,
+   "subtitle": "Percent a year, monthly average",
+   "title": "Interest rates in pesos",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "wide": true,
+   "yMin": 0,
+   "id": "mf_rates"
+  },
+  {
    "datasets": [
     {
-     "label": "Lending, average",
+     "data": [
+      16.6,
+      21,
+      19.1,
+      16.7,
+      16.1,
+      17.4,
+      16.9,
+      17.4,
+      18.5
+     ],
+     "label": "Capital adequacy (minimum 10%)",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      13.6,
+      17.2,
+      16.1,
+      13.8,
+      13.3,
+      14.5,
+      14.3,
+      14.5,
+      15.5
+     ],
+     "label": "Tier 1 capital to risk-weighted assets",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      1.7,
+      2.2,
+      1.4,
+      1.1,
+      1.1,
+      1.6,
+      2,
+      1.9,
+      1.6
+     ],
+     "label": "Overdue loans (over 30 days)",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      1.6,
+      2,
+      1.3,
+      0.9,
+      1,
+      1.4,
+      1.9,
+      1.7,
+      1.5
+     ],
+     "label": "Overdue more than 90 days",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      5,
+      7.1,
+      10.6,
+      7.8,
+      6.7,
+      7.1,
+      7.9,
+      7.9,
+      7.3
+     ],
+     "label": "Broad problem loans",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      158.3,
+      205.7,
+      322.9,
+      349.6,
+      263.6,
+      194.2,
+      159.8,
+      174.2,
+      185.5
+     ],
+     "label": "Provisions to overdue loans",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      1.9,
+      1.6,
+      2,
+      2.2,
+      2.5,
+      2.3,
+      2.2,
+      2.2,
+      2.3
+     ],
+     "label": "Return on assets, after tax",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      15.9,
+      13.6,
+      17.9,
+      19.6,
+      21.1,
+      19.4,
+      18.5,
+      18.6,
+      18.3
+     ],
+     "label": "Return on equity, after tax",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      8.7,
+      8.9,
+      9,
+      7.3,
+      8.1,
+      8.3,
+      8.2,
+      8.2,
+      8.4
+     ],
+     "label": "Net interest margin",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      68.1,
+      62.9,
+      61.3,
+      65,
+      62.5,
+      61,
+      59.9,
+      60.4,
+      57.6
+     ],
+     "label": "Operating costs to income",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      18.4,
+      23.6,
+      18.7,
+      24.7,
+      24.8,
+      21.3,
+      19.8,
+      20.6,
+      19.4
+     ],
+     "label": "Cash and reserves to deposits",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      78.5,
+      68.8,
+      65.7,
+      70.2,
+      74.9,
+      75.6,
+      73.8,
+      74.8,
+      71.5
+     ],
+     "label": "Loans to deposits",
+     "strong": false,
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "Dec-19",
+    "Dec-20",
+    "Dec-21",
+    "Dec-22",
+    "Dec-23",
+    "Dec-24",
+    "Oct-25",
+    "Dec-25",
+    "Oct-26"
+   ],
+   "note": "Banks, savings and loan associations, savings and credit banks and other deposit takers. Broad problem loans add restructured, written-off, repossessed and in-collection loans, and card balances 31-60 days late, to overdue loans. These are the regulator's definitions, which can differ from the IMF's. Source: Superintendencia de Bancos.",
+   "order": -38,
+   "scale": 1000000000,
+   "subtitle": "Percent, whole financial system",
+   "title": "Financial soundness indicators",
+   "topic": "Prices & rates",
+   "type": "heat",
+   "unit": "%",
+   "wide": true,
+   "id": "mf_fsi_tab"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       3.48,
       3.14,
@@ -9681,14 +9673,14 @@
       7.18,
       7.49
      ],
-     "style": "c2",
-     "noPoints": true,
+     "label": "Lending, average",
      "newPoints": [
       58
-     ]
+     ],
+     "noPoints": true,
+     "style": "c2"
     },
     {
-     "label": "Deposits, 1 year",
      "data": [
       0.46,
       0.37,
@@ -9750,229 +9742,13 @@
       3.71,
       3.44
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Deposits, 1 year",
+     "noPoints": true,
+     "style": "c1"
     }
    ],
-   "note": "Through November 2026. Source: BCRD, tables V.5 and V.7.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_usd"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -46,
-   "title": "Credit growth by currency",
-   "subtitle": "Percent change on a year earlier",
-   "type": "line",
    "labels": [
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Aug-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26"
-   ],
-   "datasets": [
-    {
-     "label": "Peso loans",
-     "data": [
-      13.9,
-      13.7,
-      13.4,
-      13.7,
-      13.6,
-      16.7,
-      17.2,
-      17.6,
-      17.9,
-      19.5,
-      19.9,
-      20.8,
-      21.6,
-      21.6,
-      21.5,
-      21.2,
-      20.7,
-      16.6,
-      15.5,
-      15.5,
-      14.5,
-      12.7,
-      12,
-      10.7,
-      9.8,
-      9,
-      8.2,
-      8.4,
-      8.3,
-      8.5,
-      9.1,
-      8.8,
-      9.3,
-      9,
-      8.5,
-      8.3,
-      8.2,
-      9.2,
-      9.3,
-      9.5,
-      9.3,
-      8.8,
-      8.1,
-      7.7,
-      7.8,
-      7.9,
-      8.4
-     ],
-     "style": "c1",
-     "noPoints": true
-    },
-    {
-     "label": "Dollar loans, in dollars",
-     "data": [
-      30.5,
-      31.4,
-      31.5,
-      31.5,
-      29.6,
-      25.9,
-      23.4,
-      16.1,
-      12.8,
-      12.1,
-      8.9,
-      12.1,
-      13.4,
-      13.7,
-      12.1,
-      12.6,
-      13.2,
-      12.7,
-      13.6,
-      15.4,
-      17.2,
-      18.3,
-      22.2,
-      19.4,
-      20.6,
-      21.8,
-      22.1,
-      21,
-      17.8,
-      16.6,
-      14.3,
-      11.8,
-      10.7,
-      11.7,
-      10.3,
-      11.9,
-      10.2,
-      8.7,
-      7.9,
-      7.5,
-      8.5,
-      10.8,
-      12.3,
-      15.9,
-      15.7,
-      13.7,
-      14
-     ],
-     "style": "c2",
-     "noPoints": true
-    }
-   ],
-   "note": "Dollar loans are 22% of the total. They are converted back to dollars at the last reference rate of each month, which removes the effect of the exchange rate. Source: BCRD; staff calculations.",
-   "unit": "%",
-   "id": "mf_cr_ccy"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -33,
-   "title": "Provisions to overdue loans",
-   "subtitle": "Percent",
-   "type": "line",
-   "labels": [
-    "Jan-19",
-    "Feb-19",
-    "Mar-19",
-    "Apr-19",
-    "May-19",
-    "Jun-19",
-    "Jul-19",
-    "Aug-19",
-    "Sep-19",
-    "Oct-19",
-    "Nov-19",
-    "Dec-19",
-    "Jan-20",
-    "Feb-20",
-    "Mar-20",
-    "Apr-20",
-    "May-20",
-    "Jun-20",
-    "Jul-20",
-    "Aug-20",
-    "Sep-20",
-    "Oct-20",
-    "Nov-20",
-    "Dec-20",
-    "Jan-21",
-    "Feb-21",
-    "Mar-21",
-    "Apr-21",
-    "May-21",
-    "Jun-21",
-    "Jul-21",
-    "Aug-21",
-    "Sep-21",
-    "Oct-21",
-    "Nov-21",
-    "Dec-21",
     "Jan-22",
     "Feb-22",
     "Mar-22",
@@ -10033,9 +9809,189 @@
     "Oct-26",
     "Nov-26"
    ],
+   "note": "Through November 2026. Source: BCRD, tables V.5 and V.7.",
+   "order": -53,
+   "subtitle": "Percent a year, new operations",
+   "title": "Interest rates in dollars",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_usd"
+  },
+  {
    "datasets": [
     {
-     "label": "Coverage",
+     "data": [
+      13.9,
+      13.7,
+      13.4,
+      13.7,
+      13.6,
+      16.7,
+      17.2,
+      17.6,
+      17.9,
+      19.5,
+      19.9,
+      20.8,
+      21.6,
+      21.6,
+      21.5,
+      21.2,
+      20.7,
+      16.6,
+      15.5,
+      15.5,
+      14.5,
+      12.7,
+      12,
+      10.7,
+      9.8,
+      9,
+      8.2,
+      8.4,
+      8.3,
+      8.5,
+      9.1,
+      8.8,
+      9.3,
+      9,
+      8.5,
+      8.3,
+      8.2,
+      9.2,
+      9.3,
+      9.5,
+      9.3,
+      8.8,
+      8.1,
+      7.7,
+      7.8,
+      7.9,
+      8.4
+     ],
+     "label": "Peso loans",
+     "noPoints": true,
+     "style": "c1"
+    },
+    {
+     "data": [
+      30.5,
+      31.4,
+      31.5,
+      31.5,
+      29.6,
+      25.9,
+      23.4,
+      16.1,
+      12.8,
+      12.1,
+      8.9,
+      12.1,
+      13.4,
+      13.7,
+      12.1,
+      12.6,
+      13.2,
+      12.7,
+      13.6,
+      15.4,
+      17.2,
+      18.3,
+      22.2,
+      19.4,
+      20.6,
+      21.8,
+      22.1,
+      21,
+      17.8,
+      16.6,
+      14.3,
+      11.8,
+      10.7,
+      11.7,
+      10.3,
+      11.9,
+      10.2,
+      8.7,
+      7.9,
+      7.5,
+      8.5,
+      10.8,
+      12.3,
+      15.9,
+      15.7,
+      13.7,
+      14
+     ],
+     "label": "Dollar loans, in dollars",
+     "noPoints": true,
+     "style": "c2"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26"
+   ],
+   "note": "Dollar loans are 22% of the total. They are converted back to dollars at the last reference rate of each month, which removes the effect of the exchange rate. Source: BCRD; staff calculations.",
+   "order": -46,
+   "subtitle": "Percent change on a year earlier",
+   "title": "Credit growth by currency",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "id": "mf_cr_ccy"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       152.26,
       151.71,
@@ -10133,315 +10089,15 @@
       185.46,
       183.89
      ],
-     "style": "primary",
-     "noPoints": true,
+     "label": "Coverage",
      "newPoints": [
       94
-     ]
+     ],
+     "noPoints": true,
+     "style": "primary"
     }
    ],
-   "note": "Above 100 means provisions exceed overdue loans. Source: Superintendencia de Bancos.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_cov"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -56.5,
-   "title": "Lending rates by type of loan",
-   "subtitle": "Percent a year, new peso loans",
-   "type": "line",
-   "labels": [
-    "Jan-22",
-    "Feb-22",
-    "Mar-22",
-    "Apr-22",
-    "May-22",
-    "Jun-22",
-    "Jul-22",
-    "Aug-22",
-    "Sep-22",
-    "Oct-22",
-    "Nov-22",
-    "Dec-22",
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Aug-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26",
-    "Dec-26"
-   ],
-   "datasets": [
-    {
-     "label": "Consumer",
-     "data": [
-      14.2,
-      15.57,
-      16.2,
-      16.63,
-      17.23,
-      17.76,
-      17.85,
-      19.12,
-      19.39,
-      19,
-      19.09,
-      19.19,
-      18.68,
-      20.14,
-      20.34,
-      19.99,
-      20.58,
-      18.06,
-      19.87,
-      20.34,
-      20.26,
-      20.12,
-      20.17,
-      18.72,
-      17.76,
-      20.17,
-      20.13,
-      19.62,
-      19.93,
-      20.5,
-      20.87,
-      20.8,
-      20.76,
-      21.28,
-      21.51,
-      20.19,
-      18.4,
-      19.82,
-      20.45,
-      19.21,
-      20.18,
-      19.57,
-      20.14,
-      20.21,
-      19.84,
-      19.1,
-      18.29,
-      17.84,
-      16.23,
-      18.49,
-      18.39,
-      17.86,
-      19.67,
-      18.51,
-      18.6,
-      19.11,
-      19.41,
-      18.57,
-      18.59,
-      18.29
-     ],
-     "style": "c2",
-     "noPoints": true
-    },
-    {
-     "label": "Commerce and business",
-     "data": [
-      8.44,
-      8.83,
-      9.34,
-      9.3,
-      9.89,
-      10.23,
-      10.92,
-      11.37,
-      11.95,
-      12.22,
-      12.38,
-      12.44,
-      12.68,
-      14.52,
-      14.23,
-      14.65,
-      14.31,
-      11.35,
-      12.66,
-      13.07,
-      12.61,
-      11.81,
-      12.91,
-      12.37,
-      13.52,
-      13.65,
-      13.43,
-      13.04,
-      14.24,
-      14.32,
-      14.11,
-      14.27,
-      14.23,
-      13.91,
-      14.51,
-      14.07,
-      14.44,
-      14.62,
-      13.56,
-      13.94,
-      14.35,
-      14.14,
-      13.97,
-      13.96,
-      13.57,
-      13.13,
-      12.86,
-      12.49,
-      12.68,
-      12.13,
-      12.16,
-      12.15,
-      12.39,
-      12.52,
-      12.65,
-      12.77,
-      12.28,
-      12.85,
-      12.6,
-      12.73
-     ],
-     "style": "c1",
-     "noPoints": true
-    },
-    {
-     "label": "Mortgage",
-     "data": [
-      8.81,
-      9.26,
-      10.23,
-      10.22,
-      11.06,
-      11.06,
-      11.56,
-      11.83,
-      13.36,
-      11.96,
-      12.43,
-      12.23,
-      13.07,
-      13.15,
-      12.24,
-      12.17,
-      12.09,
-      11.03,
-      10.67,
-      10.35,
-      10.38,
-      10.47,
-      10.49,
-      10.93,
-      10.71,
-      11.12,
-      11.64,
-      12.15,
-      12.15,
-      12.2,
-      12.65,
-      12.47,
-      12.86,
-      12.43,
-      12.52,
-      11.36,
-      11.14,
-      11.04,
-      11.83,
-      11.84,
-      12.14,
-      12.12,
-      12.44,
-      11.64,
-      11.28,
-      11.85,
-      11.34,
-      11.38,
-      11.93,
-      11.77,
-      11.71,
-      11.48,
-      11.66,
-      11.9,
-      11.71,
-      11.41,
-      11.37,
-      11.22,
-      11.45,
-      11.79
-     ],
-     "style": "c3",
-     "noPoints": true
-    }
-   ],
-   "note": "Commercial banks; credit cards are not in these averages: their rate was 58.5% in November 2026. The last point covers December 2026 to date. Source: BCRD.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_lend"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -20,
-   "type": "note",
-   "title": "Inflation and the exchange rate",
-   "subtitle": "",
-   "labels": [],
-   "datasets": [],
-   "wide": true,
-   "text": "Consumer prices by group, core inflation, and the peso against the dollar.",
-   "id": "mf_h_infl"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -35,
-   "title": "Overdue and broader problem loans",
-   "subtitle": "Percent of loans",
-   "type": "line",
    "labels": [
     "Jan-19",
     "Feb-19",
@@ -10539,9 +10195,309 @@
     "Oct-26",
     "Nov-26"
    ],
+   "note": "Above 100 means provisions exceed overdue loans. Source: Superintendencia de Bancos.",
+   "order": -33,
+   "subtitle": "Percent",
+   "title": "Provisions to overdue loans",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_cov"
+  },
+  {
    "datasets": [
     {
-     "label": "Overdue over 30 days",
+     "data": [
+      14.2,
+      15.57,
+      16.2,
+      16.63,
+      17.23,
+      17.76,
+      17.85,
+      19.12,
+      19.39,
+      19,
+      19.09,
+      19.19,
+      18.68,
+      20.14,
+      20.34,
+      19.99,
+      20.58,
+      18.06,
+      19.87,
+      20.34,
+      20.26,
+      20.12,
+      20.17,
+      18.72,
+      17.76,
+      20.17,
+      20.13,
+      19.62,
+      19.93,
+      20.5,
+      20.87,
+      20.8,
+      20.76,
+      21.28,
+      21.51,
+      20.19,
+      18.4,
+      19.82,
+      20.45,
+      19.21,
+      20.18,
+      19.57,
+      20.14,
+      20.21,
+      19.84,
+      19.1,
+      18.29,
+      17.84,
+      16.23,
+      18.49,
+      18.39,
+      17.86,
+      19.67,
+      18.51,
+      18.6,
+      19.11,
+      19.41,
+      18.57,
+      18.59,
+      18.29
+     ],
+     "label": "Consumer",
+     "noPoints": true,
+     "style": "c2"
+    },
+    {
+     "data": [
+      8.44,
+      8.83,
+      9.34,
+      9.3,
+      9.89,
+      10.23,
+      10.92,
+      11.37,
+      11.95,
+      12.22,
+      12.38,
+      12.44,
+      12.68,
+      14.52,
+      14.23,
+      14.65,
+      14.31,
+      11.35,
+      12.66,
+      13.07,
+      12.61,
+      11.81,
+      12.91,
+      12.37,
+      13.52,
+      13.65,
+      13.43,
+      13.04,
+      14.24,
+      14.32,
+      14.11,
+      14.27,
+      14.23,
+      13.91,
+      14.51,
+      14.07,
+      14.44,
+      14.62,
+      13.56,
+      13.94,
+      14.35,
+      14.14,
+      13.97,
+      13.96,
+      13.57,
+      13.13,
+      12.86,
+      12.49,
+      12.68,
+      12.13,
+      12.16,
+      12.15,
+      12.39,
+      12.52,
+      12.65,
+      12.77,
+      12.28,
+      12.85,
+      12.6,
+      12.73
+     ],
+     "label": "Commerce and business",
+     "noPoints": true,
+     "style": "c1"
+    },
+    {
+     "data": [
+      8.81,
+      9.26,
+      10.23,
+      10.22,
+      11.06,
+      11.06,
+      11.56,
+      11.83,
+      13.36,
+      11.96,
+      12.43,
+      12.23,
+      13.07,
+      13.15,
+      12.24,
+      12.17,
+      12.09,
+      11.03,
+      10.67,
+      10.35,
+      10.38,
+      10.47,
+      10.49,
+      10.93,
+      10.71,
+      11.12,
+      11.64,
+      12.15,
+      12.15,
+      12.2,
+      12.65,
+      12.47,
+      12.86,
+      12.43,
+      12.52,
+      11.36,
+      11.14,
+      11.04,
+      11.83,
+      11.84,
+      12.14,
+      12.12,
+      12.44,
+      11.64,
+      11.28,
+      11.85,
+      11.34,
+      11.38,
+      11.93,
+      11.77,
+      11.71,
+      11.48,
+      11.66,
+      11.9,
+      11.71,
+      11.41,
+      11.37,
+      11.22,
+      11.45,
+      11.79
+     ],
+     "label": "Mortgage",
+     "noPoints": true,
+     "style": "c3"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "Jan-22",
+    "Feb-22",
+    "Mar-22",
+    "Apr-22",
+    "May-22",
+    "Jun-22",
+    "Jul-22",
+    "Aug-22",
+    "Sep-22",
+    "Oct-22",
+    "Nov-22",
+    "Dec-22",
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
+   "note": "Commercial banks; credit cards are not in these averages: their rate was 58.5% in November 2026. The last point covers December 2026 to date. Source: BCRD.",
+   "order": -56.5,
+   "subtitle": "Percent a year, new peso loans",
+   "title": "Lending rates by type of loan",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_lend"
+  },
+  {
+   "datasets": [],
+   "detail": true,
+   "labels": [],
+   "order": -20,
+   "subtitle": "",
+   "text": "Consumer prices by group, core inflation, and the peso against the dollar.",
+   "title": "Inflation and the exchange rate",
+   "topic": "Prices & rates",
+   "type": "note",
+   "wide": true,
+   "id": "mf_h_infl"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       1.78,
       1.77,
@@ -10639,11 +10595,11 @@
       1.63,
       1.64
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Overdue over 30 days",
+     "noPoints": true,
+     "style": "c1"
     },
     {
-     "label": "Broad problem loans",
      "data": [
       5.45,
       5.4,
@@ -10741,22 +10697,12 @@
       7.32,
       null
      ],
-     "style": "c2",
-     "noPoints": true
+     "label": "Broad problem loans",
+     "noPoints": true,
+     "style": "c2"
     }
    ],
-   "note": "The broad measure adds restructured, written-off and repossessed loans. Source: Superintendencia de Bancos.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_npl"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -31,
-   "title": "Bank liquidity",
-   "subtitle": "Percent of deposits",
-   "type": "line",
    "labels": [
     "Jan-19",
     "Feb-19",
@@ -10854,9 +10800,19 @@
     "Oct-26",
     "Nov-26"
    ],
+   "note": "The broad measure adds restructured, written-off and repossessed loans. Source: Superintendencia de Bancos.",
+   "order": -35,
+   "subtitle": "Percent of loans",
+   "title": "Overdue and broader problem loans",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_npl"
+  },
+  {
    "datasets": [
     {
-     "label": "Cash and reserves",
      "data": [
       18.4,
       18.68,
@@ -10954,25 +10910,15 @@
       19.42,
       20.38
      ],
-     "style": "primary",
-     "noPoints": true,
+     "label": "Cash and reserves",
      "newPoints": [
       94
-     ]
+     ],
+     "noPoints": true,
+     "style": "primary"
     }
    ],
-   "note": "Includes required reserves held at the central bank. Loans were 72% of deposits in November 2026. Source: Superintendencia de Bancos.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_liq"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -32,
-   "title": "Return on equity",
-   "subtitle": "Percent, after tax",
-   "type": "line",
    "labels": [
     "Jan-19",
     "Feb-19",
@@ -11070,9 +11016,19 @@
     "Oct-26",
     "Nov-26"
    ],
+   "note": "Includes required reserves held at the central bank. Loans were 72% of deposits in November 2026. Source: Superintendencia de Bancos.",
+   "order": -31,
+   "subtitle": "Percent of deposits",
+   "title": "Bank liquidity",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_liq"
+  },
+  {
    "datasets": [
     {
-     "label": "Return on equity",
      "data": [
       14.96,
       12.26,
@@ -11170,562 +11126,15 @@
       18.3,
       18.15
      ],
-     "style": "primary",
-     "noPoints": true,
+     "label": "Return on equity",
      "newPoints": [
       94
-     ]
+     ],
+     "noPoints": true,
+     "style": "primary"
     }
    ],
-   "note": "Return on assets was 2.3% in November 2026. Source: Superintendencia de Bancos.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_roe"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -50,
-   "type": "note",
-   "title": "Credit to the private sector",
-   "subtitle": "",
-   "labels": [],
-   "datasets": [],
-   "wide": true,
-   "text": "Bank credit grew 8.9 percent in the year to November 2026. Housing added the most, 2.1 points, followed by construction and real estate with 1.6. Growth is nominal and dollar loans are counted in pesos.",
-   "id": "mf_h_credit"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -40,
-   "type": "note",
-   "title": "Bank soundness",
-   "subtitle": "",
-   "labels": [],
-   "datasets": [],
-   "wide": true,
-   "text": "Capital was 18.5 percent of risk-weighted assets in October 2026, against a 10 percent minimum. Overdue loans were 1.6 percent of the total, down from 2.0 a year earlier, and provisions covered them 1.9 times. A broader measure of problem loans stood at 7.3 percent.",
-   "id": "mf_h_fsi"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -47,
-   "title": "Credit growth by sector",
-   "subtitle": "Percent change on a year earlier",
-   "type": "heat",
-   "labels": [
-    "Dec-24",
-    "Mar-25",
-    "Jun-25",
-    "Sep-25",
-    "Dec-25",
-    "Mar-26",
-    "Jun-26",
-    "Sep-26",
-    "Nov-26"
-   ],
-   "datasets": [
-    {
-     "label": "Consumer",
-     "data": [
-      14.7,
-      12.3,
-      9.4,
-      6.6,
-      4.6,
-      3.4,
-      3.6,
-      4.4,
-      5.7
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Housing",
-     "data": [
-      13.9,
-      14.2,
-      13.6,
-      13.3,
-      13.8,
-      11.9,
-      12,
-      11.9,
-      11.7
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Commerce",
-     "data": [
-      14,
-      12.5,
-      10.2,
-      13.7,
-      10.3,
-      5.3,
-      8.3,
-      6.2,
-      3.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Construction",
-     "data": [
-      16.2,
-      17.4,
-      16.8,
-      20,
-      20.1,
-      24.5,
-      22.6,
-      17.3,
-      15.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Real estate and business services",
-     "data": [
-      14.9,
-      21.2,
-      19.4,
-      22.5,
-      28.4,
-      14.9,
-      20.4,
-      18,
-      14.2
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Manufacturing",
-     "data": [
-      -1.4,
-      -3.8,
-      -2.7,
-      5.2,
-      8.6,
-      14.5,
-      13,
-      9.6,
-      12.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Energy and water",
-     "data": [
-      63.5,
-      56.2,
-      47.6,
-      41,
-      40.2,
-      35.7,
-      33.5,
-      32.8,
-      31.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Hotels and restaurants",
-     "data": [
-      15.6,
-      25.1,
-      12.6,
-      13.8,
-      10.2,
-      -2.9,
-      5.3,
-      3.8,
-      13
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Agriculture",
-     "data": [
-      2.4,
-      -2.8,
-      -1.3,
-      -2.8,
-      3.7,
-      6.4,
-      1.7,
-      -2.5,
-      -0.8
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Transport and communications",
-     "data": [
-      15.1,
-      14.7,
-      17.6,
-      9.3,
-      16.2,
-      16.4,
-      18.6,
-      12.9,
-      17.1
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Microbusiness",
-     "data": [
-      12.1,
-      8.7,
-      18.9,
-      25.4,
-      -1.4,
-      0.2,
-      -4.2,
-      -9.3,
-      -4.1
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Credit cards",
-     "data": [
-      27.6,
-      22.6,
-      18.8,
-      13.6,
-      9.3,
-      5.5,
-      3.8,
-      2.8,
-      5.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Total",
-     "data": [
-      13.5,
-      12.5,
-      10.2,
-      10.4,
-      9.8,
-      7.9,
-      9.3,
-      8.4,
-      8.9
-     ],
-     "style": "primary",
-     "strong": true
-    }
-   ],
-   "note": "Credit cards are part of consumer credit. Mining is left out because its loans are very small. Source: BCRD.",
-   "unit": "%",
-   "wide": true,
-   "scale": 30,
-   "id": "mf_cr_heat"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -55,
-   "title": "Deposit rates by type of client",
-   "subtitle": "Percent a year, new peso certificates and savings",
-   "type": "line",
-   "labels": [
-    "Jan-22",
-    "Feb-22",
-    "Mar-22",
-    "Apr-22",
-    "May-22",
-    "Jun-22",
-    "Jul-22",
-    "Aug-22",
-    "Sep-22",
-    "Oct-22",
-    "Nov-22",
-    "Dec-22",
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Aug-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26",
-    "Dec-26"
-   ],
-   "datasets": [
-    {
-     "label": "Large (preferential) clients",
-     "data": [
-      5.32,
-      6.23,
-      7.46,
-      7.81,
-      8.08,
-      8.58,
-      10.11,
-      10.38,
-      9.3,
-      10.79,
-      11.41,
-      12.22,
-      12.66,
-      12.04,
-      12.47,
-      12.59,
-      12.74,
-      11.73,
-      10.54,
-      10.33,
-      10.3,
-      10.45,
-      10.6,
-      10.36,
-      10.51,
-      10.53,
-      10.75,
-      11.51,
-      12.42,
-      12.73,
-      12.87,
-      12.47,
-      12.26,
-      12.26,
-      12.36,
-      11.61,
-      11.33,
-      10.91,
-      10.91,
-      11.26,
-      11.76,
-      11.91,
-      11.52,
-      10.4,
-      9.4,
-      8.56,
-      8.25,
-      8.34,
-      8.3,
-      8.05,
-      8.4,
-      9.35,
-      9.54,
-      9.48,
-      9.47,
-      9.46,
-      8.96,
-      9.05,
-      9.19,
-      9.2
-     ],
-     "style": "c1",
-     "noPoints": true
-    },
-    {
-     "label": "General public",
-     "data": [
-      2.24,
-      3.73,
-      4.01,
-      4.32,
-      5.06,
-      5.26,
-      6.2,
-      7.1,
-      7.05,
-      7.27,
-      7.09,
-      7.36,
-      7.86,
-      8.01,
-      8.31,
-      8.11,
-      8.11,
-      8.19,
-      6.94,
-      6.64,
-      6.9,
-      6.87,
-      6.98,
-      6.79,
-      6.68,
-      6.64,
-      7.33,
-      7.54,
-      8.1,
-      8.06,
-      7.89,
-      7.72,
-      8.01,
-      8.33,
-      8.17,
-      7.68,
-      7.58,
-      7.08,
-      6.98,
-      7.18,
-      7.07,
-      7.29,
-      7.32,
-      6.82,
-      6.11,
-      5.57,
-      5.4,
-      5.38,
-      5.18,
-      5.39,
-      5.41,
-      5.79,
-      5.9,
-      6.07,
-      6.05,
-      5.67,
-      5.62,
-      5.92,
-      6,
-      6.07
-     ],
-     "style": "c2",
-     "noPoints": true
-    },
-    {
-     "label": "Savings accounts",
-     "data": [
-      0.19,
-      0.19,
-      0.19,
-      0.2,
-      0.2,
-      0.19,
-      0.19,
-      0.21,
-      0.22,
-      0.22,
-      0.22,
-      0.22,
-      0.23,
-      0.25,
-      0.26,
-      0.25,
-      0.25,
-      0.25,
-      0.23,
-      0.23,
-      0.22,
-      0.23,
-      0.23,
-      0.23,
-      0.23,
-      0.23,
-      0.23,
-      0.26,
-      0.3,
-      0.32,
-      0.3,
-      0.29,
-      0.27,
-      0.26,
-      0.28,
-      0.26,
-      0.25,
-      0.28,
-      0.31,
-      0.31,
-      0.31,
-      0.35,
-      0.34,
-      0.24,
-      0.21,
-      0.22,
-      0.24,
-      0.24,
-      0.21,
-      0.23,
-      0.25,
-      0.22,
-      0.37,
-      0.63,
-      0.62,
-      0.49,
-      0.5,
-      0.53,
-      0.52,
-      0.53
-     ],
-     "style": "c3",
-     "noPoints": true
-    }
-   ],
-   "note": "Commercial banks. The last point covers December 2026 to date. Source: BCRD.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_dep"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -36,
-   "title": "Capital adequacy",
-   "subtitle": "Percent of risk-weighted assets",
-   "type": "line",
    "labels": [
     "Jan-19",
     "Feb-19",
@@ -11823,9 +11232,556 @@
     "Oct-26",
     "Nov-26"
    ],
+   "note": "Return on assets was 2.3% in November 2026. Source: Superintendencia de Bancos.",
+   "order": -32,
+   "subtitle": "Percent, after tax",
+   "title": "Return on equity",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_roe"
+  },
+  {
+   "datasets": [],
+   "detail": true,
+   "labels": [],
+   "order": -50,
+   "subtitle": "",
+   "text": "Bank credit grew 8.9 percent in the year to November 2026. Housing added the most, 2.1 points, followed by construction and real estate with 1.6. Growth is nominal and dollar loans are counted in pesos.",
+   "title": "Credit to the private sector",
+   "topic": "Prices & rates",
+   "type": "note",
+   "wide": true,
+   "id": "mf_h_credit"
+  },
+  {
+   "datasets": [],
+   "detail": true,
+   "labels": [],
+   "order": -40,
+   "subtitle": "",
+   "text": "Capital was 18.5 percent of risk-weighted assets in October 2026, against a 10 percent minimum. Overdue loans were 1.6 percent of the total, down from 2.0 a year earlier, and provisions covered them 1.9 times. A broader measure of problem loans stood at 7.3 percent.",
+   "title": "Bank soundness",
+   "topic": "Prices & rates",
+   "type": "note",
+   "wide": true,
+   "id": "mf_h_fsi"
+  },
+  {
    "datasets": [
     {
-     "label": "Whole system",
+     "data": [
+      14.7,
+      12.3,
+      9.4,
+      6.6,
+      4.6,
+      3.4,
+      3.6,
+      4.4,
+      5.7
+     ],
+     "label": "Consumer",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      13.9,
+      14.2,
+      13.6,
+      13.3,
+      13.8,
+      11.9,
+      12,
+      11.9,
+      11.7
+     ],
+     "label": "Housing",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      14,
+      12.5,
+      10.2,
+      13.7,
+      10.3,
+      5.3,
+      8.3,
+      6.2,
+      3.4
+     ],
+     "label": "Commerce",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      16.2,
+      17.4,
+      16.8,
+      20,
+      20.1,
+      24.5,
+      22.6,
+      17.3,
+      15.4
+     ],
+     "label": "Construction",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      14.9,
+      21.2,
+      19.4,
+      22.5,
+      28.4,
+      14.9,
+      20.4,
+      18,
+      14.2
+     ],
+     "label": "Real estate and business services",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      -1.4,
+      -3.8,
+      -2.7,
+      5.2,
+      8.6,
+      14.5,
+      13,
+      9.6,
+      12.4
+     ],
+     "label": "Manufacturing",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      63.5,
+      56.2,
+      47.6,
+      41,
+      40.2,
+      35.7,
+      33.5,
+      32.8,
+      31.4
+     ],
+     "label": "Energy and water",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      15.6,
+      25.1,
+      12.6,
+      13.8,
+      10.2,
+      -2.9,
+      5.3,
+      3.8,
+      13
+     ],
+     "label": "Hotels and restaurants",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      2.4,
+      -2.8,
+      -1.3,
+      -2.8,
+      3.7,
+      6.4,
+      1.7,
+      -2.5,
+      -0.8
+     ],
+     "label": "Agriculture",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      15.1,
+      14.7,
+      17.6,
+      9.3,
+      16.2,
+      16.4,
+      18.6,
+      12.9,
+      17.1
+     ],
+     "label": "Transport and communications",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      12.1,
+      8.7,
+      18.9,
+      25.4,
+      -1.4,
+      0.2,
+      -4.2,
+      -9.3,
+      -4.1
+     ],
+     "label": "Microbusiness",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      27.6,
+      22.6,
+      18.8,
+      13.6,
+      9.3,
+      5.5,
+      3.8,
+      2.8,
+      5.5
+     ],
+     "label": "Credit cards",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      13.5,
+      12.5,
+      10.2,
+      10.4,
+      9.8,
+      7.9,
+      9.3,
+      8.4,
+      8.9
+     ],
+     "label": "Total",
+     "strong": true,
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "Dec-24",
+    "Mar-25",
+    "Jun-25",
+    "Sep-25",
+    "Dec-25",
+    "Mar-26",
+    "Jun-26",
+    "Sep-26",
+    "Nov-26"
+   ],
+   "note": "Credit cards are part of consumer credit. Mining is left out because its loans are very small. Source: BCRD.",
+   "order": -47,
+   "scale": 30,
+   "subtitle": "Percent change on a year earlier",
+   "title": "Credit growth by sector",
+   "topic": "Prices & rates",
+   "type": "heat",
+   "unit": "%",
+   "wide": true,
+   "id": "mf_cr_heat"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      5.32,
+      6.23,
+      7.46,
+      7.81,
+      8.08,
+      8.58,
+      10.11,
+      10.38,
+      9.3,
+      10.79,
+      11.41,
+      12.22,
+      12.66,
+      12.04,
+      12.47,
+      12.59,
+      12.74,
+      11.73,
+      10.54,
+      10.33,
+      10.3,
+      10.45,
+      10.6,
+      10.36,
+      10.51,
+      10.53,
+      10.75,
+      11.51,
+      12.42,
+      12.73,
+      12.87,
+      12.47,
+      12.26,
+      12.26,
+      12.36,
+      11.61,
+      11.33,
+      10.91,
+      10.91,
+      11.26,
+      11.76,
+      11.91,
+      11.52,
+      10.4,
+      9.4,
+      8.56,
+      8.25,
+      8.34,
+      8.3,
+      8.05,
+      8.4,
+      9.35,
+      9.54,
+      9.48,
+      9.47,
+      9.46,
+      8.96,
+      9.05,
+      9.19,
+      9.2
+     ],
+     "label": "Large (preferential) clients",
+     "noPoints": true,
+     "style": "c1"
+    },
+    {
+     "data": [
+      2.24,
+      3.73,
+      4.01,
+      4.32,
+      5.06,
+      5.26,
+      6.2,
+      7.1,
+      7.05,
+      7.27,
+      7.09,
+      7.36,
+      7.86,
+      8.01,
+      8.31,
+      8.11,
+      8.11,
+      8.19,
+      6.94,
+      6.64,
+      6.9,
+      6.87,
+      6.98,
+      6.79,
+      6.68,
+      6.64,
+      7.33,
+      7.54,
+      8.1,
+      8.06,
+      7.89,
+      7.72,
+      8.01,
+      8.33,
+      8.17,
+      7.68,
+      7.58,
+      7.08,
+      6.98,
+      7.18,
+      7.07,
+      7.29,
+      7.32,
+      6.82,
+      6.11,
+      5.57,
+      5.4,
+      5.38,
+      5.18,
+      5.39,
+      5.41,
+      5.79,
+      5.9,
+      6.07,
+      6.05,
+      5.67,
+      5.62,
+      5.92,
+      6,
+      6.07
+     ],
+     "label": "General public",
+     "noPoints": true,
+     "style": "c2"
+    },
+    {
+     "data": [
+      0.19,
+      0.19,
+      0.19,
+      0.2,
+      0.2,
+      0.19,
+      0.19,
+      0.21,
+      0.22,
+      0.22,
+      0.22,
+      0.22,
+      0.23,
+      0.25,
+      0.26,
+      0.25,
+      0.25,
+      0.25,
+      0.23,
+      0.23,
+      0.22,
+      0.23,
+      0.23,
+      0.23,
+      0.23,
+      0.23,
+      0.23,
+      0.26,
+      0.3,
+      0.32,
+      0.3,
+      0.29,
+      0.27,
+      0.26,
+      0.28,
+      0.26,
+      0.25,
+      0.28,
+      0.31,
+      0.31,
+      0.31,
+      0.35,
+      0.34,
+      0.24,
+      0.21,
+      0.22,
+      0.24,
+      0.24,
+      0.21,
+      0.23,
+      0.25,
+      0.22,
+      0.37,
+      0.63,
+      0.62,
+      0.49,
+      0.5,
+      0.53,
+      0.52,
+      0.53
+     ],
+     "label": "Savings accounts",
+     "noPoints": true,
+     "style": "c3"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "Jan-22",
+    "Feb-22",
+    "Mar-22",
+    "Apr-22",
+    "May-22",
+    "Jun-22",
+    "Jul-22",
+    "Aug-22",
+    "Sep-22",
+    "Oct-22",
+    "Nov-22",
+    "Dec-22",
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
+   "note": "Commercial banks. The last point covers December 2026 to date. Source: BCRD.",
+   "order": -55,
+   "subtitle": "Percent a year, new peso certificates and savings",
+   "title": "Deposit rates by type of client",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_dep"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       17.49,
       17.08,
@@ -11923,11 +11879,11 @@
       18.46,
       null
      ],
-     "style": "primary",
-     "noPoints": true
+     "label": "Whole system",
+     "noPoints": true,
+     "style": "primary"
     },
     {
-     "label": "Commercial banks",
      "data": [
       16.05,
       15.69,
@@ -12025,11 +11981,12 @@
       16.71,
       null
      ],
-     "style": "c2",
-     "noPoints": true
+     "label": "Commercial banks",
+     "noPoints": true,
+     "style": "c2"
     },
     {
-     "label": "Legal minimum",
+     "dashed": true,
      "data": [
       10,
       10,
@@ -12127,23 +12084,12 @@
       10,
       10
      ],
-     "style": "muted",
-     "dashed": true,
-     "noPoints": true
+     "label": "Legal minimum",
+     "noPoints": true,
+     "style": "muted"
     }
    ],
-   "note": "Through October 2026. Source: Superintendencia de Bancos.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_cap"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -34,
-   "title": "Overdue loans by type",
-   "subtitle": "Percent of loans of each type",
-   "type": "line",
    "labels": [
     "Jan-19",
     "Feb-19",
@@ -12241,9 +12187,19 @@
     "Oct-26",
     "Nov-26"
    ],
+   "note": "Through October 2026. Source: Superintendencia de Bancos.",
+   "order": -36,
+   "subtitle": "Percent of risk-weighted assets",
+   "title": "Capital adequacy",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_cap"
+  },
+  {
    "datasets": [
     {
-     "label": "Personal credit cards",
      "data": [
       5.27,
       5.21,
@@ -12341,11 +12297,11 @@
       4.94,
       null
      ],
-     "style": "c4",
-     "noPoints": true
+     "label": "Personal credit cards",
+     "noPoints": true,
+     "style": "c4"
     },
     {
-     "label": "Consumer loans",
      "data": [
       3.02,
       3,
@@ -12443,11 +12399,11 @@
       3.5,
       null
      ],
-     "style": "c2",
-     "noPoints": true
+     "label": "Consumer loans",
+     "noPoints": true,
+     "style": "c2"
     },
     {
-     "label": "Mortgage",
      "data": [
       1.31,
       1.28,
@@ -12545,11 +12501,11 @@
       0.8,
       null
      ],
-     "style": "c3",
-     "noPoints": true
+     "label": "Mortgage",
+     "noPoints": true,
+     "style": "c3"
     },
     {
-     "label": "Business",
      "data": [
       1.18,
       1.18,
@@ -12647,23 +12603,49 @@
       0.89,
       null
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Business",
+     "noPoints": true,
+     "style": "c1"
     }
    ],
-   "note": "Over 30 days late, through October 2026. Source: Superintendencia de Bancos; staff calculations.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "mf_npl_type"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -54,
-   "title": "Interest rate gaps",
-   "subtitle": "Percentage points, peso averages",
-   "type": "line",
    "labels": [
+    "Jan-19",
+    "Feb-19",
+    "Mar-19",
+    "Apr-19",
+    "May-19",
+    "Jun-19",
+    "Jul-19",
+    "Aug-19",
+    "Sep-19",
+    "Oct-19",
+    "Nov-19",
+    "Dec-19",
+    "Jan-20",
+    "Feb-20",
+    "Mar-20",
+    "Apr-20",
+    "May-20",
+    "Jun-20",
+    "Jul-20",
+    "Aug-20",
+    "Sep-20",
+    "Oct-20",
+    "Nov-20",
+    "Dec-20",
+    "Jan-21",
+    "Feb-21",
+    "Mar-21",
+    "Apr-21",
+    "May-21",
+    "Jun-21",
+    "Jul-21",
+    "Aug-21",
+    "Sep-21",
+    "Oct-21",
+    "Nov-21",
+    "Dec-21",
     "Jan-22",
     "Feb-22",
     "Mar-22",
@@ -12722,12 +12704,21 @@
     "Aug-26",
     "Sep-26",
     "Oct-26",
-    "Nov-26",
-    "Dec-26"
+    "Nov-26"
    ],
+   "note": "Over 30 days late, through October 2026. Source: Superintendencia de Bancos; staff calculations.",
+   "order": -34,
+   "subtitle": "Percent of loans of each type",
+   "title": "Overdue loans by type",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": "%",
+   "yMin": 0,
+   "id": "mf_npl_type"
+  },
+  {
    "datasets": [
     {
-     "label": "Lending minus deposits",
      "data": [
       7,
       5.78,
@@ -12790,14 +12781,14 @@
       6.43,
       6.55
      ],
-     "style": "primary",
-     "noPoints": true,
+     "label": "Lending minus deposits",
      "newPoints": [
       59
-     ]
+     ],
+     "noPoints": true,
+     "style": "primary"
     },
     {
-     "label": "Interbank minus policy rate",
      "data": [
       0.46,
       1.07,
@@ -12860,11 +12851,11 @@
       2.86,
       2.43
      ],
-     "style": "c4",
-     "noPoints": true
+     "label": "Interbank minus policy rate",
+     "noPoints": true,
+     "style": "c4"
     },
     {
-     "label": "Letras (average) minus interbank",
      "data": [
       2.1,
       1.28,
@@ -12927,10 +12918,10 @@
       null,
       1.98
      ],
+     "label": "Letras (average) minus interbank",
      "style": "c3"
     },
     {
-     "label": "Letras (181-360 days) minus interbank",
      "data": [
       2.37,
       1.78,
@@ -12993,59 +12984,12 @@
       null,
       2.07
      ],
-     "style": "c5",
-     "noPoints": true
+     "label": "Letras (181-360 days) minus interbank",
+     "noPoints": true,
+     "style": "c5"
     }
    ],
-   "note": "A positive interbank gap means money is tighter than the policy rate suggests. The Letras average covers all maturities up to one year, with dots in months with a sale; the 181-360 day line is closer to a one-year rate and is joined across months without a sale. Staff calculations from BCRD rates.",
-   "unit": " pp",
-   "id": "mf_spread"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -45,
-   "title": "Who the credit goes to",
-   "subtitle": "Percent of private credit, November 2026",
-   "type": "bar",
-   "labels": [
-    "Consumer",
-    "Housing",
-    "Commerce",
-    "Construction and real estate",
-    "Manufacturing",
-    "Energy and water",
-    "Hotels and restaurants",
-    "Other"
-   ],
-   "datasets": [
-    {
-     "label": "Share",
-     "data": [
-      26.5,
-      18.8,
-      14.7,
-      11.4,
-      6,
-      4.9,
-      4.5,
-      13.2
-     ],
-     "style": "primary"
-    }
-   ],
-   "note": "Total RD$2.73 trillion. Source: BCRD.",
-   "unit": "%",
-   "horizontal": true,
-   "id": "mf_cr_share"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -50.8,
-   "title": "Letras: rates at auction by maturity",
-   "subtitle": "Percent a year, average award rate by maturity",
-   "type": "line",
    "labels": [
     "Jan-22",
     "Feb-22",
@@ -13108,9 +13052,56 @@
     "Nov-26",
     "Dec-26"
    ],
+   "note": "A positive interbank gap means money is tighter than the policy rate suggests. The Letras average covers all maturities up to one year, with dots in months with a sale; the 181-360 day line is closer to a one-year rate and is joined across months without a sale. Staff calculations from BCRD rates.",
+   "order": -54,
+   "subtitle": "Percentage points, peso averages",
+   "title": "Interest rate gaps",
+   "topic": "Prices & rates",
+   "type": "line",
+   "unit": " pp",
+   "id": "mf_spread"
+  },
+  {
    "datasets": [
     {
-     "label": "Letras, up to 30 days",
+     "data": [
+      26.5,
+      18.8,
+      14.7,
+      11.4,
+      6,
+      4.9,
+      4.5,
+      13.2
+     ],
+     "label": "Share",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "horizontal": true,
+   "labels": [
+    "Consumer",
+    "Housing",
+    "Commerce",
+    "Construction and real estate",
+    "Manufacturing",
+    "Energy and water",
+    "Hotels and restaurants",
+    "Other"
+   ],
+   "note": "Total RD$2.73 trillion. Source: BCRD.",
+   "order": -45,
+   "subtitle": "Percent of private credit, November 2026",
+   "title": "Who the credit goes to",
+   "topic": "Prices & rates",
+   "type": "bar",
+   "unit": "%",
+   "id": "mf_cr_share"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       null,
       null,
@@ -13173,10 +13164,10 @@
       null,
       null
      ],
+     "label": "Letras, up to 30 days",
      "style": "c5"
     },
     {
-     "label": "Letras, 31-90 days",
      "data": [
       5.14,
       6.89,
@@ -13239,10 +13230,10 @@
       null,
       null
      ],
+     "label": "Letras, 31-90 days",
      "style": "c1"
     },
     {
-     "label": "Letras, 91-180 days",
      "data": [
       6.77,
       6.99,
@@ -13305,10 +13296,10 @@
       null,
       8.31
      ],
+     "label": "Letras, 91-180 days",
      "style": "c3"
     },
     {
-     "label": "Letras, 181-360 days",
      "data": [
       7.33,
       7.85,
@@ -13371,10 +13362,10 @@
       null,
       10
      ],
+     "label": "Letras, 181-360 days",
      "style": "c4"
     },
     {
-     "label": "Policy rate",
      "data": [
       4.5,
       5,
@@ -13437,101 +13428,101 @@
       5.5,
       5.5
      ],
-     "style": "ink",
-     "noPoints": true
+     "label": "Policy rate",
+     "noPoints": true,
+     "style": "ink"
     }
    ],
+   "detail": true,
+   "labels": [
+    "Jan-22",
+    "Feb-22",
+    "Mar-22",
+    "Apr-22",
+    "May-22",
+    "Jun-22",
+    "Jul-22",
+    "Aug-22",
+    "Sep-22",
+    "Oct-22",
+    "Nov-22",
+    "Dec-22",
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
    "note": "Dots mark months with a sale; lines join them across months without one, such as July 2024 to January 2025. Dec-26 is the auction of 22 December. Letras run up to one year. One-day Letras, sold at the policy rate, are not included. Source: BCRD, table V.1 and auction results.",
+   "order": -50.8,
+   "subtitle": "Percent a year, average award rate by maturity",
+   "title": "Letras: rates at auction by maturity",
+   "topic": "Prices & rates",
+   "type": "line",
    "unit": "%",
    "wide": true,
    "yMin": 0,
    "id": "mf_letras"
   },
   {
-   "detail": true,
-   "topic": "Debt",
-   "order": 25,
-   "type": "note",
-   "title": "What borrowing costs",
-   "subtitle": "",
-   "labels": [],
    "datasets": [],
-   "wide": true,
+   "detail": true,
+   "labels": [],
+   "order": 25,
+   "subtitle": "",
    "text": "On 23 December 2026 the government's 10-year dollar bonds yielded 7.2 percent, 2.2 points above US Treasuries, against 5.8 at the end of 2025. Its peso bonds sold abroad yielded 9.7 percent. Ten-year peso bonds at home traded at 9.3 percent in the week to 16 October 2026, the latest available.",
+   "title": "What borrowing costs",
+   "topic": "Debt",
+   "type": "note",
+   "wide": true,
    "id": "de_y_note"
   },
   {
-   "detail": true,
-   "topic": "Debt",
-   "order": 25.7,
-   "title": "Yields on 10-year government bonds",
-   "subtitle": "Percent a year, monthly average",
-   "type": "line",
-   "labels": [
-    "Jan-22",
-    "Feb-22",
-    "Mar-22",
-    "Apr-22",
-    "May-22",
-    "Jun-22",
-    "Jul-22",
-    "Aug-22",
-    "Sep-22",
-    "Oct-22",
-    "Nov-22",
-    "Dec-22",
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Aug-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26",
-    "Dec-26"
-   ],
    "datasets": [
     {
-     "label": "Domestic peso bonds",
      "data": [
       6.64,
       7.97,
@@ -13594,11 +13585,11 @@
       null,
       null
      ],
-     "style": "c4",
-     "noPoints": true
+     "label": "Domestic peso bonds",
+     "noPoints": true,
+     "style": "c4"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       null,
       null,
@@ -13661,11 +13652,11 @@
       9.65,
       9.72
      ],
-     "style": "c3",
-     "noPoints": true
+     "label": "Peso bonds sold abroad",
+     "noPoints": true,
+     "style": "c3"
     },
     {
-     "label": "Dollar global bonds",
      "data": [
       null,
       null,
@@ -13728,11 +13719,12 @@
       6.95,
       7.08
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Dollar global bonds",
+     "noPoints": true,
+     "style": "c1"
     },
     {
-     "label": "US Treasury",
+     "dashed": true,
      "data": [
       1.76,
       1.93,
@@ -13795,86 +13787,88 @@
       4.97,
       4.98
      ],
-     "style": "muted",
-     "dashed": true,
-     "noPoints": true
+     "label": "US Treasury",
+     "noPoints": true,
+     "style": "muted"
     }
    ],
+   "detail": true,
+   "labels": [
+    "Jan-22",
+    "Feb-22",
+    "Mar-22",
+    "Apr-22",
+    "May-22",
+    "Jun-22",
+    "Jul-22",
+    "Aug-22",
+    "Sep-22",
+    "Oct-22",
+    "Nov-22",
+    "Dec-22",
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
    "note": "Market yields at a fixed 10-year maturity: globals from April 2022, interpolated between bonds, through 23 December 2026; domestic is the median of bonds with 8 to 12 years left, through 16 October 2026, because Crédito Público's trade file could not be downloaded since. Domestic trading is thin. Source: Crédito Público, US Treasury; staff calculations.",
+   "order": 25.7,
+   "subtitle": "Percent a year, monthly average",
+   "title": "Yields on 10-year government bonds",
+   "topic": "Debt",
+   "type": "line",
    "unit": "%",
    "wide": true,
    "yMin": 0,
    "id": "de_y_10"
   },
   {
-   "detail": true,
-   "topic": "Debt",
-   "order": 26.4,
-   "title": "Dollar bond spread over US Treasuries",
-   "subtitle": "Percentage points, 10 years, monthly average",
-   "type": "line",
-   "labels": [
-    "Apr-22",
-    "May-22",
-    "Jun-22",
-    "Jul-22",
-    "Aug-22",
-    "Sep-22",
-    "Oct-22",
-    "Nov-22",
-    "Dec-22",
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Aug-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26",
-    "Dec-26"
-   ],
    "datasets": [
     {
-     "label": "Spread",
      "data": [
       3.84,
       4.34,
@@ -13934,189 +13928,16 @@
       1.99,
       2.1
      ],
-     "style": "primary",
-     "noPoints": true,
+     "label": "Spread",
      "newPoints": [
       56
-     ]
-    }
-   ],
-   "note": "The extra yield investors ask for lending to the government in dollars. Source: Crédito Público, US Treasury; staff calculations.",
-   "unit": " pp",
-   "yMin": 0,
-   "id": "de_y_sp"
-  },
-  {
-   "detail": true,
-   "topic": "Debt",
-   "order": 27.1,
-   "title": "Dollar yields by maturity",
-   "subtitle": "Percent a year",
-   "type": "bar",
-   "labels": [
-    "5 years",
-    "10 years",
-    "12 years",
-    "30 years"
-   ],
-   "datasets": [
-    {
-     "label": "End-2025",
-     "data": [
-      5.27,
-      5.83,
-      6.03,
-      6.6
      ],
-     "style": "secondary"
-    },
-    {
-     "label": "23 Dec 2026",
-     "data": [
-      6.73,
-      7.2,
-      7.34,
-      7.58
-     ],
+     "noPoints": true,
      "style": "primary"
     }
    ],
-   "note": "Global bonds, interpolated to fixed maturities. Source: Crédito Público; staff calculations.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "de_y_us"
-  },
-  {
    "detail": true,
-   "topic": "Debt",
-   "order": 27.8,
-   "title": "Domestic peso yields by maturity",
-   "subtitle": "Percent a year",
-   "type": "bar",
    "labels": [
-    "2 years",
-    "5 years",
-    "10 years",
-    "15 years"
-   ],
-   "datasets": [
-    {
-     "label": "End-2025",
-     "data": [
-      8.59,
-      9.02,
-      9.3,
-      9.99
-     ],
-     "style": "secondary"
-    },
-    {
-     "label": "16 Oct 2026",
-     "data": [
-      8.45,
-      8.44,
-      9.35,
-      9.49
-     ],
-     "style": "primary"
-    }
-   ],
-   "note": "Hacienda bonds traded in the secondary market; median of bonds near each maturity. Source: Crédito Público; staff calculations.",
-   "unit": "%",
-   "yMin": 0,
-   "id": "de_y_ps"
-  },
-  {
-   "detail": true,
-   "topic": "Debt",
-   "order": 28.5,
-   "title": "Rates on new government bonds",
-   "subtitle": "Percent a year, average for bonds sold in the year",
-   "type": "bar",
-   "labels": [
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "datasets": [
-    {
-     "label": "Domestic peso bonds",
-     "data": [
-      10.28,
-      9.5,
-      8.19,
-      12.71,
-      10.86,
-      9.93,
-      9.99,
-      11.02
-     ],
-     "style": "c4"
-    },
-    {
-     "label": "Peso bonds sold abroad",
-     "data": [
-      9.75,
-      null,
-      null,
-      null,
-      12.36,
-      10.75,
-      10.5,
-      null
-     ],
-     "style": "c3"
-    },
-    {
-     "label": "Dollar global bonds",
-     "data": [
-      6.49,
-      5.49,
-      4.73,
-      5.75,
-      7.05,
-      6.64,
-      6.62,
-      6.29
-     ],
-     "style": "c1"
-    }
-   ],
-   "note": "Yield at issue, weighted by amount: auction cut-off for domestic bonds, prospectus price for dollar bonds, and the coupon for peso bonds sold abroad. No bar means none were sold that year; a 2020 reopening of a peso bond sold abroad is left out for lack of its yield. 2026 is through September, the last sales recorded. Source: Crédito Público; staff calculations.",
-   "unit": "%",
-   "wide": true,
-   "yMin": 0,
-   "id": "de_y_iss"
-  },
-  {
-   "detail": true,
-   "topic": "Fiscal",
-   "order": 37,
-   "type": "note",
-   "title": "What borrowing costs",
-   "subtitle": "",
-   "labels": [],
-   "datasets": [],
-   "wide": true,
-   "text": "On 23 December 2026 the government's 10-year dollar bonds yielded 7.2 percent, 2.2 points above US Treasuries, against 5.8 at the end of 2025. Its peso bonds sold abroad yielded 9.7 percent. Ten-year peso bonds at home traded at 9.3 percent in the week to 16 October 2026, the latest available.",
-   "id": "fd_y_note"
-  },
-  {
-   "detail": true,
-   "topic": "Fiscal",
-   "order": 37.7,
-   "title": "Yields on 10-year government bonds",
-   "subtitle": "Percent a year, monthly average",
-   "type": "line",
-   "labels": [
-    "Jan-22",
-    "Feb-22",
-    "Mar-22",
     "Apr-22",
     "May-22",
     "Jun-22",
@@ -14175,9 +13996,179 @@
     "Nov-26",
     "Dec-26"
    ],
+   "note": "The extra yield investors ask for lending to the government in dollars. Source: Crédito Público, US Treasury; staff calculations.",
+   "order": 26.4,
+   "subtitle": "Percentage points, 10 years, monthly average",
+   "title": "Dollar bond spread over US Treasuries",
+   "topic": "Debt",
+   "type": "line",
+   "unit": " pp",
+   "yMin": 0,
+   "id": "de_y_sp"
+  },
+  {
    "datasets": [
     {
+     "data": [
+      5.27,
+      5.83,
+      6.03,
+      6.6
+     ],
+     "label": "End-2025",
+     "style": "secondary"
+    },
+    {
+     "data": [
+      6.73,
+      7.2,
+      7.34,
+      7.58
+     ],
+     "label": "23 Dec 2026",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "5 years",
+    "10 years",
+    "12 years",
+    "30 years"
+   ],
+   "note": "Global bonds, interpolated to fixed maturities. Source: Crédito Público; staff calculations.",
+   "order": 27.1,
+   "subtitle": "Percent a year",
+   "title": "Dollar yields by maturity",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
+   "yMin": 0,
+   "id": "de_y_us"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      8.59,
+      9.02,
+      9.3,
+      9.99
+     ],
+     "label": "End-2025",
+     "style": "secondary"
+    },
+    {
+     "data": [
+      8.45,
+      8.44,
+      9.35,
+      9.49
+     ],
+     "label": "16 Oct 2026",
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2 years",
+    "5 years",
+    "10 years",
+    "15 years"
+   ],
+   "note": "Hacienda bonds traded in the secondary market; median of bonds near each maturity. Source: Crédito Público; staff calculations.",
+   "order": 27.8,
+   "subtitle": "Percent a year",
+   "title": "Domestic peso yields by maturity",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
+   "yMin": 0,
+   "id": "de_y_ps"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      10.28,
+      9.5,
+      8.19,
+      12.71,
+      10.86,
+      9.93,
+      9.99,
+      11.02
+     ],
      "label": "Domestic peso bonds",
+     "style": "c4"
+    },
+    {
+     "data": [
+      9.75,
+      null,
+      null,
+      null,
+      12.36,
+      10.75,
+      10.5,
+      null
+     ],
+     "label": "Peso bonds sold abroad",
+     "style": "c3"
+    },
+    {
+     "data": [
+      6.49,
+      5.49,
+      4.73,
+      5.75,
+      7.05,
+      6.64,
+      6.62,
+      6.29
+     ],
+     "label": "Dollar global bonds",
+     "style": "c1"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "note": "Yield at issue, weighted by amount: auction cut-off for domestic bonds, prospectus price for dollar bonds, and the coupon for peso bonds sold abroad. No bar means none were sold that year; a 2020 reopening of a peso bond sold abroad is left out for lack of its yield. 2026 is through September, the last sales recorded. Source: Crédito Público; staff calculations.",
+   "order": 28.5,
+   "subtitle": "Percent a year, average for bonds sold in the year",
+   "title": "Rates on new government bonds",
+   "topic": "Debt",
+   "type": "bar",
+   "unit": "%",
+   "wide": true,
+   "yMin": 0,
+   "id": "de_y_iss"
+  },
+  {
+   "datasets": [],
+   "detail": true,
+   "labels": [],
+   "order": 37,
+   "subtitle": "",
+   "text": "On 23 December 2026 the government's 10-year dollar bonds yielded 7.2 percent, 2.2 points above US Treasuries, against 5.8 at the end of 2025. Its peso bonds sold abroad yielded 9.7 percent. Ten-year peso bonds at home traded at 9.3 percent in the week to 16 October 2026, the latest available.",
+   "title": "What borrowing costs",
+   "topic": "Fiscal",
+   "type": "note",
+   "wide": true,
+   "id": "fd_y_note"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       6.64,
       7.97,
@@ -14240,11 +14231,11 @@
       null,
       null
      ],
-     "style": "c4",
-     "noPoints": true
+     "label": "Domestic peso bonds",
+     "noPoints": true,
+     "style": "c4"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       null,
       null,
@@ -14307,11 +14298,11 @@
       9.65,
       9.72
      ],
-     "style": "c3",
-     "noPoints": true
+     "label": "Peso bonds sold abroad",
+     "noPoints": true,
+     "style": "c3"
     },
     {
-     "label": "Dollar global bonds",
      "data": [
       null,
       null,
@@ -14374,11 +14365,12 @@
       6.95,
       7.08
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Dollar global bonds",
+     "noPoints": true,
+     "style": "c1"
     },
     {
-     "label": "US Treasury",
+     "dashed": true,
      "data": [
       1.76,
       1.93,
@@ -14441,25 +14433,16 @@
       4.97,
       4.98
      ],
-     "style": "muted",
-     "dashed": true,
-     "noPoints": true
+     "label": "US Treasury",
+     "noPoints": true,
+     "style": "muted"
     }
    ],
-   "note": "Market yields at a fixed 10-year maturity: globals from April 2022, interpolated between bonds, through 23 December 2026; domestic is the median of bonds with 8 to 12 years left, through 16 October 2026, because Crédito Público's trade file could not be downloaded since. Domestic trading is thin. Source: Crédito Público, US Treasury; staff calculations.",
-   "unit": "%",
-   "wide": true,
-   "yMin": 0,
-   "id": "fd_y_10"
-  },
-  {
    "detail": true,
-   "topic": "Fiscal",
-   "order": 38.4,
-   "title": "Dollar bond spread over US Treasuries",
-   "subtitle": "Percentage points, 10 years, monthly average",
-   "type": "line",
    "labels": [
+    "Jan-22",
+    "Feb-22",
+    "Mar-22",
     "Apr-22",
     "May-22",
     "Jun-22",
@@ -14518,9 +14501,20 @@
     "Nov-26",
     "Dec-26"
    ],
+   "note": "Market yields at a fixed 10-year maturity: globals from April 2022, interpolated between bonds, through 23 December 2026; domestic is the median of bonds with 8 to 12 years left, through 16 October 2026, because Crédito Público's trade file could not be downloaded since. Domestic trading is thin. Source: Crédito Público, US Treasury; staff calculations.",
+   "order": 37.7,
+   "subtitle": "Percent a year, monthly average",
+   "title": "Yields on 10-year government bonds",
+   "topic": "Fiscal",
+   "type": "line",
+   "unit": "%",
+   "wide": true,
+   "yMin": 0,
+   "id": "fd_y_10"
+  },
+  {
    "datasets": [
     {
-     "label": "Spread",
      "data": [
       3.84,
       4.34,
@@ -14580,118 +14574,167 @@
       1.99,
       2.1
      ],
-     "style": "primary",
-     "noPoints": true,
+     "label": "Spread",
      "newPoints": [
       56
-     ]
+     ],
+     "noPoints": true,
+     "style": "primary"
     }
    ],
+   "detail": true,
+   "labels": [
+    "Apr-22",
+    "May-22",
+    "Jun-22",
+    "Jul-22",
+    "Aug-22",
+    "Sep-22",
+    "Oct-22",
+    "Nov-22",
+    "Dec-22",
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
    "note": "The extra yield investors ask for lending to the government in dollars. Source: Crédito Público, US Treasury; staff calculations.",
+   "order": 38.4,
+   "subtitle": "Percentage points, 10 years, monthly average",
+   "title": "Dollar bond spread over US Treasuries",
+   "topic": "Fiscal",
+   "type": "line",
    "unit": " pp",
    "yMin": 0,
    "id": "fd_y_sp"
   },
   {
-   "detail": true,
-   "topic": "Fiscal",
-   "order": 39.1,
-   "title": "Dollar yields by maturity",
-   "subtitle": "Percent a year",
-   "type": "bar",
-   "labels": [
-    "5 years",
-    "10 years",
-    "12 years",
-    "30 years"
-   ],
    "datasets": [
     {
-     "label": "End-2025",
      "data": [
       5.27,
       5.83,
       6.03,
       6.6
      ],
+     "label": "End-2025",
      "style": "secondary"
     },
     {
-     "label": "23 Dec 2026",
      "data": [
       6.73,
       7.2,
       7.34,
       7.58
      ],
+     "label": "23 Dec 2026",
      "style": "primary"
     }
    ],
+   "detail": true,
+   "labels": [
+    "5 years",
+    "10 years",
+    "12 years",
+    "30 years"
+   ],
    "note": "Global bonds, interpolated to fixed maturities. Source: Crédito Público; staff calculations.",
+   "order": 39.1,
+   "subtitle": "Percent a year",
+   "title": "Dollar yields by maturity",
+   "topic": "Fiscal",
+   "type": "bar",
    "unit": "%",
    "yMin": 0,
    "id": "fd_y_us"
   },
   {
-   "detail": true,
-   "topic": "Fiscal",
-   "order": 39.8,
-   "title": "Domestic peso yields by maturity",
-   "subtitle": "Percent a year",
-   "type": "bar",
-   "labels": [
-    "2 years",
-    "5 years",
-    "10 years",
-    "15 years"
-   ],
    "datasets": [
     {
-     "label": "End-2025",
      "data": [
       8.59,
       9.02,
       9.3,
       9.99
      ],
+     "label": "End-2025",
      "style": "secondary"
     },
     {
-     "label": "16 Oct 2026",
      "data": [
       8.45,
       8.44,
       9.35,
       9.49
      ],
+     "label": "16 Oct 2026",
      "style": "primary"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2 years",
+    "5 years",
+    "10 years",
+    "15 years"
+   ],
    "note": "Hacienda bonds traded in the secondary market; median of bonds near each maturity. Source: Crédito Público; staff calculations.",
+   "order": 39.8,
+   "subtitle": "Percent a year",
+   "title": "Domestic peso yields by maturity",
+   "topic": "Fiscal",
+   "type": "bar",
    "unit": "%",
    "yMin": 0,
    "id": "fd_y_ps"
   },
   {
-   "detail": true,
-   "topic": "Fiscal",
-   "order": 40.5,
-   "title": "Rates on new government bonds",
-   "subtitle": "Percent a year, average for bonds sold in the year",
-   "type": "bar",
-   "labels": [
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
    "datasets": [
     {
-     "label": "Domestic peso bonds",
      "data": [
       10.28,
       9.5,
@@ -14702,10 +14745,10 @@
       9.99,
       11.02
      ],
+     "label": "Domestic peso bonds",
      "style": "c4"
     },
     {
-     "label": "Peso bonds sold abroad",
      "data": [
       9.75,
       null,
@@ -14716,10 +14759,10 @@
       10.5,
       null
      ],
+     "label": "Peso bonds sold abroad",
      "style": "c3"
     },
     {
-     "label": "Dollar global bonds",
      "data": [
       6.49,
       5.49,
@@ -14730,39 +14773,35 @@
       6.62,
       6.29
      ],
+     "label": "Dollar global bonds",
      "style": "c1"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
    "note": "Yield at issue, weighted by amount: auction cut-off for domestic bonds, prospectus price for dollar bonds, and the coupon for peso bonds sold abroad. No bar means none were sold that year; a 2020 reopening of a peso bond sold abroad is left out for lack of its yield. 2026 is through September, the last sales recorded. Source: Crédito Público; staff calculations.",
+   "order": 40.5,
+   "subtitle": "Percent a year, average for bonds sold in the year",
+   "title": "Rates on new government bonds",
+   "topic": "Fiscal",
+   "type": "bar",
    "unit": "%",
    "wide": true,
    "yMin": 0,
    "id": "fd_y_iss"
   },
   {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -50.7,
-   "title": "Auction rates by maturity",
-   "subtitle": "Percent a year, last 12 months with a sale",
-   "type": "heat",
-   "labels": [
-    "Dec-25",
-    "Jan-26",
-    "Feb-26",
-    "Mar-26",
-    "Apr-26",
-    "May-26",
-    "Jun-26",
-    "Jul-26",
-    "Sep-26",
-    "Oct-26",
-    "Nov-26",
-    "Dec-26"
-   ],
    "datasets": [
     {
-     "label": "Letras, up to 30 days",
      "data": [
       null,
       null,
@@ -14777,11 +14816,11 @@
       null,
       null
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Letras, up to 30 days",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Letras, 31-90 days",
      "data": [
       7,
       7.1,
@@ -14796,11 +14835,11 @@
       null,
       null
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Letras, 31-90 days",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Letras, 91-180 days",
      "data": [
       7.1,
       7.1,
@@ -14815,11 +14854,11 @@
       null,
       8.3
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Letras, 91-180 days",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Letras, 181-360 days",
      "data": [
       8.2,
       8.4,
@@ -14834,11 +14873,11 @@
       null,
       10
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Letras, 181-360 days",
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Notes, 1-2 years",
      "data": [
       9,
       9,
@@ -14853,49 +14892,49 @@
       10,
       10
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Notes, 1-2 years",
+     "strong": false,
+     "style": "primary"
     },
     {
+     "data": [
+      9.6,
+      9.6,
+      9.6,
+      9.6,
+      null,
+      null,
+      null,
+      9.6,
+      null,
+      9.9,
+      10,
+      null
+     ],
      "label": "Notes, 2-3 years",
-     "data": [
-      9.6,
-      9.6,
-      9.6,
-      9.6,
-      null,
-      null,
-      null,
-      9.6,
-      null,
-      9.9,
-      10,
-      null
-     ],
-     "style": "primary",
-     "strong": false
+     "strong": false,
+     "style": "primary"
     },
     {
+     "data": [
+      9.9,
+      10,
+      9.9,
+      10,
+      null,
+      null,
+      null,
+      9.9,
+      null,
+      10.2,
+      10.2,
+      null
+     ],
      "label": "Notes, 3-4 years",
-     "data": [
-      9.9,
-      10,
-      9.9,
-      10,
-      null,
-      null,
-      null,
-      9.9,
-      null,
-      10.2,
-      10.2,
-      null
-     ],
-     "style": "primary",
-     "strong": false
+     "strong": false,
+     "style": "primary"
     },
     {
-     "label": "Notes, 4-5 years",
      "data": [
       null,
       null,
@@ -14910,116 +14949,13 @@
       11,
       11.4
      ],
-     "style": "primary",
-     "strong": false
+     "label": "Notes, 4-5 years",
+     "strong": false,
+     "style": "primary"
     }
    ],
-   "note": "Blank means nothing was sold at that maturity. Amounts are sometimes small: under RD$0.1 billion in some months. Letras in Dec-26 are from the auction of 22 December only; notes cover every auction in the month. Source: BCRD, table V.1 and auction history.",
-   "unit": "%",
-   "wide": true,
-   "scale": 15,
-   "id": "mf_letras_tab"
-  },
-  {
-   "topic": "Prices & rates",
    "detail": true,
-   "order": -50.6,
-   "title": "Latest auction, 22 December 2026",
-   "subtitle": "Percent a year, average award rate by time to maturity",
-   "type": "bar",
    "labels": [
-    "107 days",
-    "345 days",
-    "1.3 years",
-    "1.9 years",
-    "5.0 years"
-   ],
-   "datasets": [
-    {
-     "label": "Letras",
-     "data": [
-      8.31,
-      10,
-      null,
-      null,
-      null
-     ],
-     "style": "c4"
-    },
-    {
-     "label": "Notes",
-     "data": [
-      null,
-      null,
-      10,
-      9.99,
-      11.47
-     ],
-     "style": "c2"
-    }
-   ],
-   "note": "Amounts sold, RD$ million: 107 days, 30; 345 days, 5,215; 1.3 years, 25; 1.9 years, 32; 5.0 years, 12,380. Offers at other maturities were not accepted or not made. Source: BCRD auction results.",
-   "unit": "%",
-   "wide": true,
-   "yMin": 0,
-   "stacked": true,
-   "id": "mf_letras_last"
-  },
-  {
-   "topic": "Prices & rates",
-   "detail": true,
-   "order": -50.75,
-   "title": "Notes: rates at sale by maturity",
-   "subtitle": "Percent a year, average rate by time left to maturity",
-   "type": "line",
-   "labels": [
-    "Jan-22",
-    "Feb-22",
-    "Mar-22",
-    "Apr-22",
-    "May-22",
-    "Jun-22",
-    "Jul-22",
-    "Aug-22",
-    "Sep-22",
-    "Oct-22",
-    "Nov-22",
-    "Dec-22",
-    "Jan-23",
-    "Feb-23",
-    "Mar-23",
-    "Apr-23",
-    "May-23",
-    "Jun-23",
-    "Jul-23",
-    "Aug-23",
-    "Sep-23",
-    "Oct-23",
-    "Nov-23",
-    "Dec-23",
-    "Jan-24",
-    "Feb-24",
-    "Mar-24",
-    "Apr-24",
-    "May-24",
-    "Jun-24",
-    "Jul-24",
-    "Aug-24",
-    "Sep-24",
-    "Oct-24",
-    "Nov-24",
-    "Dec-24",
-    "Jan-25",
-    "Feb-25",
-    "Mar-25",
-    "Apr-25",
-    "May-25",
-    "Jun-25",
-    "Jul-25",
-    "Aug-25",
-    "Sep-25",
-    "Oct-25",
-    "Nov-25",
     "Dec-25",
     "Jan-26",
     "Feb-26",
@@ -15028,15 +14964,70 @@
     "May-26",
     "Jun-26",
     "Jul-26",
-    "Aug-26",
     "Sep-26",
     "Oct-26",
     "Nov-26",
     "Dec-26"
    ],
+   "note": "Blank means nothing was sold at that maturity. Amounts are sometimes small: under RD$0.1 billion in some months. Letras in Dec-26 are from the auction of 22 December only; notes cover every auction in the month. Source: BCRD, table V.1 and auction history.",
+   "order": -50.7,
+   "scale": 15,
+   "subtitle": "Percent a year, last 12 months with a sale",
+   "title": "Auction rates by maturity",
+   "topic": "Prices & rates",
+   "type": "heat",
+   "unit": "%",
+   "wide": true,
+   "id": "mf_letras_tab"
+  },
+  {
    "datasets": [
     {
-     "label": "Notes, 1-2 years",
+     "data": [
+      8.31,
+      10,
+      null,
+      null,
+      null
+     ],
+     "label": "Letras",
+     "style": "c4"
+    },
+    {
+     "data": [
+      null,
+      null,
+      10,
+      9.99,
+      11.47
+     ],
+     "label": "Notes",
+     "style": "c2"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "107 days",
+    "345 days",
+    "1.3 years",
+    "1.9 years",
+    "5.0 years"
+   ],
+   "note": "Amounts sold, RD$ million: 107 days, 30; 345 days, 5,215; 1.3 years, 25; 1.9 years, 32; 5.0 years, 12,380. Offers at other maturities were not accepted or not made. Source: BCRD auction results.",
+   "order": -50.6,
+   "stacked": true,
+   "subtitle": "Percent a year, average award rate by time to maturity",
+   "title": "Latest auction, 22 December 2026",
+   "topic": "Prices & rates",
+   "type": "bar",
+   "unit": "%",
+   "wide": true,
+   "yMin": 0,
+   "id": "mf_letras_last"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       null,
       null,
@@ -15099,10 +15090,10 @@
       9.99,
       9.99
      ],
+     "label": "Notes, 1-2 years",
      "style": "c5"
     },
     {
-     "label": "Notes, 2-3 years",
      "data": [
       7.35,
       8.46,
@@ -15165,10 +15156,10 @@
       9.99,
       null
      ],
+     "label": "Notes, 2-3 years",
      "style": "c1"
     },
     {
-     "label": "Notes, 3-4 years",
      "data": [
       null,
       null,
@@ -15231,10 +15222,10 @@
       10.2,
       null
      ],
+     "label": "Notes, 3-4 years",
      "style": "c3"
     },
     {
-     "label": "Notes, 4-5 years",
      "data": [
       9.89,
       10.86,
@@ -15297,10 +15288,10 @@
       10.99,
       11.44
      ],
+     "label": "Notes, 4-5 years",
      "style": "c2"
     },
     {
-     "label": "Policy rate",
      "data": [
       4.5,
       5,
@@ -15363,84 +15354,101 @@
       5.5,
       5.5
      ],
-     "style": "ink",
-     "noPoints": true
+     "label": "Policy rate",
+     "noPoints": true,
+     "style": "ink"
     }
    ],
+   "detail": true,
+   "labels": [
+    "Jan-22",
+    "Feb-22",
+    "Mar-22",
+    "Apr-22",
+    "May-22",
+    "Jun-22",
+    "Jul-22",
+    "Aug-22",
+    "Sep-22",
+    "Oct-22",
+    "Nov-22",
+    "Dec-22",
+    "Jan-23",
+    "Feb-23",
+    "Mar-23",
+    "Apr-23",
+    "May-23",
+    "Jun-23",
+    "Jul-23",
+    "Aug-23",
+    "Sep-23",
+    "Oct-23",
+    "Nov-23",
+    "Dec-23",
+    "Jan-24",
+    "Feb-24",
+    "Mar-24",
+    "Apr-24",
+    "May-24",
+    "Jun-24",
+    "Jul-24",
+    "Aug-24",
+    "Sep-24",
+    "Oct-24",
+    "Nov-24",
+    "Dec-24",
+    "Jan-25",
+    "Feb-25",
+    "Mar-25",
+    "Apr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Aug-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26",
+    "Oct-26",
+    "Nov-26",
+    "Dec-26"
+   ],
    "note": "Dots mark months with a sale; lines join them across months without one. Notes are grouped by time left when sold: a new 5-year note counts as 4-5 years, a new 3-year note as 2-3. Includes four 5-year notes sold outside the regular auctions: RD$76.5 billion at 13.5% (May 2022), RD$55.0 billion at 17.5% (February 2023), RD$74.2 billion at 12.25% (September 2023) and RD$35.4 billion at 12.25% (February 2024). Source: BCRD, auction history and detail of note issues; averages are staff calculations.",
+   "order": -50.75,
+   "subtitle": "Percent a year, average rate by time left to maturity",
+   "title": "Notes: rates at sale by maturity",
+   "topic": "Prices & rates",
+   "type": "line",
    "unit": "%",
    "wide": true,
    "yMin": 0,
    "id": "mf_notas"
   },
   {
-   "topic": "External",
-   "detail": true,
-   "order": 20.1,
-   "type": "note",
-   "title": "Basic balance and the financial account",
-   "subtitle": "",
-   "labels": [],
    "datasets": [],
-   "wide": true,
+   "detail": true,
+   "labels": [],
+   "order": 20.1,
+   "subtitle": "",
    "text": "The basic balance, the current account plus net foreign direct investment, was a surplus of US$4.5 billion in the four quarters to September 2026, against US$2.4 billion a year earlier. The current account deficit was US$0.7 billion and net direct investment US$5.2 billion. Portfolio investment brought in another US$3.4 billion, while residents and banks moved a net US$2.9 billion into deposits abroad. Reserves rose by US$1.3 billion.",
+   "title": "Basic balance and the financial account",
+   "topic": "External",
+   "type": "note",
+   "wide": true,
    "id": "ex_h_basic"
   },
   {
-   "topic": "External",
-   "detail": true,
-   "order": 20.2,
-   "title": "Basic balance",
-   "subtitle": "US$ billion, sum of the last four quarters",
-   "type": "bar",
-   "labels": [
-    "2016Q1",
-    "2016Q2",
-    "2016Q3",
-    "2016Q4",
-    "2017Q1",
-    "2017Q2",
-    "2017Q3",
-    "2017Q4",
-    "2018Q1",
-    "2018Q2",
-    "2018Q3",
-    "2018Q4",
-    "2019Q1",
-    "2019Q2",
-    "2019Q3",
-    "2019Q4",
-    "2020Q1",
-    "2020Q2",
-    "2020Q3",
-    "2020Q4",
-    "2021Q1",
-    "2021Q2",
-    "2021Q3",
-    "2021Q4",
-    "2022Q1",
-    "2022Q2",
-    "2022Q3",
-    "2022Q4",
-    "2023Q1",
-    "2023Q2",
-    "2023Q3",
-    "2023Q4",
-    "2024Q1",
-    "2024Q2",
-    "2024Q3",
-    "2024Q4",
-    "2025Q1",
-    "2025Q2",
-    "2025Q3",
-    "2025Q4",
-    "2026Q1",
-    "2026Q2",
-    "2026Q3"
-   ],
    "datasets": [
     {
-     "label": "Current account",
      "data": [
       -1.06,
       -1.12,
@@ -15486,10 +15494,10 @@
       -0.52,
       -0.74
      ],
+     "label": "Current account",
      "style": "c2"
     },
     {
-     "label": "Net direct investment",
      "data": [
       1.92,
       2.09,
@@ -15535,10 +15543,10 @@
       5.26,
       5.19
      ],
+     "label": "Net direct investment",
      "style": "c1"
     },
     {
-     "label": "Basic balance",
      "data": [
       0.86,
       0.97,
@@ -15584,455 +15592,26 @@
       4.75,
       4.46
      ],
-     "style": "ink",
-     "type": "line",
+     "label": "Basic balance",
+     "noPoints": true,
      "order": -1,
-     "noPoints": true
-    }
-   ],
-   "note": "Basic balance is the current account plus net foreign direct investment (staff calculation). Above zero, direct investment more than covers the current account deficit. The third quarter of 2026 is the January to September report less the first half (staff calculation). Source: BCRD, balance of payments (MBP6).",
-   "unit": " bn",
-   "stacked": true,
-   "wide": true,
-   "id": "ex_basic"
-  },
-  {
-   "topic": "External",
-   "detail": true,
-   "order": 20.3,
-   "title": "Financial account by type of flow",
-   "subtitle": "US$ million a quarter; money coming in is positive",
-   "type": "bar",
-   "labels": [
-    "2022Q1",
-    "2022Q2",
-    "2022Q3",
-    "2022Q4",
-    "2023Q1",
-    "2023Q2",
-    "2023Q3",
-    "2023Q4",
-    "2024Q1",
-    "2024Q2",
-    "2024Q3",
-    "2024Q4",
-    "2025Q1",
-    "2025Q2",
-    "2025Q3",
-    "2025Q4",
-    "2026Q1",
-    "2026Q2",
-    "2026Q3"
-   ],
-   "datasets": [
-    {
-     "label": "Direct investment",
-     "data": [
-      1028,
-      1005,
-      1174,
-      892,
-      1250,
-      1102,
-      1190,
-      849,
-      1272,
-      1236,
-      1314,
-      701,
-      1445,
-      1599,
-      1320,
-      670,
-      1672,
-      1603,
-      1250
-     ],
-     "style": "c1"
-    },
-    {
-     "label": "Portfolio investment",
-     "data": [
-      2782,
-      11,
-      312,
-      152,
-      1355,
-      152,
-      446,
-      459,
-      -68,
-      142,
-      2189,
-      169,
-      3210,
-      -377,
-      -763,
-      1105,
-      2586,
-      -524,
-      276
-     ],
-     "style": "c4"
-    },
-    {
-     "label": "Deposits",
-     "data": [
-      -731,
-      34,
-      95,
-      -348,
-      -608,
-      -267,
-      -677,
-      -453,
-      -1516,
-      -475,
-      -21,
-      -1421,
-      -1554,
-      -639,
-      -2009,
-      230,
-      -2899,
-      -79,
-      -181
-     ],
-     "style": "c2"
-    },
-    {
-     "label": "Loans, trade credit and other",
-     "data": [
-      277,
-      -28,
-      350,
-      629,
-      1141,
-      -175,
-      38,
-      669,
-      225,
-      -361,
-      -523,
-      752,
-      676,
-      -471,
-      -480,
-      -300,
-      -181,
-      -593,
-      -667
-     ],
-     "style": "c3"
-    },
-    {
-     "label": "Total",
-     "data": [
-      3356,
-      1023,
-      1932,
-      1325,
-      3139,
-      813,
-      997,
-      1524,
-      -87,
-      543,
-      2959,
-      201,
-      3776,
-      111,
-      -1932,
-      1704,
-      1177,
-      406,
-      679
-     ],
      "style": "ink",
-     "type": "line",
-     "order": -1
+     "type": "line"
     }
    ],
-   "note": "Net flows. The BCRD publishes these with the opposite sign. Deposits are negative when residents add to accounts abroad. Reserves and IMF credit are not included. The third quarter of 2026 is the January to September report less the first half (staff calculation). Source: BCRD, balance of payments (MBP6).",
-   "unit": " mn",
-   "stacked": true,
-   "wide": true,
-   "id": "ex_fin"
-  },
-  {
-   "topic": "External",
    "detail": true,
-   "order": 20.4,
-   "title": "How the external accounts add up",
-   "subtitle": "US$ billion; money coming in is positive",
-   "type": "heat",
    "labels": [
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "Jan-Sep 2025",
-    "Jan-Sep 2026"
-   ],
-   "datasets": [
-    {
-     "label": "Current account",
-     "data": [
-      -1.2,
-      -1.3,
-      -2.7,
-      -6.5,
-      -4.4,
-      -3.7,
-      -1.7,
-      -1.6,
-      -0.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Net direct investment",
-     "data": [
-      3,
-      2.6,
-      3.2,
-      4.1,
-      4.4,
-      4.5,
-      5,
-      4.4,
-      4.5
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Basic balance",
-     "data": [
-      1.8,
-      1.2,
-      0.5,
-      -2.5,
-      0,
-      0.8,
-      3.3,
-      2.8,
-      4
-     ],
-     "style": "primary",
-     "strong": true
-    },
-    {
-     "label": "Portfolio investment",
-     "data": [
-      2.2,
-      5.6,
-      2.1,
-      3.3,
-      2.4,
-      2.4,
-      3.2,
-      2.1,
-      2.3
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Deposits",
-     "data": [
-      -1.6,
-      -4.1,
-      -0.2,
-      -0.9,
-      -2,
-      -3.4,
-      -4,
-      -4.2,
-      -3.2
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Loans, trade credit and other",
-     "data": [
-      -0.5,
-      -0.5,
-      0.4,
-      1.2,
-      1.7,
-      0.1,
-      -0.6,
-      -0.3,
-      -1.4
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Errors and omissions",
-     "data": [
-      -0.8,
-      -0.9,
-      -0.4,
-      0.4,
-      -0.8,
-      -1.7,
-      -0.5,
-      -0.4,
-      -1.8
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "IMF credit and other financing",
-     "data": [
-      0,
-      0.7,
-      0,
-      0,
-      -0.2,
-      -0.3,
-      -0.2,
-      -0.2,
-      0
-     ],
-     "style": "primary",
-     "strong": false
-    },
-    {
-     "label": "Change in reserves",
-     "data": [
-      1.1,
-      2,
-      2.3,
-      1.4,
-      1.1,
-      -2.1,
-      1.3,
-      -0.1,
-      0
-     ],
-     "style": "primary",
-     "strong": true
-    }
-   ],
-   "note": "The basic balance plus the five lines below it equals the change in reserves; totals may differ by rounding. Errors and omissions are flows the BCRD could not identify. Source: BCRD, balance of payments (MBP6) and January to September 2026 report.",
-   "unit": " bn",
-   "wide": true,
-   "scale": 1000000000,
-   "id": "ex_bop_tab"
-  },
-  {
-   "topic": "External",
-   "detail": true,
-   "order": 20.5,
-   "title": "Basic balance, percent of GDP",
-   "subtitle": "Percent of GDP",
-   "type": "bar",
-   "labels": [
-    "2012",
-    "2013",
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "Year to Jun-26"
-   ],
-   "datasets": [
-    {
-     "label": "Current account",
-     "data": [
-      -6.4,
-      -4.1,
-      -3.23,
-      -1.8,
-      -1.08,
-      -0.17,
-      -1.56,
-      -1.33,
-      -1.7,
-      -2.81,
-      -5.77,
-      -3.68,
-      -2.98,
-      -1.37,
-      -0.38
-     ],
-     "style": "c2"
-    },
-    {
-     "label": "Net direct investment",
-     "data": [
-      5.18,
-      3.18,
-      3.29,
-      3.1,
-      3.18,
-      4.51,
-      2.99,
-      3.39,
-      3.25,
-      3.35,
-      3.61,
-      3.65,
-      3.64,
-      3.95,
-      3.93
-     ],
-     "style": "c1"
-    },
-    {
-     "label": "Basic balance",
-     "data": [
-      -1.22,
-      -0.92,
-      0.06,
-      1.3,
-      2.11,
-      4.35,
-      1.43,
-      2.06,
-      1.55,
-      0.54,
-      -2.16,
-      -0.02,
-      0.66,
-      2.58,
-      3.54
-     ],
-     "style": "ink",
-     "type": "line",
-     "order": -1
-    }
-   ],
-   "note": "The last bar is the four quarters to 2026Q2, the latest with GDP. Source: BCRD, balance of payments (MBP6), and GDP in dollars; staff calculations.",
-   "unit": "%",
-   "stacked": true,
-   "id": "ex_basic_gdp"
-  },
-  {
-   "topic": "External",
-   "detail": true,
-   "order": 20.6,
-   "title": "Main flows, percent of GDP",
-   "subtitle": "Net, last four quarters; money coming in is positive",
-   "type": "line",
-   "labels": [
+    "2016Q1",
+    "2016Q2",
+    "2016Q3",
+    "2016Q4",
+    "2017Q1",
+    "2017Q2",
+    "2017Q3",
+    "2017Q4",
+    "2018Q1",
+    "2018Q2",
+    "2018Q3",
     "2018Q4",
     "2019Q1",
     "2019Q2",
@@ -16063,11 +15642,452 @@
     "2025Q3",
     "2025Q4",
     "2026Q1",
-    "2026Q2"
+    "2026Q2",
+    "2026Q3"
    ],
+   "note": "Basic balance is the current account plus net foreign direct investment (staff calculation). Above zero, direct investment more than covers the current account deficit. The third quarter of 2026 is the January to September report less the first half (staff calculation). Source: BCRD, balance of payments (MBP6).",
+   "order": 20.2,
+   "stacked": true,
+   "subtitle": "US$ billion, sum of the last four quarters",
+   "title": "Basic balance",
+   "topic": "External",
+   "type": "bar",
+   "unit": " bn",
+   "wide": true,
+   "id": "ex_basic"
+  },
+  {
    "datasets": [
     {
+     "data": [
+      1028,
+      1005,
+      1174,
+      892,
+      1250,
+      1102,
+      1190,
+      849,
+      1272,
+      1236,
+      1314,
+      701,
+      1445,
+      1599,
+      1320,
+      670,
+      1672,
+      1603,
+      1250
+     ],
      "label": "Direct investment",
+     "style": "c1"
+    },
+    {
+     "data": [
+      2782,
+      11,
+      312,
+      152,
+      1355,
+      152,
+      446,
+      459,
+      -68,
+      142,
+      2189,
+      169,
+      3210,
+      -377,
+      -763,
+      1105,
+      2586,
+      -524,
+      276
+     ],
+     "label": "Portfolio investment",
+     "style": "c4"
+    },
+    {
+     "data": [
+      -731,
+      34,
+      95,
+      -348,
+      -608,
+      -267,
+      -677,
+      -453,
+      -1516,
+      -475,
+      -21,
+      -1421,
+      -1554,
+      -639,
+      -2009,
+      230,
+      -2899,
+      -79,
+      -181
+     ],
+     "label": "Deposits",
+     "style": "c2"
+    },
+    {
+     "data": [
+      277,
+      -28,
+      350,
+      629,
+      1141,
+      -175,
+      38,
+      669,
+      225,
+      -361,
+      -523,
+      752,
+      676,
+      -471,
+      -480,
+      -300,
+      -181,
+      -593,
+      -667
+     ],
+     "label": "Loans, trade credit and other",
+     "style": "c3"
+    },
+    {
+     "data": [
+      3356,
+      1023,
+      1932,
+      1325,
+      3139,
+      813,
+      997,
+      1524,
+      -87,
+      543,
+      2959,
+      201,
+      3776,
+      111,
+      -1932,
+      1704,
+      1177,
+      406,
+      679
+     ],
+     "label": "Total",
+     "order": -1,
+     "style": "ink",
+     "type": "line"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2022Q1",
+    "2022Q2",
+    "2022Q3",
+    "2022Q4",
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+   ],
+   "note": "Net flows. The BCRD publishes these with the opposite sign. Deposits are negative when residents add to accounts abroad. Reserves and IMF credit are not included. The third quarter of 2026 is the January to September report less the first half (staff calculation). Source: BCRD, balance of payments (MBP6).",
+   "order": 20.3,
+   "stacked": true,
+   "subtitle": "US$ million a quarter; money coming in is positive",
+   "title": "Financial account by type of flow",
+   "topic": "External",
+   "type": "bar",
+   "unit": " mn",
+   "wide": true,
+   "id": "ex_fin"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      -1.2,
+      -1.3,
+      -2.7,
+      -6.5,
+      -4.4,
+      -3.7,
+      -1.7,
+      -1.6,
+      -0.5
+     ],
+     "label": "Current account",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      3,
+      2.6,
+      3.2,
+      4.1,
+      4.4,
+      4.5,
+      5,
+      4.4,
+      4.5
+     ],
+     "label": "Net direct investment",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      1.8,
+      1.2,
+      0.5,
+      -2.5,
+      0,
+      0.8,
+      3.3,
+      2.8,
+      4
+     ],
+     "label": "Basic balance",
+     "strong": true,
+     "style": "primary"
+    },
+    {
+     "data": [
+      2.2,
+      5.6,
+      2.1,
+      3.3,
+      2.4,
+      2.4,
+      3.2,
+      2.1,
+      2.3
+     ],
+     "label": "Portfolio investment",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      -1.6,
+      -4.1,
+      -0.2,
+      -0.9,
+      -2,
+      -3.4,
+      -4,
+      -4.2,
+      -3.2
+     ],
+     "label": "Deposits",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      -0.5,
+      -0.5,
+      0.4,
+      1.2,
+      1.7,
+      0.1,
+      -0.6,
+      -0.3,
+      -1.4
+     ],
+     "label": "Loans, trade credit and other",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      -0.8,
+      -0.9,
+      -0.4,
+      0.4,
+      -0.8,
+      -1.7,
+      -0.5,
+      -0.4,
+      -1.8
+     ],
+     "label": "Errors and omissions",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      0,
+      0.7,
+      0,
+      0,
+      -0.2,
+      -0.3,
+      -0.2,
+      -0.2,
+      0
+     ],
+     "label": "IMF credit and other financing",
+     "strong": false,
+     "style": "primary"
+    },
+    {
+     "data": [
+      1.1,
+      2,
+      2.3,
+      1.4,
+      1.1,
+      -2.1,
+      1.3,
+      -0.1,
+      0
+     ],
+     "label": "Change in reserves",
+     "strong": true,
+     "style": "primary"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "Jan-Sep 2025",
+    "Jan-Sep 2026"
+   ],
+   "note": "The basic balance plus the five lines below it equals the change in reserves; totals may differ by rounding. Errors and omissions are flows the BCRD could not identify. Source: BCRD, balance of payments (MBP6) and January to September 2026 report.",
+   "order": 20.4,
+   "scale": 1000000000,
+   "subtitle": "US$ billion; money coming in is positive",
+   "title": "How the external accounts add up",
+   "topic": "External",
+   "type": "heat",
+   "unit": " bn",
+   "wide": true,
+   "id": "ex_bop_tab"
+  },
+  {
+   "datasets": [
+    {
+     "data": [
+      -6.4,
+      -4.1,
+      -3.23,
+      -1.8,
+      -1.08,
+      -0.17,
+      -1.56,
+      -1.33,
+      -1.7,
+      -2.81,
+      -5.77,
+      -3.68,
+      -2.98,
+      -1.37,
+      -0.38
+     ],
+     "label": "Current account",
+     "style": "c2"
+    },
+    {
+     "data": [
+      5.18,
+      3.18,
+      3.29,
+      3.1,
+      3.18,
+      4.51,
+      2.99,
+      3.39,
+      3.25,
+      3.35,
+      3.61,
+      3.65,
+      3.64,
+      3.95,
+      3.93
+     ],
+     "label": "Net direct investment",
+     "style": "c1"
+    },
+    {
+     "data": [
+      -1.22,
+      -0.92,
+      0.06,
+      1.3,
+      2.11,
+      4.35,
+      1.43,
+      2.06,
+      1.55,
+      0.54,
+      -2.16,
+      -0.02,
+      0.66,
+      2.58,
+      3.54
+     ],
+     "label": "Basic balance",
+     "order": -1,
+     "style": "ink",
+     "type": "line"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "Year to Jun-26"
+   ],
+   "note": "The last bar is the four quarters to 2026Q2, the latest with GDP. Source: BCRD, balance of payments (MBP6), and GDP in dollars; staff calculations.",
+   "order": 20.5,
+   "stacked": true,
+   "subtitle": "Percent of GDP",
+   "title": "Basic balance, percent of GDP",
+   "topic": "External",
+   "type": "bar",
+   "unit": "%",
+   "id": "ex_basic_gdp"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       2.98,
       3.34,
@@ -16101,11 +16121,11 @@
       4.03,
       3.93
      ],
-     "style": "c1",
-     "noPoints": true
+     "label": "Direct investment",
+     "noPoints": true,
+     "style": "c1"
     },
     {
-     "label": "Portfolio investment",
      "data": [
       3.17,
       1.15,
@@ -16139,11 +16159,11 @@
       1.95,
       1.79
      ],
-     "style": "c4",
-     "noPoints": true
+     "label": "Portfolio investment",
+     "noPoints": true,
+     "style": "c4"
     },
     {
-     "label": "Deposits",
      "data": [
       -1.52,
       -0.74,
@@ -16177,92 +16197,30 @@
       -4.07,
       -3.55
      ],
-     "style": "c2",
-     "noPoints": true
-    }
-   ],
-   "note": "Through 2026Q2. Source: BCRD, balance of payments (MBP6); GDP converted at the average exchange rate; staff calculations.",
-   "unit": "%",
-   "id": "ex_fin_gdp"
-  },
-  {
-   "topic": "External",
-   "detail": true,
-   "order": 20.7,
-   "title": "What direct investment is made of",
-   "subtitle": "US$ billion",
-   "type": "bar",
-   "labels": [
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "Year to Jun-26"
-   ],
-   "datasets": [
-    {
-     "label": "Equity and reinvested earnings",
-     "data": [
-      2.68,
-      2.8,
-      2.89,
-      3.28,
-      3.79,
-      4.54,
-      4.39,
-      4.97,
-      5.01
-     ],
-     "style": "c1"
-    },
-    {
-     "label": "Loans from parent companies",
-     "data": [
-      0.07,
-      0.03,
-      -0.43,
-      0.07,
-      0.26,
-      0.21,
-      0.09,
-      -0.06,
-      0.11
-     ],
-     "style": "c3"
-    },
-    {
-     "label": "Lent back to parents",
-     "data": [
-      -0.21,
-      0.19,
-      0.1,
-      -0.15,
-      0.05,
-      -0.36,
-      0.05,
-      0.11,
-      0.14
-     ],
+     "label": "Deposits",
+     "noPoints": true,
      "style": "c2"
     }
    ],
-   "note": "Adds up to net direct investment. Lent back is money that local affiliates lend to their foreign owners; above zero means they were repaid. The BCRD does not split new equity from reinvested earnings here. Source: BCRD, international investment position, transactions.",
-   "unit": " bn",
-   "stacked": true,
-   "id": "ex_fdi_type"
-  },
-  {
-   "topic": "External",
    "detail": true,
-   "order": 20.8,
-   "title": "Portfolio investment by issuer",
-   "subtitle": "US$ million a quarter; money coming in is positive",
-   "type": "bar",
    "labels": [
+    "2018Q4",
+    "2019Q1",
+    "2019Q2",
+    "2019Q3",
+    "2019Q4",
+    "2020Q1",
+    "2020Q2",
+    "2020Q3",
+    "2020Q4",
+    "2021Q1",
+    "2021Q2",
+    "2021Q3",
+    "2021Q4",
+    "2022Q1",
+    "2022Q2",
+    "2022Q3",
+    "2022Q4",
     "2023Q1",
     "2023Q2",
     "2023Q3",
@@ -16278,9 +16236,88 @@
     "2026Q1",
     "2026Q2"
    ],
+   "note": "Through 2026Q2. Source: BCRD, balance of payments (MBP6); GDP converted at the average exchange rate; staff calculations.",
+   "order": 20.6,
+   "subtitle": "Net, last four quarters; money coming in is positive",
+   "title": "Main flows, percent of GDP",
+   "topic": "External",
+   "type": "line",
+   "unit": "%",
+   "id": "ex_fin_gdp"
+  },
+  {
    "datasets": [
     {
-     "label": "Government bonds",
+     "data": [
+      2.68,
+      2.8,
+      2.89,
+      3.28,
+      3.79,
+      4.54,
+      4.39,
+      4.97,
+      5.01
+     ],
+     "label": "Equity and reinvested earnings",
+     "style": "c1"
+    },
+    {
+     "data": [
+      0.07,
+      0.03,
+      -0.43,
+      0.07,
+      0.26,
+      0.21,
+      0.09,
+      -0.06,
+      0.11
+     ],
+     "label": "Loans from parent companies",
+     "style": "c3"
+    },
+    {
+     "data": [
+      -0.21,
+      0.19,
+      0.1,
+      -0.15,
+      0.05,
+      -0.36,
+      0.05,
+      0.11,
+      0.14
+     ],
+     "label": "Lent back to parents",
+     "style": "c2"
+    }
+   ],
+   "detail": true,
+   "labels": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "Year to Jun-26"
+   ],
+   "note": "Adds up to net direct investment. Lent back is money that local affiliates lend to their foreign owners; above zero means they were repaid. The BCRD does not split new equity from reinvested earnings here. Source: BCRD, international investment position, transactions.",
+   "order": 20.7,
+   "stacked": true,
+   "subtitle": "US$ billion",
+   "title": "What direct investment is made of",
+   "topic": "External",
+   "type": "bar",
+   "unit": " bn",
+   "id": "ex_fdi_type"
+  },
+  {
+   "datasets": [
+    {
      "data": [
       1122,
       292,
@@ -16297,10 +16334,10 @@
       2500,
       -138
      ],
+     "label": "Government bonds",
      "style": "c4"
     },
     {
-     "label": "Central bank, banks and companies",
      "data": [
       286,
       -65,
@@ -16317,10 +16354,10 @@
       50,
       -46
      ],
+     "label": "Central bank, banks and companies",
      "style": "c1"
     },
     {
-     "label": "Residents buying abroad",
      "data": [
       -52,
       -74,
@@ -16337,21 +16374,11 @@
       35,
       -340
      ],
+     "label": "Residents buying abroad",
      "style": "c2"
     }
    ],
-   "note": "Foreigners' net purchases of Dominican securities, and residents' net purchases of foreign ones. Peaks are quarters when the government sells global bonds. Through 2026Q2. Source: BCRD, international investment position, transactions.",
-   "unit": " mn",
-   "stacked": true,
-   "id": "ex_port"
-  },
-  {
-   "topic": "External",
    "detail": true,
-   "order": 20.9,
-   "title": "Deposits held abroad",
-   "subtitle": "US$ million a quarter; money going out is negative",
-   "type": "bar",
    "labels": [
     "2023Q1",
     "2023Q2",
@@ -16368,9 +16395,19 @@
     "2026Q1",
     "2026Q2"
    ],
+   "note": "Foreigners' net purchases of Dominican securities, and residents' net purchases of foreign ones. Peaks are quarters when the government sells global bonds. Through 2026Q2. Source: BCRD, international investment position, transactions.",
+   "order": 20.8,
+   "stacked": true,
+   "subtitle": "US$ million a quarter; money coming in is positive",
+   "title": "Portfolio investment by issuer",
+   "topic": "External",
+   "type": "bar",
+   "unit": " mn",
+   "id": "ex_port"
+  },
+  {
    "datasets": [
     {
-     "label": "Banks",
      "data": [
       -186,
       99,
@@ -16387,10 +16424,10 @@
       -937,
       244
      ],
+     "label": "Banks",
      "style": "c1"
     },
     {
-     "label": "Companies and households",
      "data": [
       -436,
       -436,
@@ -16407,10 +16444,10 @@
       -1950,
       -450
      ],
+     "label": "Companies and households",
      "style": "c2"
     },
     {
-     "label": "Foreigners' deposits here",
      "data": [
       14,
       70,
@@ -16427,21 +16464,11 @@
       -12,
       127
      ],
+     "label": "Foreigners' deposits here",
      "style": "c3"
     }
    ],
-   "note": "Negative means residents added to deposits abroad. The company and household figures look like rounded BCRD estimates. Through 2026Q2. Source: BCRD, international investment position, transactions.",
-   "unit": " mn",
-   "stacked": true,
-   "id": "ex_dep"
-  },
-  {
-   "topic": "External",
    "detail": true,
-   "order": 20.95,
-   "title": "Foreign loans by borrower",
-   "subtitle": "US$ million a quarter, new loans less repayments",
-   "type": "bar",
    "labels": [
     "2023Q1",
     "2023Q2",
@@ -16458,9 +16485,19 @@
     "2026Q1",
     "2026Q2"
    ],
+   "note": "Negative means residents added to deposits abroad. The company and household figures look like rounded BCRD estimates. Through 2026Q2. Source: BCRD, international investment position, transactions.",
+   "order": 20.9,
+   "stacked": true,
+   "subtitle": "US$ million a quarter; money going out is negative",
+   "title": "Deposits held abroad",
+   "topic": "External",
+   "type": "bar",
+   "unit": " mn",
+   "id": "ex_dep"
+  },
+  {
    "datasets": [
     {
-     "label": "Government",
      "data": [
       946,
       -76,
@@ -16477,10 +16514,10 @@
       6,
       -17
      ],
+     "label": "Government",
      "style": "c4"
     },
     {
-     "label": "Banks",
      "data": [
       177,
       -17,
@@ -16497,10 +16534,10 @@
       -74,
       -413
      ],
+     "label": "Banks",
      "style": "c1"
     },
     {
-     "label": "Companies and other",
      "data": [
       29,
       9,
@@ -16517,12 +16554,35 @@
       93,
       -6
      ],
+     "label": "Companies and other",
      "style": "c3"
     }
    ],
+   "detail": true,
+   "labels": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2"
+   ],
    "note": "Includes government borrowing from the IMF. Through 2026Q2. Source: BCRD, international investment position, transactions.",
-   "unit": " mn",
+   "order": 20.95,
    "stacked": true,
+   "subtitle": "US$ million a quarter, new loans less repayments",
+   "title": "Foreign loans by borrower",
+   "topic": "External",
+   "type": "bar",
+   "unit": " mn",
    "id": "ex_loans"
   }
  ],
@@ -16530,8 +16590,8 @@
   "footnote": "Green marks items released in the seven days to the last update. Updated daily at 10:00 ET from official sources (BCRD, MHE, DIGEPRES, DGII, DGCP, MICM, MITUR, Presidencia, Congress) and the main press (Diario Libre, Listín Diario, elDinero, Acento, elCaribe, Hoy, Noticias SIN, EFE). Budget execution uses the newest DIGEPRES weekly (18 Dec). Ratios are staff calculations against the vigente appropriation.",
   "kpis": [
    {
-    "detail": "Ley núm. 99-26, text now read directly (promulgated 25 Nov): deficit RD$365,968.3 mn, spending RD$1,717,911.7 mn, revenue RD$1,351,943.5 mn, financing RD$477,435.2 mn; art. 12 suspends the Ley 35-24 spending rule to 31 Dec 2026 and requires a correction plan in the medium-term fiscal framework. DIGEPRES vigente to 18 Dec: spending RD$1,725.2 bn, revenue RD$1,354.9 bn, deficit RD$370.3 bn (4.2% of GDP on the file's GDP, staff calc). Already booked: RD$332.9 bn (89.9%, staff calc). The RD$371.2 bn that elDinero reported (13 Dec) matched the net financing vigente in the 11 Dec file (RD$371,243.7 mn; now 372,047.5). Debt cap: Congress on 4 Dec raised the Ley 100-25 limit to RD$477,435 mn from RD$401,767 mn; promulgation not seen. Initial deficit was RD$280,575 mn (3.2%). Added spending: (Treasury RD$44.0 bn fuel subsidy, MOPC 5.0, Education 3.6, MICM 1.0, Interior 0.5 bn). Minister Díaz (25 Nov) said the outturn will be about 3 to 3.5% of GDP, but the cumulative deficit is already 3.8% at 18 Dec. Fiscal rule: MHE adviser Felipe Larraín (10 Dec) proposed replacing the spending limit with a structural balance rule plus an autonomous fiscal council",
-    "isNew": false,
+    "detail": "Ley núm. 99-26, text now read directly (promulgated 25 Nov): deficit RD$365,968.3 mn, spending RD$1,717,911.7 mn, revenue RD$1,351,943.5 mn, financing RD$477,435.2 mn; art. 12 suspends the Ley 35-24 spending rule to 31 Dec 2026 and requires a correction plan in the medium-term fiscal framework. DIGEPRES vigente to 18 Dec: spending RD$1,725.2 bn, revenue RD$1,354.9 bn, deficit RD$370.3 bn (4.2% of GDP on the file's GDP, staff calc). Already booked: RD$332.9 bn (89.9%, staff calc). The RD$371.2 bn that elDinero reported (13 Dec) matched the net financing vigente in the 11 Dec file (RD$371,243.7 mn; now 372,047.5). Debt cap: Congress on 4 Dec raised the Ley 100-25 limit to RD$477,435 mn from RD$401,767 mn; promulgation not seen. Initial deficit was RD$280,575 mn (3.2%). Added spending: (Treasury RD$44.0 bn fuel subsidy, MOPC 5.0, Education 3.6, MICM 1.0, Interior 0.5 bn). Minister Díaz (25 Nov) said the outturn will be about 3 to 3.5% of GDP, but the cumulative deficit is already 3.8% at 18 Dec. Fiscal rule: MHE adviser Felipe Larraín (10 Dec) proposed replacing the spending limit with a structural balance rule plus an autonomous fiscal council. Economic split of Ley 99-26, first official version (DIGEPRES Informe Explicativo, 23 Dec, preliminary): current RD$1,478,484.1 mn, capital 239,427.6, interest 307,357.1; the capital vigente at 18 Dec is about RD$11.1 bn lower (staff calc)",
+    "isNew": true,
     "label": "2026 deficit, second budget modification",
     "unit": "% GDP",
     "value": "4.2"
@@ -16551,7 +16611,7 @@
     "value": "315"
    },
    {
-    "detail": "MICM, 18 Dec: more than RD$47,800 mn so far in 2026, including RD$231.7 mn for 19 to 25 Dec (down from RD$366.2 mn and RD$514.6 mn in the two weeks before). Staff check: MICM's rounded running totals remain about RD$0.5 bn above the sum of weekly figures (not reconciled). DIGEPRES booked RD$50.0 bn on line 2.1.5 to 18 Dec, 83.5% of a RD$59.9 bn vigente (staff calc); 2.1.5 covers all subsidies to enterprises, so it can exceed the MICM fuel total. Freeze to 7 Jan 2027 while the weekly need stays at or below RD$1,500 mn. Minister Díaz (30 Nov) and AIRD (25 Nov): about RD$50,000 mn by year-end. Larraín (MHE, 10 Dec): oil at US$100 instead of US$60 adds 1.49 pp of GDP to subsidy spending. Díaz with Conep and AIRD (MHE, 17 Dec): MHE is talking to the IDB about hedging mechanisms for 2027. elDinero (22 Dec): RD$4,023.9 mn over the seven weeks to 25 Dec, RD$6,476.1 mn under the weekly ceiling",
+    "detail": "MICM, 24 Dec: RD$291.0 mn for 26 Dec to 1 Jan, up from RD$231.7 mn; it cites only 'more than RD$47 bn' for the year. The figure shown is from the 18 Dec notice (to 25 Dec); adding the new week gives about RD$48.1 bn (staff calc). MICM, 18 Dec: more than RD$47,800 mn so far in 2026, including RD$231.7 mn for 19 to 25 Dec (down from RD$366.2 mn and RD$514.6 mn in the two weeks before). Staff check: MICM's rounded running totals remain about RD$0.5 bn above the sum of weekly figures (not reconciled). DIGEPRES booked RD$50.0 bn on line 2.1.5 to 18 Dec, 83.5% of a RD$59.9 bn vigente (staff calc); 2.1.5 covers all subsidies to enterprises, so it can exceed the MICM fuel total. Freeze to 7 Jan 2027 while the weekly need stays at or below RD$1,500 mn. Minister Díaz (30 Nov) and AIRD (25 Nov): about RD$50,000 mn by year-end. Larraín (MHE, 10 Dec): oil at US$100 instead of US$60 adds 1.49 pp of GDP to subsidy spending. Díaz with Conep and AIRD (MHE, 17 Dec): MHE is talking to the IDB about hedging mechanisms for 2027. elDinero (22 Dec): RD$4,023.9 mn over the seven weeks to 25 Dec, RD$6,476.1 mn under the weekly ceiling",
     "isNew": true,
     "label": "Fuel subsidy 2026",
     "unit": " RD$ bn",
@@ -16586,14 +16646,14 @@
     "value": "97.2"
    },
    {
-    "detail": "NOW LAW: Ley núm. 103-26, promulgated 10 Dec, Gaceta Oficial 11273 of 17 Dec, posted by DIGEPRES 21 Dec; aggregates unchanged from the bill passed by Congress. The companion debt-issuance law (RD$464,126 mn) cleared Congress on 16 Dec; its promulgation has not been seen. Primary surplus 0.3%; revenue RD$1,510.6 bn, spending RD$1,837.9 bn (current RD$1,580.1 bn, capital RD$257.8 bn); deficit RD$327,281 mn, RD$38.7 bn below the RD$365,968 mn authorized for 2026 (staff calc). Consolidated: total RD$2,084,127.4 mn, revenue RD$1,620,001.4 mn, financing RD$464,126.0 mn, deficit RD$324,737.3 mn. RD$1,747.8 mn of party funds promised in a 2027 reformulation. IMF concluding statement (23 Nov, per El Día): authorities committed to a 3.4% of GDP deficit in 2027 and a debt path consistent with 40% of GDP by 2035. Abinader (23 Dec) promised municipalities RD$10 bn on top of the approved budget; funding source not identified. DIGEPRES annex (23 Dec): interest RD$351.3 bn, subsidies to private enterprises RD$33.2 bn, primary surplus RD$24.0 bn",
+    "detail": "NOW LAW: Ley núm. 103-26, promulgated 10 Dec, Gaceta Oficial 11273 of 17 Dec, posted by DIGEPRES 21 Dec; aggregates unchanged from the bill passed by Congress. The companion debt-issuance law (RD$464,126 mn) cleared Congress on 16 Dec; its promulgation has not been seen. Primary surplus 0.3%; revenue RD$1,510.6 bn, spending RD$1,837.9 bn (current RD$1,580.1 bn, capital RD$257.8 bn); deficit RD$327,281 mn, RD$38.7 bn below the RD$365,968 mn authorized for 2026 (staff calc). Consolidated: total RD$2,084,127.4 mn, revenue RD$1,620,001.4 mn, financing RD$464,126.0 mn, deficit RD$324,737.3 mn. RD$1,747.8 mn of party funds promised in a 2027 reformulation. IMF concluding statement (23 Nov, per El Día): authorities committed to a 3.4% of GDP deficit in 2027 and a debt path consistent with 40% of GDP by 2035. Abinader (23 Dec) promised municipalities RD$10 bn on top of the approved budget; funding source not identified. DIGEPRES annex (23 Dec): interest RD$351.3 bn, subsidies to private enterprises RD$33.2 bn, primary surplus RD$24.0 bn. MPMP 2027-2030 for the approved law (DIGEPRES, 23 Dec): deficit 3.24% of GDP in 2028, 3.03% in 2029, 2.67% in 2030, unchanged from the bill (staff calc)",
     "isNew": true,
     "label": "2027 budget deficit (Ley 103-26)",
     "unit": "% GDP",
     "value": "3.4"
    },
    {
-    "detail": "Congress completed the 2027 debt-issuance authorization of up to RD$464,126,040,736 in two days: Chamber 15 Dec, Senate 16 Dec (23 to 1; only FP senator Omar Fernández against; approved as received from the Chamber, per Hoy and Proceso). Promulgation not seen at 24 Dec. Ley 103-26 sets the same total: domestic RD$147.6 bn, external RD$316.5 bn; it also allows Treasury bills up to RD$40 bn within the year and budget-support loans up to US$1.5 bn. Uses: deficit RD$327,281.5 mn; 2027 maturities RD$110,226.8 mn; arrears/pending payables RD$21,500 mn; financial assets RD$5,117.7 mn (sums check). Market, currency and timing at MHE's discretion; placements may start in the rest of 2026. Budget financing: RD$464.1 bn (US$7.41 bn at 62.60): RD$147.6 bn domestic, RD$316.5 bn external, of which global bonds US$3.2 bn (RD$200.3 bn), budget support US$1.2 bn, project loans US$656.5 mn; amortization RD$110.2 bn",
+    "detail": "Congress completed the 2027 debt-issuance authorization of up to RD$464,126,040,736 in two days: Chamber 15 Dec, Senate 16 Dec (23 to 1; only FP senator Omar Fernández against; approved as received from the Chamber, per Hoy and Proceso). Promulgation not seen at 25 Dec. Ley 103-26 sets the same total: domestic RD$147.6 bn, external RD$316.5 bn; it also allows Treasury bills up to RD$40 bn within the year and budget-support loans up to US$1.5 bn. Uses: deficit RD$327,281.5 mn; 2027 maturities RD$110,226.8 mn; arrears/pending payables RD$21,500 mn; financial assets RD$5,117.7 mn (sums check). Market, currency and timing at MHE's discretion; placements may start in the rest of 2026. Budget financing: RD$464.1 bn (US$7.41 bn at 62.60): RD$147.6 bn domestic, RD$316.5 bn external, of which global bonds US$3.2 bn (RD$200.3 bn), budget support US$1.2 bn, project loans US$656.5 mn; amortization RD$110.2 bn",
     "isNew": false,
     "label": "2027 gross financing need",
     "unit": "% GDP",
@@ -16635,7 +16695,7 @@
     "value": "5.50"
    },
    {
-    "detail": "BCRD reference rate for 23 Dec (BCRD homepage): buy 60.7780, sell 61.1326, against 60.5873 / 60.9297 on 22 Dec (buy +0.1907, sell +0.2029, staff calc): first weaker session after six firmer ones. Buying rate 1.7% weaker than the 59.74 of 23 Nov (staff calc). BCRD December survey median: 62.00 at end-2026 (61.50 in November), 64.00 in Dec 2027. US Fed hiked to 4.00 to 4.25% on 9 Dec. BCRD note (4 Nov): daily FX volatility up about 3.5x since 2025",
+    "detail": "BCRD homepage shows the same rate for 24 Dec as for 23 Dec; no newer fixing on 25 Dec (holiday). BCRD reference rate for 23 Dec (BCRD homepage): buy 60.7780, sell 61.1326, against 60.5873 / 60.9297 on 22 Dec (buy +0.1907, sell +0.2029, staff calc): first weaker session after six firmer ones. Buying rate 1.7% weaker than the 59.74 of 23 Nov (staff calc). BCRD December survey median: 62.00 at end-2026 (61.50 in November), 64.00 in Dec 2027. US Fed hiked to 4.00 to 4.25% on 9 Dec. BCRD note (4 Nov): daily FX volatility up about 3.5x since 2025",
     "isNew": true,
     "label": "Exchange rate",
     "unit": " RD$/US$",
@@ -16684,12 +16744,12 @@
     "value": "14.8"
    }
   ],
-  "lastUpdated": "2026-12-24",
-  "lastUpdatedLabel": "24 Dec 2026",
-  "updatedBy": "Thursday run: IMAE November +5.1% (Jan to Nov 4.8%); BCRD December survey, 65% of analysts expect a 25 bp hike; peso 60.78 on 23 Dec; RD$10 bn more promised to municipalities for 2027; DIGEPRES 2027 budget annexes; US FDI in the first half. DGCP still 403; no promulgation seen for the 2027 debt law or the 2026 debt-cap law.",
+  "lastUpdated": "2026-12-25",
+  "lastUpdatedLabel": "25 Dec 2026",
+  "updatedBy": "Friday run: DIGEPRES posts the explanatory report and medium-term framework for Ley 103-26 (first official split of the second 2026 modification; deficit path to 2.7% of GDP in 2030 unchanged); fuel subsidy RD$291.0 mn for 26 Dec to 1 Jan; construction costs +6.60% y/y. DGCP still 403; promulgation of the two debt laws still not seen.",
   "watchlist": [
    {
-    "expected": "Law text read directly on 22 Dec. Still to find: promulgation and number of the debt-cap law (RD$401,767.8 mn to RD$477,435.2 mn), the correction plan back to the Ley 35-24 rule that art. 12 requires in the medium-term fiscal framework, and the RD$7.3 bn gap between the DIGEPRES vigente (RD$1,725.2 bn) and the law's RD$1,717.9 bn. Hacienda (6 Dec) says it does not plan to use the full authorized amount. Díaz's 3 to 3.5% outturn remark vs 4.2% authorized: the 18 Dec cumulative deficit is already 3.8%",
+    "expected": "Law text read directly on 22 Dec. The economic split is now official (Informe Explicativo of Ley 103-26, Tabla 19): capital RD$239.4 bn, against RD$228.3 bn in the 18 Dec vigente. Still to find: promulgation and number of the debt-cap law (RD$401,767.8 mn to RD$477,435.2 mn), the correction plan back to the Ley 35-24 rule that art. 12 requires in the medium-term fiscal framework, and the RD$7.3 bn gap between the DIGEPRES vigente (RD$1,725.2 bn) and the law's RD$1,717.9 bn. Hacienda (6 Dec) says it does not plan to use the full authorized amount. Díaz's 3 to 3.5% outturn remark vs 4.2% authorized: the 18 Dec cumulative deficit is already 3.8%",
     "item": "Second 2026 budget modification (Ley 99-26, promulgated 25 Nov) loaded into DIGEPRES vigente; companion debt-cap law (RD$477.4 bn) cleared Congress 4 Dec, promulgation not yet seen",
     "source": "Presidencia, Gaceta Oficial, MHE, DIGEPRES"
    },
@@ -16724,7 +16784,7 @@
     "source": "Presidencia, MHE, DIGEPRES"
    },
    {
-    "expected": "Promulgation before 31 Dec and the law number (not seen at 24 Dec on presidencia.gob.do or DIGEPRES). Ley 103-26 art. 62 requires this separate law before any bond placement; the law allows pre-financing in 2026. Uses: deficit RD$327,281.5 mn, maturities 110,226.8, payables 21,500, financial assets 5,117.7. Institutions must load their 2027 distribution in SIGEF by 23 Dec (DIGEPRES circular, 16 Dec). Party funds: RD$1,747.8 mn to come in a 2027 supplementary budget",
+    "expected": "Promulgation before 31 Dec and the law number (not seen at 25 Dec on presidencia.gob.do or DIGEPRES). Ley 103-26 art. 62 requires this separate law before any bond placement; the law allows pre-financing in 2026. Uses: deficit RD$327,281.5 mn, maturities 110,226.8, payables 21,500, financial assets 5,117.7. Institutions must load their 2027 distribution in SIGEF by 23 Dec (DIGEPRES circular, 16 Dec). Party funds: RD$1,747.8 mn to come in a 2027 supplementary budget",
     "item": "2027 debt-issuance law (RD$464,126 mn): passed by Congress 16 Dec, promulgation pending. The 2027 budget itself is law (Ley 103-26, Gaceta 11273 of 17 Dec)",
     "source": "Congreso, Presidencia, DIGEPRES"
    },
@@ -16744,7 +16804,7 @@
     "source": "BCRD"
    },
    {
-    "expected": "Weekly, Fridays. 19 to 25 Dec notice (18 Dec): main fuels frozen; subsidy RD$231.7 mn, more than RD$47,800 mn year to date (rounded totals about RD$0.5 bn above the staff sum of weekly figures). Notice for 26 Dec to 1 Jan not found on the morning of 24 Dec; freeze expires 7 Jan 2027. DIGEPRES line 2.1.5 RD$50.0 bn to 18 Dec (all subsidies to enterprises)",
+    "expected": "Weekly. 26 Dec to 1 Jan notice (24 Dec): main fuels frozen, subsidy RD$291.0 mn (from 231.7), 'more than RD$47 bn' for the year; about RD$48.1 bn on the 18 Dec running total (staff calc). Next notice covers 2 to 8 Jan, and the freeze expires 7 Jan 2027, so watch for an extension or a new mechanism. DIGEPRES line 2.1.5 RD$50.0 bn to 18 Dec (all subsidies to enterprises)",
     "item": "MICM fuel prices and subsidy; freeze to 7 Jan 2027 with a RD$1.5 bn weekly cap",
     "source": "MICM, MHE"
    },
@@ -16769,9 +16829,9 @@
     "source": "BCRD"
    },
    {
-    "expected": "DGCP (creditopublico.gob.do) returned 403 again, so auctions and debt files were not checked directly; the MHE news feed also returned 403 (its file uploads were read). Read directly: DIGEPRES uploads, BCRD (homepage, IMAE note, December and November surveys), MICM homepage, Presidencia noticias, leyes and decretos. Not checked directly: imf.org, the rating agencies, the Senate and Chamber, MITUR and DGII news; press searches only",
-    "item": "Sources not checked directly in the 24 Dec run",
-    "source": "DGCP, MHE, IMF, Congreso, MITUR, DGII"
+    "expected": "DGCP (creditopublico.gob.do) returned 403 again, so auctions and debt files were not checked directly. Read directly: DIGEPRES uploads, MHE news, publications and file uploads, BCRD homepage, Presidencia noticias, leyes and decretos, DGII news headlines. MICM notice read through the press. Not checked directly: imf.org, the rating agencies, the Senate and Chamber agendas, MITUR and the ONE bulletin; press searches only. 25 Dec is a holiday",
+    "item": "Sources not checked directly in the 25 Dec run",
+    "source": "DGCP, IMF, Congreso, MITUR, ONE"
    }
   ]
  }
