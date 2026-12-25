@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dominican Republic macro-fiscal watch</title>
+<meta name="claude:search" content="Dashboard of Dominican Republic macro and fiscal news, indicators and charts. Topic tabs switch between fiscal, growth, prices, external and debt views, each with detailed charts; growth adds sector tables and an experimental GDP nowcast. Also called a country monitor or macro tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
 :root{
+  --c1:#257de0; --c2:#f47230; --c3:#00b894; --c4:#f2a600; --c5:#ee7fac; --c6:#008a17; --c7:#6a4ce2; --range:rgba(244,114,48,.18); --up:37,125,224; --down:244,114,48;
   --bg:#F5F7FA; --surface:#FFFFFF; --ink:#1D2733; --muted:#5B6776; --rule:#D9DEE5;
   --navy:#1F3A5F; --navy-2:#88A2C0; --new:#1E7145; --new-bg:#E6F2EA; --alert:#B23A3A; --band:rgba(31,58,95,.08);
   --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
@@ -18,10 +20,12 @@
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --c1:#338ced; --c2:#e76624; --c3:#00a888; --c4:#d28e05; --c5:#e24d8b; --c6:#0aac23; --c7:#9887ef; --range:rgba(231,102,36,.25); --up:51,140,237; --down:231,102,36;
   --bg:#10161F; --surface:#18212D; --ink:#E4E9F0; --muted:#9AA6B5; --rule:#2A3544;
   --navy:#8FB0D8; --navy-2:#4D6685; --new:#5CC389; --new-bg:#163326; --alert:#E07A7A; --band:rgba(143,176,216,.10);
 }}
 :root[data-theme="dark"]{
+  --c1:#338ced; --c2:#e76624; --c3:#00a888; --c4:#d28e05; --c5:#e24d8b; --c6:#0aac23; --c7:#9887ef; --range:rgba(231,102,36,.25); --up:51,140,237; --down:231,102,36;
   --bg:#10161F; --surface:#18212D; --ink:#E4E9F0; --muted:#9AA6B5; --rule:#2A3544;
   --navy:#8FB0D8; --navy-2:#4D6685; --new:#5CC389; --new-bg:#163326; --alert:#E07A7A; --band:rgba(143,176,216,.10);
 }
@@ -81,6 +85,25 @@ button{font:inherit}
 .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
 .chip{border:1px solid var(--rule);background:var(--surface);color:var(--ink);padding:4px 10px;border-radius:14px;font-size:12px;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--surface)}
+.topics{margin:0 0 20px;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.topics .filters{margin:0;gap:8px}
+.topics .chip{padding:8px 16px;border-radius:18px;font-size:14px;min-height:40px}
+.main.topic{grid-template-columns:minmax(0,1fr)}
+.main.topic>section:last-child{order:-1}
+.main.topic .charts{grid-auto-flow:dense;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.main.topic .fig .cv{height:260px}
+.main.topic .fig .cv.tall{height:340px}
+.fig.wide{grid-column:1/-1}
+.main.topic .fig.wide .cv{height:320px}
+.saynote{grid-column:1/-1;background:var(--surface);border:1px solid var(--rule);padding:14px 16px}
+.saynote h5{margin:0 0 4px;font:600 15px/1.3 var(--sans)}
+.saynote p{margin:0;max-width:85ch;font-size:15px}
+.heat{overflow-x:auto}
+.heat table{border-collapse:separate;border-spacing:2px;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+.heat th{font-weight:500;color:var(--muted);padding:3px 6px;text-align:right;white-space:nowrap}
+.heat th.name{text-align:left;color:var(--ink);position:sticky;left:0;background:var(--surface);max-width:38vw;white-space:normal}
+.heat td{padding:4px 6px;text-align:right;color:var(--ink)}
+.heat tr.strong th,.heat tr.strong td{font-weight:700}
 
 .feed{list-style:none;margin:0;padding:0}
 .item{padding:12px 0;border-bottom:1px solid var(--rule)}
@@ -129,14 +152,15 @@ button{font:inherit}
 
   <section class="kpis" id="kpis" aria-label="Latest indicators"></section>
 
-  <div class="main">
+  <nav class="topics" aria-label="Topics"><div class="filters" id="filters" role="group" aria-label="Choose a topic"></div></nav>
+
+  <div class="main" id="main">
     <section>
       <div class="sec-h"><h3>News and releases</h3><span id="count"></span></div>
-      <div class="filters" id="filters" role="group" aria-label="Filter by topic"></div>
       <ul class="feed" id="feed"></ul>
     </section>
     <section>
-      <div class="sec-h"><h3>Charts</h3><span>Green marks the latest release</span></div>
+      <div class="sec-h"><h3 id="chartsH">Charts</h3><span>Green marks the latest release</span></div>
       <div class="charts" id="charts"></div>
     </section>
   </div>
@@ -153,6 +177,11 @@ button{font:inherit}
 const TOPICS = ["All","Fiscal","Growth","Prices & rates","External","Debt"];
 let state = { news:[], series:[], meta:null, topic:"All" };
 const charts = {};
+const slug = t => t.toLowerCase().replace(/[^a-z]+/g,"-");
+const topicFromHash = () => TOPICS.find(t=>slug(t)===location.hash.slice(1)) || "All";
+state.topic = topicFromHash();
+function showTopic(){ document.getElementById("main").classList.toggle("topic",state.topic!=="All"); document.getElementById("chartsH").textContent = state.topic==="All" ? "Charts" : state.topic+": detailed charts"; renderFilters(); renderFeed(); renderCharts(); }
+addEventListener("hashchange",()=>{ const t=topicFromHash(); if(t!==state.topic){ state.topic=t; showTopic(); } });
 
 function css(v){ return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
 function fmtDate(s){ if(!s) return ""; const d=new Date(s+"T12:00:00"); return d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}); }
@@ -204,7 +233,7 @@ function renderFilters(){
   const f=document.getElementById("filters"); f.textContent="";
   TOPICS.forEach(t=>{
     const b=el("button",{class:"chip","aria-pressed":String(state.topic===t)},t);
-    b.onclick=()=>{ state.topic=t; renderFilters(); renderFeed(); };
+    b.onclick=()=>{ state.topic=t; if(location.hash.slice(1)!==slug(t)) location.hash=slug(t); showTopic(); };
     f.append(b);
   });
 }
@@ -213,7 +242,7 @@ function renderFeed(){
   const ul=document.getElementById("feed"); ul.textContent="";
   const top = state.news.find(n=>n.lead) || state.news[0];
   const items = state.news.filter(n=>n!==top && (state.topic==="All"||n.topic===state.topic));
-  document.getElementById("count").textContent = state.news.length ? state.news.length+" items" : "";
+  document.getElementById("count").textContent = state.news.length ? items.length+(state.topic==="All"?"":" "+state.topic.toLowerCase())+" items" : "";
   if(!items.length){ ul.append(el("li",{class:"empty"}, state.news.length? "Nothing under this topic yet. Pick another filter.":"The feed is empty until the first update runs.")); return; }
   items.forEach(n=>{
     const li=el("li",{class:"item"+(n.isNew?" new":"")});
@@ -229,7 +258,17 @@ function renderFeed(){
 }
 
 function colorFor(style){
-  return ({primary:css("--navy"),secondary:css("--navy-2"),new:css("--new"),alert:css("--alert"),muted:css("--muted")})[style]||css("--navy");
+  return ({primary:css("--navy"),secondary:css("--navy-2"),new:css("--new"),alert:css("--alert"),muted:css("--muted"),ink:css("--ink")})[style]||(/^c[1-7]$/.test(style||"")?css("--"+style):"")||css("--navy");
+}
+
+function heatTable(s){
+  const wrap=el("div",{class:"heat"}), t=el("table"), h=el("tr"); h.append(el("th",{class:"name"},""));
+  s.labels.forEach(l=>h.append(el("th",{scope:"col"},l))); const th=el("thead"); th.append(h); t.append(th);
+  const tb=el("tbody");
+  s.datasets.forEach(d=>{ const tr=el("tr",d.strong?{class:"strong"}:{}); tr.append(el("th",{class:"name",scope:"row"},d.label));
+    d.data.forEach(v=>{ const td=el("td",{},v==null?"":Number(v).toFixed(1)); if(v!=null){ const a=Math.min(1,Math.abs(v)/(s.scale||10))*.6; td.style.background="rgba("+css(v<0?"--down":"--up")+","+a.toFixed(2)+")"; } tr.append(td); });
+    tb.append(tr); });
+  t.append(tb); wrap.append(t); return wrap;
 }
 
 function renderCharts(){
@@ -242,10 +281,15 @@ function renderCharts(){
   const ink=css("--ink"), muted=css("--muted"), rule=css("--rule");
   Chart.defaults.font.family = css("--sans") ? "Public Sans, system-ui, sans-serif" : undefined;
   Chart.defaults.color = muted;
-  [...state.series].sort((a,b)=>(a.order||0)-(b.order||0)).forEach(s=>{
-    const fig=el("figure",{class:"fig"}); fig.style.margin="0";
+  const all=state.topic==="All";
+  const list=state.series.filter(s=>all ? !s.detail : s.topic===state.topic && !s.overviewOnly).sort((a,b)=>(a.order||0)-(b.order||0));
+  if(!list.length){ box.append(el("div",{class:"empty"},"No charts under this topic yet.")); return; }
+  list.forEach(s=>{
+    if(s.type==="note"){ const n=el("div",{class:"saynote"}); n.append(el("h5",{},s.title)); n.append(el("p",{},s.text||"")); box.append(n); return; }
+    const fig=el("figure",{class:"fig"+(s.wide&&!all?" wide":"")}); fig.style.margin="0";
     fig.append(el("h5",{},s.title)); fig.append(el("div",{class:"s"},s.subtitle||""));
-    const cv=el("div",{class:"cv"}); const canvas=el("canvas",{role:"img","aria-label":s.title}); cv.append(canvas); fig.append(cv);
+    if(s.type==="heat"){ fig.append(heatTable(s)); if(s.note) fig.append(el("div",{class:"n"},s.note)); box.append(fig); return; }
+    const cv=el("div",{class:"cv"+(s.tall?" tall":"")}); const canvas=el("canvas",{role:"img","aria-label":s.title}); cv.append(canvas); fig.append(cv);
     if(s.note) fig.append(el("div",{class:"n"},s.note));
     box.append(fig);
 
@@ -256,24 +300,28 @@ function renderCharts(){
         pointBackgroundColor:pointColors,pointBorderColor:pointColors,borderWidth:d.dashed?1.5:2,pointRadius:(d.type||s.type)==="line"?3:0,
         tension:0,spanGaps:true,borderDash:d.dashed?[5,4]:[],order:d.order||0};
       if((d.type||s.type)==="line"){ o.borderColor=base; o.segment={borderColor:ctx=>base}; }
-      if(d.fillBand){ o.backgroundColor=css("--band"); o.borderColor="transparent"; o.pointRadius=0; o.fill=d.fillBand; }
+      if(d.fillBand){ o.backgroundColor=css("--range"); o.borderColor="transparent"; o.segment={}; o.pointRadius=0; o.fill=d.fillBand; }
+      if(d.invisible){ o.borderColor="transparent"; o.segment={}; o.pointRadius=0; }
+      if(d.noPoints){ o.pointRadius=d.data.map((_,i)=>(d.newPoints||[]).includes(i)?4:0); o.pointHoverRadius=4; }
+      if(o.type==="bar"){ o.maxBarThickness=34; if(s.stacked){ o.borderWidth=1; o.borderColor=css("--surface"); o.stack="s"; } }
+      else if(s.stacked) o.stack="line"+d.label;
       return o;
     });
     charts[s.id]=new Chart(canvas,{
       type:s.type||"line",
       data:{labels:s.labels,datasets},
-      options:{responsive:true,maintainAspectRatio:false,animation:false,
+      options:{responsive:true,maintainAspectRatio:false,animation:false,indexAxis:s.horizontal?"y":"x",
         interaction:{mode:"index",intersect:false},
         plugins:{legend:{display:datasets.filter(d=>d.label).length>1,position:"bottom",labels:{boxWidth:10,boxHeight:10,font:{size:11},filter:i=>!!i.text}},
-          tooltip:{callbacks:{label:c=>c.dataset.label?`${c.dataset.label}: ${c.formattedValue}${s.unit||""}`:`${c.formattedValue}${s.unit||""}`}}},
-        scales:{x:{grid:{display:false},ticks:{font:{size:11},maxRotation:0,autoSkip:true}},
-          y:{grid:{color:rule},border:{display:false},ticks:{font:{size:11},callback:v=>v+(s.unitTick||"")},
+          tooltip:{filter:i=>!!i.dataset.label,callbacks:{label:c=>c.dataset.label?`${c.dataset.label}: ${c.formattedValue}${s.unit||""}`:`${c.formattedValue}${s.unit||""}`}}},
+        scales:s.horizontal?{x:{grid:{color:rule},border:{display:false},ticks:{font:{size:11}},suggestedMin:s.yMin,suggestedMax:s.yMax},y:{grid:{display:false},ticks:{font:{size:12},autoSkip:false}}}:{x:{stacked:!!s.stacked,grid:{display:false},ticks:{font:{size:11},maxRotation:0,autoSkip:true}},
+          y:{stacked:!!s.stacked,grid:{color:rule},border:{display:false},ticks:{font:{size:11},callback:v=>v+(s.unitTick||"")},
              suggestedMin:s.yMin,suggestedMax:s.yMax}}}
     });
   });
 }
 
-function renderAll(){ renderMeta(); renderLead(); renderFilters(); renderFeed(); renderCharts(); }
+function renderAll(){ document.getElementById("main").classList.toggle("topic",state.topic!=="All"); document.getElementById("chartsH").textContent = state.topic==="All" ? "Charts" : state.topic+": detailed charts"; renderMeta(); renderLead(); renderFilters(); renderFeed(); renderCharts(); }
 renderAll();
 
 (async()=>{
